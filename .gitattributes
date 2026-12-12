@@ -34,3 +34,7 @@
 *.7z binary
 *.pdf binary
 *.sig binary
+
+# Keep published release metadata byte-identical to its checksums.
+docs/release_signing_keys.json text eol=lf
+docs/installer_manifest.json text eol=lf
