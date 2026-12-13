@@ -1,25 +1,25 @@
 {
-  "version": "v1.6.9",
-  "installer_name": "MioTranslator-Setup-v1.6.9.exe",
-  "installer_url": "https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.9/MioTranslator-Setup-v1.6.9.exe",
-  "size_bytes": 432421881,
-  "sha256": "f37dc0df774cd963106ae9bfec1d1639f4f01c7d410e965a0aa3f6d545f36e26",
+  "version": "v1.6.10",
+  "installer_name": "MioTranslator-Setup-v1.6.10.exe",
+  "installer_url": "https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.10/MioTranslator-Setup-v1.6.10.exe",
+  "size_bytes": 432479593,
+  "sha256": "ac8f0f0e3a22daecc1844467952a2259e994746acaa7b4614b50bf2364c4a5c4",
   "installer_signature_algorithm": "ed25519",
   "installer_signature_key_id": "mio-installer-ed25519-v2",
-  "installer_signature": "c9f588f7bd52166e6478d5173dd52a402b47b0d602131a3b7282db7f6b50cd46b806a3889b855c2a8326bead9561d84ff07898fb0c0985e29009940a40cfb90c",
-  "notes": "v1.6.9 improves SteamVR panel placement and screenshot alignment, and keeps short replies when listening to others. It fixes voice loading when VOICEVOX starts late, playback on stereo-only devices and unintended voice changes when a clone is unavailable. Qwen translation now handles context more consistently, avoids repeated MT Plus streaming text and rejects truncated speech recognition results.",
+  "installer_signature": "a17fd9790dfc63a7158cf9c0260da04b7a92755b4e200b8f4014affa80567d71b1c6874fb9b696590b0f150086d618a3eebb4e7ea143256ccbb9434eb4229307",
+  "notes": "v1.6.10 improves screenshot translation. Wrapped lines in a paragraph are translated together, while separate columns, menu items and named speakers stay distinct. Translations follow the position, width and angle of each source line to reduce overlap and show-through. An ellipsis marks text that cannot fit. The full translation remains in the result.",
   "notes_i18n": {
-    "zh-CN": "v1.6.9 改进了 SteamVR 面板放置和截图翻译的取景对齐，减少了“听别人说话”时的短句遗漏。修复了 VOICEVOX 启动较晚时无法加载音色、部分双声道设备无法播放，以及克隆音色不可用时误用其他声音的问题。千问翻译改进了上下文处理，修复了 MT Plus 流式译文重复，并拦截被截断的语音识别结果。",
-    "en": "v1.6.9 improves SteamVR panel placement and screenshot alignment, and keeps short replies when listening to others. It fixes voice loading when VOICEVOX starts late, playback on stereo-only devices and unintended voice changes when a clone is unavailable. Qwen translation now handles context more consistently, avoids repeated MT Plus streaming text and rejects truncated speech recognition results.",
-    "ja": "v1.6.9 では SteamVR のパネル配置とスクリーンショット翻訳の位置合わせを改善し、相手の短い返事を拾えるようにしました。VOICEVOX の起動が遅れた場合の音声一覧の取得、ステレオ専用機器での再生、クローン音声が使えない場合に別の声が選ばれる問題を修正しました。千問の翻訳で文脈の扱いを改善し、MT Plus のストリーミングでの重複や、途中で切れた音声認識結果の使用を防ぎます。",
-    "ru": "v1.6.9 улучшает размещение панелей SteamVR и точность захвата области для перевода. При прослушивании собеседников сохраняются короткие ответы. Исправлены загрузка голосов при позднем запуске VOICEVOX, воспроизведение на устройствах только со стереовыходом и подмена недоступного клонированного голоса. Улучшена работа с контекстом в Qwen. Устранены повторы в потоковом переводе MT Plus, а обрезанные результаты распознавания речи отбрасываются.",
-    "ko": "v1.6.9에서는 SteamVR 패널 배치와 스크린샷 번역의 영역 정렬을 개선하고 상대방의 짧은 대답이 누락되는 문제를 줄였습니다. VOICEVOX가 늦게 시작될 때 음성 목록이 표시되지 않는 문제, 스테레오 전용 장치의 재생 오류, 사용할 수 없는 복제 음성이 다른 음성으로 바뀌는 문제를 수정했습니다. Qwen 번역의 문맥 처리를 개선하고 MT Plus 스트리밍 번역의 반복과 잘린 음성 인식 결과의 사용을 방지합니다."
+    "zh-CN": "v1.6.10 改进了截图翻译。自动将同一段落的换行文字合并翻译，分开处理相邻栏、菜单和带姓名的对话。译文按原文每一行的位置、宽度和角度排版，减少原文透出和邻行重叠。过长的译文会显示省略号，完整内容保留在翻译结果中。",
+    "en": "v1.6.10 improves screenshot translation. Wrapped lines in a paragraph are translated together, while separate columns, menu items and named speakers stay distinct. Translations follow the position, width and angle of each source line to reduce overlap and show-through. An ellipsis marks text that cannot fit. The full translation remains in the result.",
+    "ja": "v1.6.10 ではスクリーンショット翻訳を改善しました。同じ段落で折り返された文はまとめて翻訳し、隣の段やメニュー項目、話者名の付いた会話は分けて扱います。原文の各行の位置、幅、傾きに合わせて訳文を配置し、原文の透けや行の重なりを抑えます。収まらない場合は省略記号を表示し、翻訳結果には全文を残します。",
+    "ru": "v1.6.10 улучшает перевод скриншотов. Строки одного абзаца переводятся вместе, а соседние колонки, пункты меню и реплики с именами говорящих обрабатываются отдельно. Перевод учитывает положение, ширину и наклон каждой строки, чтобы текст реже перекрывал соседние строки, а оригинал не просвечивал. Если текст не помещается, появляется многоточие. В результате перевода сохраняется полный текст.",
+    "ko": "v1.6.10에서는 스크린샷 번역을 개선했습니다. 같은 문단에서 줄이 바뀐 문장은 함께 번역하고, 인접한 단과 메뉴 항목, 화자 이름이 있는 대화는 구분합니다. 원문의 각 줄 위치와 너비, 기울기에 맞춰 번역문을 배치해 원문이 비치거나 옆줄과 겹치는 현상을 줄였습니다. 공간이 부족하면 말줄임표를 표시하고 번역 결과에는 전체 내용을 남깁니다."
   },
   "model_runtime_dir": "%LOCALAPPDATA%\\Mio RealTime Translator\\runtime_models\\iic--SenseVoiceSmall",
   "app_exe": "MioTranslator.exe",
   "homepage_url": "https://miovrc.com",
-  "published_at": "2026-12-12T16:30:53+09:00",
+  "published_at": "2026-12-13T13:52:47+09:00",
   "signature_algorithm": "ed25519",
   "signature_key_id": "mio-update-ed25519-v2",
-  "signature": "68b92080c56f986bff36229a51175c0ef565460ae8c4d7e92de168b6536f8cdcf906e8a37c0c4a30e55ff6a8f3d74f974c194972b4eb259968955105dba6ae07"
+  "signature": "4cd01741912dd1ec4f4a4da9de58197cd7e9b6943afda7bef9313978d788a8506e8f69adc3274fdfb7cfe9bb3120542f6c94a3f57031317c842316395b67cc0f"
 }
