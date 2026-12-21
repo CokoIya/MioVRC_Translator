@@ -1,25 +1,25 @@
 {
-  "version": "v1.6.10",
-  "installer_name": "MioTranslator-Setup-v1.6.10.exe",
-  "installer_url": "https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.10/MioTranslator-Setup-v1.6.10.exe",
-  "size_bytes": 432479593,
-  "sha256": "ac8f0f0e3a22daecc1844467952a2259e994746acaa7b4614b50bf2364c4a5c4",
+  "version": "v1.6.11",
+  "installer_name": "MioTranslator-Setup-v1.6.11.exe",
+  "installer_url": "https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.11/MioTranslator-Setup-v1.6.11.exe",
+  "size_bytes": 441510124,
+  "sha256": "accd0179d293d8d53e1ca6a117eb8c34d58c72c460549a2bc87901523cf82a4f",
   "installer_signature_algorithm": "ed25519",
   "installer_signature_key_id": "mio-installer-ed25519-v2",
-  "installer_signature": "a17fd9790dfc63a7158cf9c0260da04b7a92755b4e200b8f4014affa80567d71b1c6874fb9b696590b0f150086d618a3eebb4e7ea143256ccbb9434eb4229307",
-  "notes": "v1.6.10 improves screenshot translation. Wrapped lines in a paragraph are translated together, while separate columns, menu items and named speakers stay distinct. Translations follow the position, width and angle of each source line to reduce overlap and show-through. An ellipsis marks text that cannot fit. The full translation remains in the result.",
+  "installer_signature": "1e350ef59cfbdc9c243f1f33db45185f7887352c1768984089d7fbb3089f065356cc62549cdefc3f88bc251aa667d24f4260b7dce267d4b97bc308c0d2a4f403",
+  "notes": "v1.6.11 · Recommended\n\n• Share one SenseVoice INT8 model for both directions.\n• Use Haas-ja for Japanese or read Chinese and English aloud offline.\n• Pin people, places or conversations and place VR captions manually.\n• Search settings in a compact UI. Fixed inverted Korean text in screenshots.\n• Future updates auto-select Rainyun or GitHub.",
   "notes_i18n": {
-    "zh-CN": "v1.6.10 改进了截图翻译。自动将同一段落的换行文字合并翻译，分开处理相邻栏、菜单和带姓名的对话。译文按原文每一行的位置、宽度和角度排版，减少原文透出和邻行重叠。过长的译文会显示省略号，完整内容保留在翻译结果中。",
-    "en": "v1.6.10 improves screenshot translation. Wrapped lines in a paragraph are translated together, while separate columns, menu items and named speakers stay distinct. Translations follow the position, width and angle of each source line to reduce overlap and show-through. An ellipsis marks text that cannot fit. The full translation remains in the result.",
-    "ja": "v1.6.10 ではスクリーンショット翻訳を改善しました。同じ段落で折り返された文はまとめて翻訳し、隣の段やメニュー項目、話者名の付いた会話は分けて扱います。原文の各行の位置、幅、傾きに合わせて訳文を配置し、原文の透けや行の重なりを抑えます。収まらない場合は省略記号を表示し、翻訳結果には全文を残します。",
-    "ru": "v1.6.10 улучшает перевод скриншотов. Строки одного абзаца переводятся вместе, а соседние колонки, пункты меню и реплики с именами говорящих обрабатываются отдельно. Перевод учитывает положение, ширину и наклон каждой строки, чтобы текст реже перекрывал соседние строки, а оригинал не просвечивал. Если текст не помещается, появляется многоточие. В результате перевода сохраняется полный текст.",
-    "ko": "v1.6.10에서는 스크린샷 번역을 개선했습니다. 같은 문단에서 줄이 바뀐 문장은 함께 번역하고, 인접한 단과 메뉴 항목, 화자 이름이 있는 대화는 구분합니다. 원문의 각 줄 위치와 너비, 기울기에 맞춰 번역문을 배치해 원문이 비치거나 옆줄과 겹치는 현상을 줄였습니다. 공간이 부족하면 말줄임표를 표시하고 번역 결과에는 전체 내용을 남깁니다."
+    "zh-CN": "v1.6.11 · 建议更新\n\n• 麦克风和反向翻译可共用一份 SenseVoice INT8。\n• 新增日语识别 Haas-ja 和中英离线朗读。\n• 定点可保存人物、地点和对话，支持手动放置 VR 字幕。\n• 主界面更紧凑，设置可搜索，修复韩文截图识别倒置。\n• 后续更新会自动选择雨云或 GitHub，也可手动切换。",
+    "en": "v1.6.11 · Recommended\n\n• Share one SenseVoice INT8 model for both directions.\n• Use Haas-ja for Japanese or read Chinese and English aloud offline.\n• Pin people, places or conversations and place VR captions manually.\n• Search settings in a compact UI. Fixed inverted Korean text in screenshots.\n• Future updates auto-select Rainyun or GitHub.",
+    "ja": "v1.6.11 · 更新を推奨\n\n• 自分と相手の音声認識で SenseVoice INT8 を共有できます。\n• 日本語専用の Haas-ja と中国語・英語のオフライン読み上げを追加しました。\n• 人物・場所・会話をピン留めし、VR 字幕を手動で配置できます。\n• メイン画面を小さくし、設定に検索を追加しました。韓国語の文字を上下逆に認識する問題も修正しました。\n• 次回からは Rainyun と GitHub の自動選択と手動切替に対応します。",
+    "ru": "v1.6.11 · Рекомендуем\n\n• Одна модель SenseVoice INT8 для обоих направлений.\n• Haas-ja для японской речи и автономная озвучка на китайском и английском.\n• Сохраняйте людей, места и беседы. Размещайте субтитры в VR вручную.\n• Компактное окно и поиск настроек. Исправлен переворот корейского текста на снимках.\n• Автовыбор Rainyun или GitHub для обновлений.",
+    "ko": "v1.6.11 · 업데이트 권장\n\n• 내 음성과 상대방 음성에 SenseVoice INT8 모델 하나를 공유합니다.\n• 일본어 인식용 Haas-ja와 중국어 및 영어 오프라인 읽기를 추가했습니다.\n• 사람, 장소, 대화를 고정하고 VR 자막을 직접 배치할 수 있습니다.\n• 메인 창을 줄이고 설정 검색을 추가했습니다. 스크린샷의 한글을 거꾸로 인식하는 문제도 수정했습니다.\n• 다음 업데이트부터 Rainyun 또는 GitHub를 자동 또는 수동으로 선택할 수 있습니다."
   },
   "model_runtime_dir": "%LOCALAPPDATA%\\Mio RealTime Translator\\runtime_models\\iic--SenseVoiceSmall",
   "app_exe": "MioTranslator.exe",
   "homepage_url": "https://miovrc.com",
-  "published_at": "2026-12-13T13:52:47+09:00",
+  "published_at": "2026-12-21T21:42:40+09:00",
   "signature_algorithm": "ed25519",
   "signature_key_id": "mio-update-ed25519-v2",
-  "signature": "4cd01741912dd1ec4f4a4da9de58197cd7e9b6943afda7bef9313978d788a8506e8f69adc3274fdfb7cfe9bb3120542f6c94a3f57031317c842316395b67cc0f"
+  "signature": "56ffefeb20206cc70da711c25e257bbfa3fcc869695e89741480d7668d870fc3d03eefd7aea1745f5d525ba5655b4e1e725ba0ba42b47147b47fe6a6ee5c970b"
 }

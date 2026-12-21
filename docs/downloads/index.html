@@ -7,7 +7,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>MioVRCT v1.6.10 · 下载</title>
+  <title>MioVRCT v1.6.11 · 下载</title>
   <meta name="description" content="框住告示后，MioVRCT 会按段落翻译，再根据每行的位置、宽度和倾角排版。译文盖住原文，尽量不遮挡相邻的行。">
   <link rel="icon" type="image/png" href="../assets/icons/app_icon_mio.png">
   <link rel="canonical" href="https://miovrc.com/downloads/">
@@ -50,7 +50,14 @@
     h1 { font-size: clamp(36px,5.6vw,66px); letter-spacing: -.035em; font-weight: 640; margin: 12px 0; line-height: 1.1; }
     h1 span { color: var(--muted); font-weight: 400; font-size: .78em; letter-spacing: -.05em; }
     .hero p { max-width: 600px; }
-    .actions { flex-direction: column; gap: 15px; flex-shrink: 0; }
+    .actions { flex-direction: column; gap: 13px; flex-shrink: 0; width: min(365px, 43%); text-align: center; }
+    .actions [hidden] { display: none !important; }
+    .download-lines { display: flex; flex-wrap: wrap; gap: 8px 12px; justify-content: center; align-items: center; font-size: 13px; line-height: 1.6; }
+    .download-lines [aria-disabled], .download-lines [data-pending] { color: var(--muted); }
+    .download-lines [data-pending] { font-size: 12px; }
+    .actions .download-hint { font-size: 12px; line-height: 1.65; }
+    .actions svg { flex-shrink: 0; }
+    .primary[aria-busy] { cursor: wait; }
     .primary { display: inline-flex; justify-content: center; align-items: center; gap: 10px; border-radius: 100px; padding: 0 26px; min-height: 54px; background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 600; text-decoration: none; }
     .primary:hover { opacity: .87; }
     .primary:focus-visible { outline-color: var(--ink); }
@@ -91,7 +98,7 @@
       .brand img { width: 25px; height: 25px; }
       .hero { flex-direction: column; align-items: stretch; gap: 22px; }
       .primary { width: 100%; padding: 0 12px; }
-      .actions { gap: 12px; }
+      .actions { width: 100%; gap: 12px; }
       .showcase { padding: 24px 16px 18px; border-radius: 21px; }
       .segmented label { padding: 7px 11px; font-size: 12px; }
       .guide { padding: 38px 0 60px; }
@@ -113,14 +120,21 @@
   <main>
     <section class="hero" aria-labelledby="release">
       <div>
-        <div class="meta">Windows x64 <span>·</span> 412.4 MiB / 432.5 MB</div>
-        <h1 id="release">MioVRCT <span>v1.6.10</span></h1>
-        <p data-copy="install">首次安装和升级使用同一安装包。升级前请先退出 MioVRCT。</p>
+        <div class="meta">Windows x64 <span>·</span> 421.1 MiB / 441.5 MB</div>
+        <h1 id="release">MioVRCT <span>v1.6.11</span></h1>
+        <p data-copy="install">首次安装和升级使用同一安装包。升级前请退出 MioVRCT。离线语音模型可在设置中按需下载。</p>
       </div>
-      <div class="actions">
-        <a class="primary" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.10/MioTranslator-Setup-v1.6.10.exe" download="MioTranslator-Setup-v1.6.10.exe">
-          <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-copy="download">下载 Windows 安装包</span>
+      <div class="actions" data-download-routes='{"version":"v1.6.11","size_bytes":441510124,"sha256":"accd0179d293d8d53e1ca6a117eb8c34d58c72c460549a2bc87901523cf82a4f"}'>
+        <a class="primary" id="download-direct-link" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.11/MioTranslator-Setup-v1.6.11.exe" download="MioTranslator-Setup-v1.6.11.exe">
+          <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-default-label data-copy="download">GitHub 下载（大陆限速）</span><span data-smart-label hidden data-copy="downloadSmart">智能下载 Windows 安装包</span><span data-busy-label hidden data-copy="downloadLoading">正在准备下载…</span>
         </a>
+        <div class="download-lines">
+          <a data-cn aria-disabled="true"><span data-copy="downloadChina">中国大陆下载（海外限速）</span></a>
+          <span data-pending data-copy="downloadPending">等待新版同步</span>
+          <a data-github hidden><span data-copy="download">GitHub 下载（大陆限速）</span></a>
+        </div>
+        <p class="download-hint" data-route-note hidden data-copy="downloadNotice">智能下载通过 Country.is 判断网络出口。手动选择线路可跳过检测。</p>
+        <p class="download-hint" role="status" data-route-error hidden data-copy="downloadFailed">大陆线路暂不可用，已切换到 GitHub。</p>
         <a class="secondary" href="https://github.com/CokoIya/MioVRC_Translator/releases" target="_blank" rel="noopener noreferrer"><span data-copy="history">历史版本</span> ↗</a>
       </div>
     </section>
@@ -152,7 +166,7 @@
       </details>
       <details>
         <summary><span data-copy="q3">在 SteamVR 里怎么取景和查看书签？</span></summary>
-        <p data-copy="a3">桌面模式无需头显。在 VR 中请先开启 SteamVR 并确认头显和手柄追踪正常。按住两侧握持键取景，截图翻译的语言可单独设置。按住左扳机并抬腕打开书签，松手后仍会显示。可在 SteamVR 的 Mio 面板中依次选择“VR 手势”和“抬腕书签”关闭此功能。书签和翻译历史只在本次会话保留。</p>
+        <p data-copy="a3">桌面模式无需头显。开启 SteamVR 后，按住两侧握持键取景，按住左扳机并抬腕查看书签。手动放置的字幕固定在追踪空间，传送后可能需要重新放置。书签和普通历史只留在本次会话，主动保存的定点可在「定点历史」中查看。</p>
       </details>
       <details>
         <summary><span data-copy="q4">语音模型和显卡支持怎么选？</span></summary>
@@ -178,9 +192,15 @@
         home: "Home",
         language: "Website language",
         title: "Download",
-        download: "Download for Windows",
+        download: "GitHub download (slower in mainland China)",
+        downloadChina: "Mainland China (slower overseas)",
+        downloadSmart: "Smart download for Windows",
+        downloadLoading: "Preparing download…",
+        downloadPending: "Awaiting next release",
+        downloadNotice: "Smart download checks your network region via Country.is. Choose a link manually to skip the check.",
+        downloadFailed: "Mainland mirror unavailable. Using GitHub.",
         history: "Previous releases",
-        install: "Use the same installer for a new installation or an update. Quit MioVRCT before updating.",
+        install: "Quit MioVRCT before updating. One installer handles new installations and upgrades. Download optional offline voices and speech models in Settings.",
         heading: "Keep the sentence together",
         desc: "Frame a sign to translate a paragraph across line breaks. MioVRCT fits the translation to the position, width and angle of each line to reduce overlap and hide the original text.",
         example: "The three lines on the left form one instruction. The two speakers on the right keep separate lines.",
@@ -195,7 +215,7 @@
         q2: "Can I keep my settings when updating?",
         a2: "For v1.3.8.5 or earlier, run the installer manually. If you installed the newer interface in 1.6.0–1.6.3, leave the uninstall option checked. Your settings, API keys and downloaded models are preserved. New installations prefer a non-system drive.",
         q3: "How do I frame text and see bookmarks in SteamVR?",
-        a3: "Desktop mode works without a headset. In SteamVR, check headset and controller tracking, then hold both grips to frame text. The capture language has its own setting. Hold the left trigger and raise your wrist to open bookmarks. They stay open when you release the trigger. You can disable this gesture in the Mio panel under VR gestures. Bookmarks and translation history last for the current session.",
+        a3: "Desktop mode works without a headset. In SteamVR, hold both grips to frame text. Hold the left trigger and raise your wrist to view bookmarks. Placed captions stay in your tracking space, so you may need to reposition them after teleporting. Bookmarks and ordinary history expire with the session. Find saved pins in Pinned moments.",
         q4: "Do I need voice models or a GPU?",
         a4: "Edge online recognition and Qwen3-ASR work without local models. Download SenseVoice and speech synthesis models as needed. Existing models are reused. CPU is the default. For GPU acceleration, Settings can check your NVIDIA driver and install PyTorch with CUDA.",
         q5: "How can others hear my speech in VRChat?",
@@ -205,9 +225,15 @@
         home: "ホームへ",
         language: "表示言語",
         title: "ダウンロード",
-        download: "Windows 版をダウンロード",
+        download: "GitHub（中国本土では速度制限あり）",
+        downloadChina: "中国本土向け（海外では速度制限あり）",
+        downloadSmart: "Windows 版を自動選択でダウンロード",
+        downloadLoading: "ダウンロードを準備中…",
+        downloadPending: "次のバージョンで公開予定",
+        downloadNotice: "自動選択では Country.is で接続地域を確認します。手動で選ぶと確認を省略できます。",
+        downloadFailed: "中国本土向けの配信元に接続できないため、GitHub に切り替えました。",
         history: "過去のバージョン",
-        install: "新規インストールと更新には同じファイルを使います。更新前に MioVRCT を終了してください。",
+        install: "新規インストールと更新には同じインストーラーを使います。更新前に MioVRCT を終了してください。オフライン音声モデルは設定から必要なものだけダウンロードできます。",
         heading: "行をまたぐ文もまとめて翻訳",
         desc: "案内板を囲むと、同じ段落で折り返された文をまとめて翻訳します。原文の各行の位置、幅、傾きに合わせて訳文を配置し、原文の透けや隣の行との重なりを抑えます。",
         example: "左側の 3 行は一つの案内文として翻訳し、右側の会話は話者ごとに分けて表示します。",
@@ -222,7 +248,7 @@
         q2: "更新しても設定は残りますか？",
         a2: "v1.3.8.5 以前の方は手動でインストーラーを実行してください。1.6.0～1.6.3 の新 UI 版をお使いの場合は、アンインストールのチェックを付けたまま進めてください。設定、API キー、取得済みモデルは残ります。新規インストール時はシステムドライブ以外が優先されます。",
         q3: "SteamVR での撮影とブックマークの使い方は？",
-        a3: "デスクトップではヘッドセットは不要です。SteamVR でヘッドセットとコントローラーの追跡を確認し、両方のグリップを押して範囲を指定します。撮影時の言語は個別に設定できます。左トリガーを押しながら手首を上げるとブックマークが開き、離しても表示が続きます。Mio パネルの VR ジェスチャー設定で無効にできます。ブックマークと翻訳履歴はセッション中のみ保持されます。",
+        a3: "デスクトップではヘッドセットは不要です。SteamVR では両方のグリップを長押しして範囲を指定し、左トリガーを押しながら手首を上げるとブックマークが開きます。字幕はトラッキング空間に固定されるため、テレポート後は再配置が必要な場合があります。通常の履歴とブックマークはセッション中のみ残ります。保存した内容は「ピン留めの記録」で確認できます。",
         q4: "音声モデルや GPU は必要ですか？",
         a4: "オンラインの Edge 音声認識と Qwen3-ASR はローカルモデルなしで使えます。SenseVoice や音声合成モデルは必要に応じてダウンロードし、取得済みのモデルを再利用できます。標準は CPU です。設定から NVIDIA ドライバーを確認し、CUDA 版 PyTorch を導入できます。",
         q5: "VRChat で相手に読み上げ音声を届けるには？",
@@ -232,9 +258,15 @@
         home: "Главная",
         language: "Язык сайта",
         title: "Скачать",
-        download: "Скачать для Windows",
+        download: "GitHub (медленнее в Китае)",
+        downloadChina: "Китай (медленнее за рубежом)",
+        downloadSmart: "Скачать для Windows автоматически",
+        downloadLoading: "Подготовка загрузки…",
+        downloadPending: "Ожидает новой версии",
+        downloadNotice: "При автовыборе Country.is определяет регион сети. При ручном выборе проверки нет.",
+        downloadFailed: "Сервер в Китае недоступен. Загрузка с GitHub.",
         history: "Прошлые версии",
-        install: "Один установщик для первой установки и обновления. Перед обновлением закройте MioVRCT.",
+        install: "Перед обновлением закройте MioVRCT. Для установки и обновления используется один файл. Автономные голосовые модели можно загрузить в настройках.",
         heading: "Перевод без разрывов фраз",
         desc: "Выделите надпись на вывеске. MioVRCT переведёт строки одного абзаца вместе и разместит перевод с учётом ширины, положения и наклона каждой строки, чтобы лучше скрыть оригинал и уменьшить наложение текста.",
         example: "Три строки слева образуют одну инструкцию. Справа реплики двух собеседников остаются раздельными.",
@@ -249,7 +281,7 @@
         q2: "Сохранятся ли настройки при обновлении?",
         a2: "Для v1.3.8.5 и более ранних версий запустите установщик вручную. Если у вас версия 1.6.0–1.6.3 с новым интерфейсом, оставьте галочку удаления этой версии. Настройки, ключи API и модели сохранятся. При первой установке предпочтение отдаётся несистемному диску.",
         q3: "Как выделить текст и открыть закладки в SteamVR?",
-        a3: "На рабочем столе шлем не нужен. В SteamVR проверьте отслеживание шлема и контроллеров и зажмите обе кнопки захвата. Язык снимков настраивается отдельно. Чтобы открыть закладки, удерживайте левый курок и поднимите запястье. Панель останется открытой. Жест можно отключить на панели Mio в настройках жестов VR. Закладки и история перевода хранятся до конца сеанса.",
+        a3: "На рабочем столе шлем не нужен. В SteamVR зажмите обе кнопки захвата для выбора области. Чтобы открыть закладки, удерживайте левый триггер и поднимите запястье. Субтитры закреплены в зоне отслеживания, после телепортации их иногда нужно переместить. Обычная история и закладки доступны до конца сеанса. Заметки остаются в разделе «Сохранённые моменты».",
         q4: "Нужны ли модели речи или видеокарта?",
         a4: "Онлайн-распознавание Edge и Qwen3-ASR работает без локальных моделей. Модели SenseVoice и синтеза речи загружаются по мере необходимости. Ранее загруженные модели используются повторно. По умолчанию работает процессор. В настройках можно проверить драйвер NVIDIA и установить PyTorch с CUDA.",
         q5: "Как передать озвученный текст в VRChat?",
@@ -259,9 +291,15 @@
         home: "홈으로",
         language: "웹사이트 언어",
         title: "다운로드",
-        download: "Windows용 다운로드",
+        download: "GitHub 다운로드 (중국 본토 속도 제한)",
+        downloadChina: "중국 본토 다운로드 (해외 속도 제한)",
+        downloadSmart: "Windows용 자동 다운로드",
+        downloadLoading: "다운로드 준비 중…",
+        downloadPending: "새 버전 준비 중",
+        downloadNotice: "자동 다운로드는 Country.is로 네트워크 지역을 확인합니다. 직접 선택하면 확인을 건너뜁니다.",
+        downloadFailed: "중국 본토 서버를 사용할 수 없어 GitHub로 전환했습니다.",
         history: "이전 버전",
-        install: "새로 설치하거나 업데이트할 때 같은 설치 파일을 사용합니다. 업데이트 전에 MioVRCT를 종료하세요.",
+        install: "설치와 업데이트에 같은 파일을 사용합니다. 업데이트 전에 MioVRCT를 종료하세요. 오프라인 음성 모델은 설정에서 필요한 것만 다운로드할 수 있습니다.",
         heading: "여러 줄에 걸친 문장을 한 번에",
         desc: "안내판을 선택하면 같은 문단에서 줄이 바뀐 문장을 함께 번역합니다. 각 줄의 위치와 너비, 기울기에 맞춰 번역문을 배치해 원문이 비치거나 옆줄과 겹치는 현상을 줄입니다.",
         example: "왼쪽의 세 줄은 하나의 안내문으로 번역하고, 오른쪽 두 사람의 대화는 따로 표시합니다.",
@@ -276,7 +314,7 @@
         q2: "업데이트해도 설정이 유지되나요?",
         a2: "v1.3.8.5 이전 버전과 해당 버전은 설치 파일을 직접 실행하세요. 1.6.0~1.6.3의 새 UI 버전을 설치했다면 제거 옵션을 선택한 상태로 진행하세요. 설정과 API 키, 다운로드한 모델은 유지됩니다. 새로 설치할 때는 시스템 드라이브 이외의 위치가 우선됩니다.",
         q3: "SteamVR에서 영역 선택과 북마크는 어떻게 사용하나요?",
-        a3: "데스크톱에서는 헤드셋이 필요 없습니다. SteamVR에서 헤드셋과 컨트롤러 추적을 확인하고 양쪽 그립을 길게 눌러 영역을 선택하세요. 캡처 언어는 따로 설정할 수 있습니다. 왼쪽 트리거를 누른 채 손목을 올리면 북마크가 열리고 손을 떼도 유지됩니다. Mio 패널의 VR 제스처 설정에서 끌 수 있습니다. 북마크와 번역 기록은 현재 세션에만 남습니다.",
+        a3: "데스크톱에서는 헤드셋이 필요 없습니다. SteamVR에서 양쪽 그립을 길게 눌러 영역을 지정하세요. 왼쪽 트리거를 누른 채 손목을 올리면 북마크가 열립니다. 자막은 추적 공간에 고정되므로 순간 이동 후 다시 배치해야 할 수 있습니다. 일반 기록과 북마크는 현재 세션에만 남습니다. 저장한 내용은 ‘고정한 기록’에서 확인하세요.",
         q4: "음성 모델이나 GPU가 필요한가요?",
         a4: "온라인 Edge 음성 인식과 Qwen3-ASR은 로컬 모델 없이 사용합니다. SenseVoice 및 음성 합성 모델은 필요할 때 다운로드하며 기존 모델은 재사용합니다. 기본값은 CPU입니다. 설정에서 NVIDIA 드라이버를 확인하고 CUDA용 PyTorch를 설치할 수 있습니다.",
         q5: "VRChat에서 다른 사람에게 음성 읽기를 들려주려면?",
@@ -309,5 +347,6 @@
     });
     applyLanguage(initialLanguage());
   </script>
+  <script src="../assets/download-routes.js?v=2"></script>
 </body>
 </html>
