@@ -1,5 +1,5 @@
 {
-  "version": "2026.04.28",
+  "version": "2026.12.21",
   "source": "official",
   "description": "Official ASR correction rules downloaded on demand.",
   "entries": [
@@ -9,26 +9,46 @@
         "VR chat",
         "Vrchat",
         "VR Cat",
-        "VRCat",
-        "VR恰特"
+        "VRCat"
       ],
       "mode": "substring"
+    },
+    {
+      "replacement": "VRChat",
+      "patterns": [
+        "VR恰特"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "OSC",
       "patterns": [
         "O S C"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "VRC",
       "patterns": [
-        "V R C",
+        "V R C"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "VRC",
+      "patterns": [
         "微儿西",
         "微阿西"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "VRCX",
@@ -36,7 +56,8 @@
         "V R C X",
         "V R C ex"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "PhysBones",
@@ -54,22 +75,23 @@
       "patterns": [
         "F B T"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "EAC",
       "patterns": [
         "E A C"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "Mio Translator",
       "patterns": [
         "Mio translator"
       ],
-      "mode": "substring",
-      "case_sensitive": false
+      "mode": "substring"
     },
     {
       "replacement": "ChatGPT",
@@ -77,32 +99,50 @@
         "Chat G P T",
         "Chat GPT",
         "チャットGPT",
-        "チャット G P T",
+        "チャット G P T"
+      ],
+      "mode": "substring"
+    },
+    {
+      "replacement": "ChatGPT",
+      "patterns": [
         "拆GPT",
         "恰GPT",
         "茶GPT"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "GPT",
       "patterns": [
         "G P T"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "DeepSeek",
       "patterns": [
         "Deep Seek",
         "Deep Seeker",
-        "ディープシーク",
-        "迪普希克",
-        "迪普西克",
-        "深度求索",
-        "深度搜索"
+        "ディープシーク"
       ],
       "mode": "substring"
+    },
+    {
+      "replacement": "DeepSeek",
+      "patterns": [
+        "迪普希克",
+        "迪普西克",
+        "深度求索"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "Claude",
@@ -144,28 +184,32 @@
       "patterns": [
         "L L M"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "AGI",
       "patterns": [
         "A G I"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "RAG",
       "patterns": [
         "R A G"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "API",
       "patterns": [
         "A P I"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "AI",
@@ -176,7 +220,8 @@
       "languages": [
         "zh",
         "en"
-      ]
+      ],
+      "case_sensitive": true
     },
     {
       "replacement": "大模型",
@@ -204,9 +249,7 @@
     {
       "replacement": "提示词",
       "patterns": [
-        "提示次",
-        "提示辞",
-        "prompt"
+        "提示辞"
       ],
       "mode": "substring",
       "languages": [
@@ -216,7 +259,14 @@
     {
       "replacement": "yyds",
       "patterns": [
-        "y y d s",
+        "y y d s"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "yyds",
+      "patterns": [
         "YYDS"
       ],
       "mode": "substring"
@@ -227,13 +277,13 @@
         "M B T I",
         "M B T"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "E人",
       "patterns": [
         "e人",
-        "易人",
         "E型人"
       ],
       "mode": "substring",
@@ -245,7 +295,6 @@
       "replacement": "I人",
       "patterns": [
         "i人",
-        "艾人",
         "I型人"
       ],
       "mode": "substring",
@@ -266,48 +315,11 @@
       ]
     },
     {
-      "replacement": "破防",
-      "patterns": [
-        "泼防",
-        "破法",
-        "破风"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "拿捏",
-      "patterns": [
-        "纳捏",
-        "那捏",
-        "拿你"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "整活",
-      "patterns": [
-        "整合",
-        "整火",
-        "争活"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "显眼包",
       "patterns": [
         "现眼包",
         "鲜眼包",
-        "宪眼包",
-        "显眼包本人"
+        "宪眼包"
       ],
       "mode": "substring",
       "languages": [
@@ -338,18 +350,6 @@
       ]
     },
     {
-      "replacement": "发癫",
-      "patterns": [
-        "发颠",
-        "发颤",
-        "发巅"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "草台班子",
       "patterns": [
         "草台板子",
@@ -365,21 +365,7 @@
       "patterns": [
         "情绪假值",
         "情绪嫁值",
-        "提供情绪价值",
         "情绪價值"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "班味",
-      "patterns": [
-        "搬味",
-        "般味",
-        "班味儿",
-        "上班味"
       ],
       "mode": "substring",
       "languages": [
@@ -398,25 +384,10 @@
       ]
     },
     {
-      "replacement": "搭子",
-      "patterns": [
-        "答子",
-        "塔子",
-        "饭搭子",
-        "游戏搭子",
-        "聊天搭子"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "松弛感",
       "patterns": [
         "松驰感",
-        "松弛赶",
-        "松弛感拉满"
+        "松弛赶"
       ],
       "mode": "substring",
       "languages": [
@@ -457,48 +428,40 @@
       ]
     },
     {
-      "replacement": "内卷",
-      "patterns": [
-        "内娟",
-        "内圈"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "PUA",
       "patterns": [
         "P U A"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "OOTD",
       "patterns": [
-        "O O T D",
+        "O O T D"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "OOTD",
+      "patterns": [
         "outfit of the day"
       ],
       "mode": "substring"
     },
     {
-      "replacement": "八千代",
+      "replacement": "VTuber",
       "patterns": [
-        "8000代"
+        "V Tuber",
+        "B Tuber"
       ],
       "mode": "substring",
-      "languages": [
-        "ja",
-        "zh",
-        "en"
-      ]
+      "case_sensitive": true
     },
     {
       "replacement": "VTuber",
       "patterns": [
-        "V Tuber",
-        "B Tuber",
         "VTUBER",
         "ビーチューバー",
         "ブイチューバー"
@@ -510,8 +473,6 @@
       "patterns": [
         "虹さんじ",
         "ニジさんじ",
-        "にじ三時",
-        "虹三時",
         "虹サンジ"
       ],
       "mode": "substring",
@@ -545,16 +506,6 @@
       ]
     },
     {
-      "replacement": "推し",
-      "patterns": [
-        "押し"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "推し活",
       "patterns": [
         "押し活",
@@ -577,32 +528,9 @@
       ]
     },
     {
-      "replacement": "スパチャ",
-      "patterns": [
-        "スーパーチャット",
-        "スーパー チャット"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "切り抜き",
       "patterns": [
         "切り貫き"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "同接",
-      "patterns": [
-        "同席",
-        "同接続",
-        "どう接"
       ],
       "mode": "substring",
       "languages": [
@@ -614,18 +542,6 @@
       "patterns": [
         "メンバーシプ",
         "メンバー ship"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "エモい",
-      "patterns": [
-        "絵もいい",
-        "絵も良い",
-        "えもい"
       ],
       "mode": "substring",
       "languages": [
@@ -654,16 +570,6 @@
       ]
     },
     {
-      "replacement": "バズる",
-      "patterns": [
-        "ばずる"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "サブスク",
       "patterns": [
         "サブ スク"
@@ -678,17 +584,6 @@
       "patterns": [
         "インフルエンサ",
         "インフルエンザー"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "フォロバ",
-      "patterns": [
-        "フォロー バック",
-        "フォローバック"
       ],
       "mode": "substring",
       "languages": [
@@ -731,8 +626,7 @@
     {
       "replacement": "フルトラ",
       "patterns": [
-        "フル トラ",
-        "フルトラッキング"
+        "フル トラ"
       ],
       "mode": "substring",
       "languages": [
@@ -742,8 +636,7 @@
     {
       "replacement": "ハーフトラ",
       "patterns": [
-        "ハーフ トラ",
-        "ハーフトラッキング"
+        "ハーフ トラ"
       ],
       "mode": "substring",
       "languages": [
@@ -777,19 +670,28 @@
       "patterns": [
         "N P C"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "GG",
       "patterns": [
         "G G"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "GG WP",
       "patterns": [
-        "G G W P",
+        "G G W P"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "GG WP",
+      "patterns": [
         "gg w p"
       ],
       "mode": "substring"
@@ -799,54 +701,68 @@
       "patterns": [
         "A F K"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "POV",
       "patterns": [
         "P O V"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "GOAT",
       "patterns": [
         "G O A T"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "NGL",
       "patterns": [
         "N G L"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "LMAO",
       "patterns": [
         "L M A O"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "IRL",
       "patterns": [
         "I R L"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "IYKYK",
       "patterns": [
         "I Y K Y K"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "TL;DR",
       "patterns": [
-        "T L D R",
+        "T L D R"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "TL;DR",
+      "patterns": [
         "tl dr"
       ],
       "mode": "substring"
@@ -856,18 +772,8 @@
       "patterns": [
         "F O M O"
       ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "Rizz",
-      "patterns": [
-        "Riz",
-        "Ryz"
-      ],
       "mode": "substring",
-      "languages": [
-        "en"
-      ]
+      "case_sensitive": true
     },
     {
       "replacement": "situationship",
@@ -883,7 +789,6 @@
     {
       "replacement": "鬼滅の刃",
       "patterns": [
-        "鬼滅のは",
         "鬼滅の葉",
         "きめつのやいば"
       ],
@@ -896,7 +801,6 @@
       "replacement": "竈門炭治郎",
       "patterns": [
         "炭次郎",
-        "炭治郎",
         "たん治郎",
         "かまどたんじろう"
       ],
@@ -908,9 +812,7 @@
     {
       "replacement": "竈門禰豆子",
       "patterns": [
-        "ねずこ",
         "ねずっこ",
-        "禰豆子",
         "禰塚子"
       ],
       "mode": "substring",
@@ -921,7 +823,6 @@
     {
       "replacement": "我妻善逸",
       "patterns": [
-        "善逸",
         "ぜんいつ",
         "ぜん逸"
       ],
@@ -933,7 +834,6 @@
     {
       "replacement": "嘴平伊之助",
       "patterns": [
-        "伊之助",
         "いのすけ",
         "い之助"
       ],
@@ -943,25 +843,10 @@
       ]
     },
     {
-      "replacement": "鬼舞辻無惨",
-      "patterns": [
-        "無惨",
-        "むざん",
-        "無残",
-        "むさん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "煉獄杏寿郎",
       "patterns": [
-        "煉獄さん",
         "れんごく",
-        "レンゴク",
-        "炎柱"
+        "レンゴク"
       ],
       "mode": "substring",
       "languages": [
@@ -971,9 +856,7 @@
     {
       "replacement": "宇髄天元",
       "patterns": [
-        "うずい",
-        "宇随",
-        "音柱"
+        "宇随"
       ],
       "mode": "substring",
       "languages": [
@@ -983,9 +866,7 @@
     {
       "replacement": "時透無一郎",
       "patterns": [
-        "ときとう",
-        "霞柱",
-        "時透"
+        "ときとう"
       ],
       "mode": "substring",
       "languages": [
@@ -995,9 +876,7 @@
     {
       "replacement": "甘露寺蜜璃",
       "patterns": [
-        "かんろじ",
-        "恋柱",
-        "蜜璃"
+        "かんろじ"
       ],
       "mode": "substring",
       "languages": [
@@ -1019,8 +898,6 @@
     {
       "replacement": "虎杖悠仁",
       "patterns": [
-        "虎杖",
-        "いたどり",
         "伊太刀"
       ],
       "mode": "substring",
@@ -1031,8 +908,6 @@
     {
       "replacement": "五条悟",
       "patterns": [
-        "ごじょう",
-        "五条先生",
         "五城悟"
       ],
       "mode": "substring",
@@ -1043,7 +918,6 @@
     {
       "replacement": "伏黒恵",
       "patterns": [
-        "伏黒",
         "ふしぐろ",
         "伏栗"
       ],
@@ -1055,7 +929,6 @@
     {
       "replacement": "釘崎野薔薇",
       "patterns": [
-        "釘崎",
         "くぎさき",
         "釘嵜"
       ],
@@ -1067,9 +940,6 @@
     {
       "replacement": "両面宿儺",
       "patterns": [
-        "宿儺",
-        "すくな",
-        "宿名",
         "両面すくな"
       ],
       "mode": "substring",
@@ -1080,21 +950,8 @@
     {
       "replacement": "乙骨憂太",
       "patterns": [
-        "乙骨",
         "おっこつ",
         "乙骨ゆうた"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "東堂葵",
-      "patterns": [
-        "東堂",
-        "とうどう",
-        "トウドウ"
       ],
       "mode": "substring",
       "languages": [
@@ -1116,20 +973,7 @@
     {
       "replacement": "エレン・イェーガー",
       "patterns": [
-        "エレン",
-        "エレン・イエーガー",
-        "イェーガー"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ミカサ・アッカーマン",
-      "patterns": [
-        "ミカサ",
-        "アッカーマン"
+        "エレン・イエーガー"
       ],
       "mode": "substring",
       "languages": [
@@ -1140,8 +984,7 @@
       "replacement": "リヴァイ",
       "patterns": [
         "リバイ",
-        "リビアイ",
-        "リヴァイ兵長"
+        "リビアイ"
       ],
       "mode": "substring",
       "languages": [
@@ -1174,8 +1017,7 @@
     {
       "replacement": "フリーレン",
       "patterns": [
-        "フリレン",
-        "フリーレン"
+        "フリレン"
       ],
       "mode": "substring",
       "languages": [
@@ -1241,31 +1083,7 @@
       "replacement": "アーニャ",
       "patterns": [
         "あーにゃ",
-        "アニャ",
-        "アーニャ・フォージャー"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ロイド・フォージャー",
-      "patterns": [
-        "ロイド",
-        "黄昏"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ヨル・フォージャー",
-      "patterns": [
-        "ヨル",
-        "ヨルさん",
-        "夜"
+        "アニャ"
       ],
       "mode": "substring",
       "languages": [
@@ -1285,34 +1103,8 @@
       ]
     },
     {
-      "replacement": "後藤ひとり",
-      "patterns": [
-        "後藤",
-        "ぼっちちゃん",
-        "ひとりちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "山田リョウ",
-      "patterns": [
-        "リョウ",
-        "りょうさん",
-        "山田"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "喜多郁代",
       "patterns": [
-        "きたちゃん",
-        "喜多",
         "きたいくよ"
       ],
       "mode": "substring",
@@ -1335,8 +1127,7 @@
     {
       "replacement": "ライオス",
       "patterns": [
-        "らいおす",
-        "ライオス・トーデン"
+        "らいおす"
       ],
       "mode": "substring",
       "languages": [
@@ -1346,7 +1137,6 @@
     {
       "replacement": "マルシル",
       "patterns": [
-        "マルシル・ドナト",
         "まるしる"
       ],
       "mode": "substring",
@@ -1377,67 +1167,11 @@
       ]
     },
     {
-      "replacement": "デンジ",
-      "patterns": [
-        "でんじ",
-        "電地"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "パワー",
-      "patterns": [
-        "ぱわー"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "マキマ",
-      "patterns": [
-        "まきま",
-        "牧間"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "リコリス・リコイル",
       "patterns": [
         "リコリコ",
         "リコリスリコイル",
         "lycoris recoil"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "井ノ上たきな",
-      "patterns": [
-        "たきな",
-        "タキナ",
-        "たきなちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "錦木千束",
-      "patterns": [
-        "ちさと",
-        "チサト",
-        "千束"
       ],
       "mode": "substring",
       "languages": [
@@ -1459,7 +1193,6 @@
     {
       "replacement": "四宮かぐや",
       "patterns": [
-        "四宮",
         "しのみやかぐや",
         "四の宮かぐや"
       ],
@@ -1471,7 +1204,6 @@
     {
       "replacement": "白銀御行",
       "patterns": [
-        "白銀",
         "しろがねみゆき",
         "白銀みゆき"
       ],
@@ -1481,23 +1213,9 @@
       ]
     },
     {
-      "replacement": "藤原千花",
-      "patterns": [
-        "藤原",
-        "ちかちゃん",
-        "藤原ちか"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "石上優",
       "patterns": [
-        "石上",
-        "いしがみゆう",
-        "石上ゆう"
+        "いしがみゆう"
       ],
       "mode": "substring",
       "languages": [
@@ -1507,8 +1225,6 @@
     {
       "replacement": "早坂愛",
       "patterns": [
-        "早坂",
-        "はやさか",
         "はやさかあい"
       ],
       "mode": "substring",
@@ -1522,20 +1238,7 @@
         "超かぐや姫",
         "超香具夜姫",
         "超カグヤ姫",
-        "超かぐや",
         "長かぐや姫"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "かぐや",
-      "patterns": [
-        "香具夜",
-        "カグヤ",
-        "かぐや姫"
       ],
       "mode": "substring",
       "languages": [
@@ -1610,66 +1313,8 @@
       ]
     },
     {
-      "replacement": "ONE PIECE",
-      "patterns": [
-        "One Piece",
-        "ワンピース"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "モンキー・D・ルフィ",
-      "patterns": [
-        "ルフィ",
-        "麦わらのルフィ",
-        "ルフィー"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ロロノア・ゾロ",
-      "patterns": [
-        "ゾロ",
-        "ゾロさん",
-        "三刀流"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ヴィンスモーク・サンジ",
-      "patterns": [
-        "サンジ",
-        "さんじ",
-        "料理長"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ニコ・ロビン",
-      "patterns": [
-        "ロビン",
-        "ロビンさん",
-        "考古学者"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "覇気",
       "patterns": [
-        "はき",
-        "刷気",
         "破気"
       ],
       "mode": "substring",
@@ -1692,7 +1337,6 @@
     {
       "replacement": "四皇",
       "patterns": [
-        "よんこう",
         "四王",
         "4皇"
       ],
@@ -1716,7 +1360,6 @@
     {
       "replacement": "麦わら海賊団",
       "patterns": [
-        "麦わら",
         "むぎわら海賊団",
         "麦藁海賊団"
       ],
@@ -1748,21 +1391,8 @@
       ]
     },
     {
-      "replacement": "うずまきナルト",
-      "patterns": [
-        "ナルト",
-        "なると"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "うちはサスケ",
       "patterns": [
-        "サスケ",
-        "サスケくん",
         "うちはさすけ"
       ],
       "mode": "substring",
@@ -1793,58 +1423,9 @@
       ]
     },
     {
-      "replacement": "木ノ葉隠れ",
-      "patterns": [
-        "木の葉",
-        "このは",
-        "コノハ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "暁",
-      "patterns": [
-        "アカツキ",
-        "あかつき"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "うちはイタチ",
       "patterns": [
-        "イタチ",
-        "いたち",
         "うちはいたち"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "はたけカカシ",
-      "patterns": [
-        "カカシ",
-        "かかし先生",
-        "カカシ先生"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "孫悟空",
-      "patterns": [
-        "ごくう",
-        "語句",
-        "悟空"
       ],
       "mode": "substring",
       "languages": [
@@ -1901,19 +1482,7 @@
     {
       "replacement": "フリーザ",
       "patterns": [
-        "フリーザー",
         "フリーサ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "セル",
-      "patterns": [
-        "せる",
-        "セル完全体"
       ],
       "mode": "substring",
       "languages": [
@@ -1923,8 +1492,7 @@
     {
       "replacement": "魔人ブウ",
       "patterns": [
-        "まじんぶう",
-        "魔人ブー"
+        "まじんぶう"
       ],
       "mode": "substring",
       "languages": [
@@ -1946,32 +1514,7 @@
     {
       "replacement": "エミリア",
       "patterns": [
-        "えみりあ",
-        "エミリア様"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "レム",
-      "patterns": [
-        "rem",
-        "れむ",
-        "レムさん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ラム",
-      "patterns": [
-        "ram",
-        "らむ",
-        "ラムさん"
+        "えみりあ"
       ],
       "mode": "substring",
       "languages": [
@@ -1982,7 +1525,6 @@
       "replacement": "ベアトリス",
       "patterns": [
         "ベアトリクス",
-        "ベアちゃん",
         "べあとりす"
       ],
       "mode": "substring",
@@ -1994,32 +1536,7 @@
       "replacement": "ソードアート・オンライン",
       "patterns": [
         "SAO",
-        "ソードアート",
         "ソードアートオンライン"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "キリト",
-      "patterns": [
-        "きりと",
-        "キリトくん",
-        "黒の剣士"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "アスナ",
-      "patterns": [
-        "あすな",
-        "アスナちゃん",
-        "閃光"
       ],
       "mode": "substring",
       "languages": [
@@ -2041,30 +1558,7 @@
     {
       "replacement": "リムル",
       "patterns": [
-        "リムル様",
         "rimuru"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "シオン",
-      "patterns": [
-        "しおん",
-        "シオンさん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ミリム",
-      "patterns": [
-        "みりむ",
-        "ミリムちゃん"
       ],
       "mode": "substring",
       "languages": [
@@ -2075,20 +1569,7 @@
       "replacement": "盾の勇者の成り上がり",
       "patterns": [
         "盾勇者",
-        "たての勇者",
-        "盾の勇者"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "岩谷尚文",
-      "patterns": [
-        "ナオフミ",
-        "なおふみ",
-        "岩谷"
+        "たての勇者"
       ],
       "mode": "substring",
       "languages": [
@@ -2098,8 +1579,7 @@
     {
       "replacement": "ラフタリア",
       "patterns": [
-        "らふたりあ",
-        "ラフタリアちゃん"
+        "らふたりあ"
       ],
       "mode": "substring",
       "languages": [
@@ -2120,19 +1600,7 @@
     {
       "replacement": "ルーデウス",
       "patterns": [
-        "るーでうす",
-        "ルーデウスさん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "エリス",
-      "patterns": [
-        "えりす",
-        "エリスさん"
+        "るーでうす"
       ],
       "mode": "substring",
       "languages": [
@@ -2142,9 +1610,7 @@
     {
       "replacement": "シルフィ",
       "patterns": [
-        "しるふぃ",
-        "シルフィエット",
-        "シルフィちゃん"
+        "しるふぃ"
       ],
       "mode": "substring",
       "languages": [
@@ -2154,8 +1620,7 @@
     {
       "replacement": "魔法少女まどか☆マギカ",
       "patterns": [
-        "まどマギ",
-        "まどかマギカ"
+        "まどマギ"
       ],
       "mode": "substring",
       "languages": [
@@ -2165,19 +1630,7 @@
     {
       "replacement": "暁美ほむら",
       "patterns": [
-        "ほむら",
         "ほむほむ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "鹿目まどか",
-      "patterns": [
-        "まどか",
-        "まどかちゃん"
       ],
       "mode": "substring",
       "languages": [
@@ -2187,9 +1640,7 @@
     {
       "replacement": "原神",
       "patterns": [
-        "元神",
-        "げんしん",
-        "原神impact"
+        "元神"
       ],
       "mode": "substring",
       "languages": [
@@ -2212,8 +1663,7 @@
       "replacement": "パイモン",
       "patterns": [
         "ぱいもん",
-        "Paimon",
-        "パイモンさん"
+        "Paimon"
       ],
       "mode": "substring",
       "languages": [
@@ -2234,8 +1684,7 @@
     {
       "replacement": "神里綾華",
       "patterns": [
-        "かみさとあやか",
-        "綾華"
+        "かみさとあやか"
       ],
       "mode": "substring",
       "languages": [
@@ -2245,9 +1694,7 @@
     {
       "replacement": "八重神子",
       "patterns": [
-        "やえみこ",
-        "八重さん",
-        "神子"
+        "やえみこ"
       ],
       "mode": "substring",
       "languages": [
@@ -2269,7 +1716,6 @@
       "replacement": "鍾離",
       "patterns": [
         "ジョンリー",
-        "しょうり",
         "鐘離"
       ],
       "mode": "substring",
@@ -2280,7 +1726,6 @@
     {
       "replacement": "ナヴィア",
       "patterns": [
-        "なびあ",
         "Navia"
       ],
       "mode": "substring",
@@ -2349,8 +1794,7 @@
       "replacement": "崩坏星穹铁道",
       "patterns": [
         "崩铁",
-        "星铁",
-        "崩坏星穹"
+        "星铁"
       ],
       "mode": "substring",
       "languages": [
@@ -2372,8 +1816,6 @@
     {
       "replacement": "绝区零",
       "patterns": [
-        "绝零",
-        "区零",
         "ZZZ"
       ],
       "mode": "substring",
@@ -2408,7 +1850,6 @@
     {
       "replacement": "ブルーアーカイブ",
       "patterns": [
-        "ブルアカ",
         "blue archive",
         "ブルー アーカイブ"
       ],
@@ -2454,7 +1895,6 @@
     {
       "replacement": "エンダードラゴン",
       "patterns": [
-        "エンダードラゴン",
         "エンドラ"
       ],
       "mode": "substring",
@@ -2465,7 +1905,6 @@
     {
       "replacement": "ネザー",
       "patterns": [
-        "ネザー",
         "ネーザー"
       ],
       "mode": "substring",
@@ -2476,7 +1915,6 @@
     {
       "replacement": "エンダーマン",
       "patterns": [
-        "エンダーマン",
         "エンダーマーン"
       ],
       "mode": "substring",
@@ -2553,9 +1991,7 @@
     {
       "replacement": "ヴァロラント",
       "patterns": [
-        "バロラント",
-        "ヴァロ",
-        "バロ"
+        "バロラント"
       ],
       "mode": "substring",
       "languages": [
@@ -2576,19 +2012,7 @@
     {
       "replacement": "レイナ",
       "patterns": [
-        "れいな",
         "Reyna"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "セージ",
-      "patterns": [
-        "せいじ",
-        "Sage"
       ],
       "mode": "substring",
       "languages": [
@@ -2609,7 +2033,6 @@
     {
       "replacement": "リーグ・オブ・レジェンド",
       "patterns": [
-        "LoL",
         "リーグオブレジェンド"
       ],
       "mode": "substring",
@@ -2631,8 +2054,7 @@
     {
       "replacement": "フォートナイト",
       "patterns": [
-        "フォート ナイト",
-        "フォトナ"
+        "フォート ナイト"
       ],
       "mode": "substring",
       "languages": [
@@ -2676,7 +2098,6 @@
       "replacement": "ファイナルファンタジー",
       "patterns": [
         "Final Fantasy",
-        "FF",
         "ファイナル ファンタジー"
       ],
       "mode": "substring",
@@ -2698,7 +2119,6 @@
     {
       "replacement": "ゼルダの伝説",
       "patterns": [
-        "ゼルダ",
         "The Legend of Zelda",
         "ゼルダ伝説"
       ],
@@ -2710,7 +2130,6 @@
     {
       "replacement": "スプラトゥーン",
       "patterns": [
-        "スプラ",
         "Splatoon"
       ],
       "mode": "substring",
@@ -2733,7 +2152,6 @@
       "replacement": "あつまれ どうぶつの森",
       "patterns": [
         "あつ森",
-        "どうぶつの森",
         "Animal Crossing"
       ],
       "mode": "substring",
@@ -2766,8 +2184,6 @@
     {
       "replacement": "光遇",
       "patterns": [
-        "光愈",
-        "光欲",
         "Sky游戏"
       ],
       "mode": "substring",
@@ -2791,14 +2207,16 @@
       "patterns": [
         "G P U"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "CPU",
       "patterns": [
         "C P U"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "SSD",
@@ -2809,13 +2227,13 @@
       "languages": [
         "en",
         "zh"
-      ]
+      ],
+      "case_sensitive": true
     },
     {
       "replacement": "Wi-Fi",
       "patterns": [
-        "WiFi",
-        "wife"
+        "WiFi"
       ],
       "mode": "substring"
     },
@@ -2829,7 +2247,14 @@
     {
       "replacement": "USB-C",
       "patterns": [
-        "U S B C",
+        "U S B C"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "USB-C",
+      "patterns": [
         "USB C",
         "type c",
         "Type-C"
@@ -2841,12 +2266,12 @@
       "patterns": [
         "R T X"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "Meta Quest",
       "patterns": [
-        "quest",
         "Quest 3",
         "メタクエスト"
       ],
@@ -2890,7 +2315,6 @@
       "replacement": "Instagram",
       "patterns": [
         "インスタ",
-        "insta",
         "instgram"
       ],
       "mode": "substring"
@@ -2913,15 +2337,13 @@
     {
       "replacement": "Patreon",
       "patterns": [
-        "パトレオン",
-        "patron"
+        "パトレオン"
       ],
       "mode": "substring"
     },
     {
       "replacement": "LINE",
       "patterns": [
-        "ライン",
         "line app"
       ],
       "mode": "substring",
@@ -2935,12 +2357,20 @@
       "patterns": [
         "N A T O"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "G7",
       "patterns": [
-        "G 7",
+        "G 7"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "G7",
+      "patterns": [
         "ジー7"
       ],
       "mode": "substring"
@@ -2948,7 +2378,14 @@
     {
       "replacement": "G20",
       "patterns": [
-        "G 20",
+        "G 20"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "G20",
+      "patterns": [
         "ジー20"
       ],
       "mode": "substring"
@@ -2956,7 +2393,14 @@
     {
       "replacement": "SDGs",
       "patterns": [
-        "S D G s",
+        "S D G s"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "SDGs",
+      "patterns": [
         "エスディージーズ"
       ],
       "mode": "substring"
@@ -2966,7 +2410,8 @@
       "patterns": [
         "E S G"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "乌克兰",
@@ -2992,22 +2437,10 @@
       ]
     },
     {
-      "replacement": "芯片",
-      "patterns": [
-        "心片",
-        "新片"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "人工智能",
       "patterns": [
         "人工指能",
-        "人工制能",
-        "人工只能"
+        "人工制能"
       ],
       "mode": "substring",
       "languages": [
@@ -3017,8 +2450,7 @@
     {
       "replacement": "ウクライナ",
       "patterns": [
-        "ウクレイナ",
-        "ウクライナ"
+        "ウクレイナ"
       ],
       "mode": "substring",
       "languages": [
@@ -3050,8 +2482,6 @@
     {
       "replacement": "転生",
       "patterns": [
-        "転成",
-        "てんせい",
         "転聖"
       ],
       "mode": "substring",
@@ -3074,7 +2504,6 @@
     {
       "replacement": "チート",
       "patterns": [
-        "チーと",
         "チィート"
       ],
       "mode": "substring",
@@ -3117,28 +2546,6 @@
       ]
     },
     {
-      "replacement": "ガチャ",
-      "patterns": [
-        "がちゃ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "課金",
-      "patterns": [
-        "家金",
-        "かきん",
-        "過金"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "無課金",
       "patterns": [
         "無家金",
@@ -3174,77 +2581,11 @@
     {
       "replacement": "天井",
       "patterns": [
-        "てんじょう",
-        "天女"
+        "てんじょう"
       ],
       "mode": "substring",
       "languages": [
         "ja"
-      ]
-    },
-    {
-      "replacement": "抽卡",
-      "patterns": [
-        "抽咔",
-        "丑卡"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "保底",
-      "patterns": [
-        "保地",
-        "宝底",
-        "保弟"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "非酋",
-      "patterns": [
-        "非仇"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "欧皇",
-      "patterns": [
-        "哦皇"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "大佬",
-      "patterns": [
-        "大捞",
-        "大牢"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "萌新",
-      "patterns": [
-        "萌心",
-        "蒙新"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
       ]
     },
     {
@@ -3259,7 +2600,6 @@
       "replacement": "初音ミク",
       "patterns": [
         "初音みく",
-        "ミク",
         "はつねみく",
         "Hatsune Miku"
       ],
@@ -3272,7 +2612,6 @@
       "replacement": "鏡音リン",
       "patterns": [
         "鏡音りん",
-        "リン",
         "かがみねりん"
       ],
       "mode": "substring",
@@ -3284,7 +2623,6 @@
       "replacement": "鏡音レン",
       "patterns": [
         "鏡音れん",
-        "レン",
         "かがみねれん"
       ],
       "mode": "substring",
@@ -3295,7 +2633,6 @@
     {
       "replacement": "巡音ルカ",
       "patterns": [
-        "ルカ",
         "めぐりねるか",
         "巡音るか"
       ],
@@ -3318,20 +2655,7 @@
     {
       "replacement": "四国めたん",
       "patterns": [
-        "しこくめたん",
-        "めたんちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "コスプレ",
-      "patterns": [
-        "コスプレイ",
-        "cos",
-        "コス"
+        "しこくめたん"
       ],
       "mode": "substring",
       "languages": [
@@ -3342,8 +2666,7 @@
       "replacement": "コミケ",
       "patterns": [
         "コミックマーケット",
-        "コミッケ",
-        "コミケット"
+        "コミッケ"
       ],
       "mode": "substring",
       "languages": [
@@ -3387,8 +2710,7 @@
       "replacement": "フィギュア",
       "patterns": [
         "フィギア",
-        "フィーギャ",
-        "figure"
+        "フィーギャ"
       ],
       "mode": "substring",
       "languages": [
@@ -3408,19 +2730,7 @@
     {
       "replacement": "オタク",
       "patterns": [
-        "おたく",
         "ヲタク"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "尊い",
-      "patterns": [
-        "とうとい",
-        "尊"
       ],
       "mode": "substring",
       "languages": [
@@ -3438,35 +2748,11 @@
       ]
     },
     {
-      "replacement": "沼る",
-      "patterns": [
-        "ぬまる"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "僕のヒーローアカデミア",
       "patterns": [
         "僕のヒーロー アカデミア",
         "俺のヒーローアカデミア",
-        "ヒロアカ",
         "MHA"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "緑谷出久",
-      "patterns": [
-        "みどりや",
-        "デク",
-        "緑谷",
-        "でく"
       ],
       "mode": "substring",
       "languages": [
@@ -3476,23 +2762,8 @@
     {
       "replacement": "爆豪勝己",
       "patterns": [
-        "爆豪",
         "ばくごう",
-        "かつき",
         "ばくかつ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "轟焦凍",
-      "patterns": [
-        "轟",
-        "とどろき",
-        "しょうと",
-        "ショウト"
       ],
       "mode": "substring",
       "languages": [
@@ -3503,8 +2774,7 @@
       "replacement": "オールマイト",
       "patterns": [
         "オール マイト",
-        "All Might",
-        "オールマイト"
+        "All Might"
       ],
       "mode": "substring",
       "languages": [
@@ -3523,46 +2793,9 @@
       ]
     },
     {
-      "replacement": "麗日お茶子",
-      "patterns": [
-        "お茶子",
-        "うらちゃん",
-        "うらら"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "飯田天哉",
-      "patterns": [
-        "飯田",
-        "いいだ",
-        "テンヤ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "相澤消太",
       "patterns": [
-        "消しゴム先生",
-        "イレイザーヘッド",
-        "あいざわ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "志村菜奈",
-      "patterns": [
-        "しむら",
-        "グラン・トリノ"
+        "イレイザーヘッド"
       ],
       "mode": "substring",
       "languages": [
@@ -3572,8 +2805,6 @@
     {
       "replacement": "死柄木弔",
       "patterns": [
-        "しがらき",
-        "死柄木",
         "シガラキ"
       ],
       "mode": "substring",
@@ -3585,7 +2816,6 @@
       "replacement": "ハイキュー!!",
       "patterns": [
         "ハイキュー",
-        "排球",
         "はいきゅー"
       ],
       "mode": "substring",
@@ -3596,22 +2826,7 @@
     {
       "replacement": "日向翔陽",
       "patterns": [
-        "ひなた",
-        "日向",
-        "しょうよう",
         "ひなたしょうよう"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "影山飛雄",
-      "patterns": [
-        "影山",
-        "かげやま",
-        "とびお"
       ],
       "mode": "substring",
       "languages": [
@@ -3621,44 +2836,7 @@
     {
       "replacement": "烏野高校",
       "patterns": [
-        "からすの高校",
-        "烏野",
-        "カラスノ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "澤村大地",
-      "patterns": [
-        "さわむら",
-        "澤村"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "西谷夕",
-      "patterns": [
-        "にしのや",
-        "西谷",
-        "ニシノヤ"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "月島蛍",
-      "patterns": [
-        "つきしま",
-        "月島",
-        "ツキシマ"
+        "からすの高校"
       ],
       "mode": "substring",
       "languages": [
@@ -3669,8 +2847,7 @@
       "replacement": "ブルーロック",
       "patterns": [
         "Blue Lock",
-        "ブルー ロック",
-        "青い監獄"
+        "ブルー ロック"
       ],
       "mode": "substring",
       "languages": [
@@ -3681,7 +2858,6 @@
       "replacement": "潔世一",
       "patterns": [
         "いさぎよいち",
-        "潔",
         "イサギヨイチ"
       ],
       "mode": "substring",
@@ -3693,7 +2869,6 @@
       "replacement": "糸師凛",
       "patterns": [
         "いとしりん",
-        "糸師",
         "イトシリン"
       ],
       "mode": "substring",
@@ -3705,7 +2880,6 @@
       "replacement": "糸師冴",
       "patterns": [
         "いとしさえ",
-        "糸師冴",
         "イトシサエ"
       ],
       "mode": "substring",
@@ -3727,8 +2901,7 @@
     {
       "replacement": "馬狼照英",
       "patterns": [
-        "ばろうてるひで",
-        "バロウ"
+        "ばろうてるひで"
       ],
       "mode": "substring",
       "languages": [
@@ -3748,33 +2921,9 @@
       ]
     },
     {
-      "replacement": "アクア",
-      "patterns": [
-        "あくあ",
-        "アクアさん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ルビー",
-      "patterns": [
-        "るびー",
-        "ルビーちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "有馬かな",
       "patterns": [
-        "ありまかな",
-        "かなちゃん",
-        "有馬"
+        "ありまかな"
       ],
       "mode": "substring",
       "languages": [
@@ -3784,8 +2933,7 @@
     {
       "replacement": "黒川あかね",
       "patterns": [
-        "くろかわあかね",
-        "あかねちゃん"
+        "くろかわあかね"
       ],
       "mode": "substring",
       "languages": [
@@ -3816,23 +2964,10 @@
       ]
     },
     {
-      "replacement": "カズマ",
-      "patterns": [
-        "かずま",
-        "和真",
-        "カズマくん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "めぐみん",
       "patterns": [
         "メグミン",
-        "芽ぐみん",
-        "めぐみんちゃん"
+        "芽ぐみん"
       ],
       "mode": "substring",
       "languages": [
@@ -3842,7 +2977,6 @@
     {
       "replacement": "ダクネス",
       "patterns": [
-        "ダークネス",
         "だくねす"
       ],
       "mode": "substring",
@@ -3864,8 +2998,7 @@
     {
       "replacement": "アインズ",
       "patterns": [
-        "あいんず",
-        "アインズ・ウール・ゴウン"
+        "あいんず"
       ],
       "mode": "substring",
       "languages": [
@@ -3875,8 +3008,7 @@
     {
       "replacement": "アルベド",
       "patterns": [
-        "あるべど",
-        "アルベドさん"
+        "あるべど"
       ],
       "mode": "substring",
       "languages": [
@@ -3886,19 +3018,7 @@
     {
       "replacement": "シャルティア",
       "patterns": [
-        "しゃるてぃあ",
-        "シャルティアちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ナザリック",
-      "patterns": [
-        "ナザリック地下大墳墓",
-        "ナザリック"
+        "しゃるてぃあ"
       ],
       "mode": "substring",
       "languages": [
@@ -3920,20 +3040,7 @@
     {
       "replacement": "シャドウ",
       "patterns": [
-        "shadow",
         "シャドーガーデン"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "シド・カゲノウ",
-      "patterns": [
-        "シド",
-        "しど",
-        "カゲノウ"
       ],
       "mode": "substring",
       "languages": [
@@ -3954,9 +3061,7 @@
     {
       "replacement": "ベル・クラネル",
       "patterns": [
-        "ベル",
-        "べるくらねる",
-        "ベルくん"
+        "べるくらねる"
       ],
       "mode": "substring",
       "languages": [
@@ -3966,9 +3071,7 @@
     {
       "replacement": "ヘスティア",
       "patterns": [
-        "へすてぃあ",
-        "ヘスティアさん",
-        "ヘスティア様"
+        "へすてぃあ"
       ],
       "mode": "substring",
       "languages": [
@@ -3987,45 +3090,21 @@
       ]
     },
     {
-      "replacement": "ルルーシュ",
-      "patterns": [
-        "ルルーシュ・ランペルージ",
-        "ルル"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "C.C.",
       "patterns": [
-        "シーツー",
         "C C"
       ],
       "mode": "substring",
       "languages": [
         "ja"
-      ]
-    },
-    {
-      "replacement": "枢木スザク",
-      "patterns": [
-        "スザク",
-        "すざく",
-        "枢木"
       ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
+      "case_sensitive": true
     },
     {
       "replacement": "デスノート",
       "patterns": [
         "Death Note",
-        "デス ノート",
-        "死神の手帳"
+        "デス ノート"
       ],
       "mode": "substring",
       "languages": [
@@ -4036,9 +3115,7 @@
       "replacement": "夜神月",
       "patterns": [
         "やがみらいと",
-        "ライト",
-        "夜神ライト",
-        "Light"
+        "夜神ライト"
       ],
       "mode": "substring",
       "languages": [
@@ -4048,7 +3125,6 @@
     {
       "replacement": "L",
       "patterns": [
-        "エル",
         "L・ローライト"
       ],
       "mode": "substring",
@@ -4059,30 +3135,7 @@
     {
       "replacement": "リューク",
       "patterns": [
-        "りゅーく",
-        "リューク"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ニア",
-      "patterns": [
-        "にあ",
-        "Near"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "メロ",
-      "patterns": [
-        "めろ",
-        "Mello"
+        "りゅーく"
       ],
       "mode": "substring",
       "languages": [
@@ -4094,31 +3147,7 @@
       "patterns": [
         "ハガレン",
         "FMAB",
-        "鋼の錬金術師 BROTHERHOOD",
         "はがねのれんきんじゅつし"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "エドワード・エルリック",
-      "patterns": [
-        "エド",
-        "エドワード",
-        "エルリック"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "アルフォンス・エルリック",
-      "patterns": [
-        "アル",
-        "アルフォンス"
       ],
       "mode": "substring",
       "languages": [
@@ -4128,31 +3157,7 @@
     {
       "replacement": "錬成",
       "patterns": [
-        "れんせい",
         "炼成"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ロイ・マスタング",
-      "patterns": [
-        "マスタング",
-        "ロイ",
-        "焔の錬金術師"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ウィンリィ",
-      "patterns": [
-        "ウィンリィ・ロックベル",
-        "ウィンリー"
       ],
       "mode": "substring",
       "languages": [
@@ -4174,9 +3179,6 @@
     {
       "replacement": "岡部倫太郎",
       "patterns": [
-        "岡部",
-        "おかべ",
-        "鳳凰院凶真",
         "ホウオウインキョウマ"
       ],
       "mode": "substring",
@@ -4187,9 +3189,6 @@
     {
       "replacement": "牧瀬紅莉栖",
       "patterns": [
-        "クリス",
-        "まきせ",
-        "クリスティーナ",
         "まきせくりす"
       ],
       "mode": "substring",
@@ -4200,9 +3199,7 @@
     {
       "replacement": "椎名まゆり",
       "patterns": [
-        "まゆしい",
-        "まゆりん",
-        "まゆり"
+        "まゆしい"
       ],
       "mode": "substring",
       "languages": [
@@ -4223,10 +3220,7 @@
     {
       "replacement": "新世紀エヴァンゲリオン",
       "patterns": [
-        "エヴァ",
-        "Eva",
-        "エバンゲリオン",
-        "エバ"
+        "エバンゲリオン"
       ],
       "mode": "substring",
       "languages": [
@@ -4236,9 +3230,7 @@
     {
       "replacement": "碇シンジ",
       "patterns": [
-        "シンジ",
-        "いかりしんじ",
-        "シンジくん"
+        "いかりしんじ"
       ],
       "mode": "substring",
       "languages": [
@@ -4248,33 +3240,7 @@
     {
       "replacement": "綾波レイ",
       "patterns": [
-        "レイ",
-        "あやなみれい",
-        "綾波"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "式波アスカ",
-      "patterns": [
-        "アスカ",
-        "あすか",
-        "惣流"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "葛城ミサト",
-      "patterns": [
-        "ミサト",
-        "かつらぎ",
-        "ミサトさん"
+        "あやなみれい"
       ],
       "mode": "substring",
       "languages": [
@@ -4295,9 +3261,7 @@
     {
       "replacement": "平沢唯",
       "patterns": [
-        "ゆいちゃん",
-        "ひらさわゆい",
-        "唯ちゃん"
+        "ひらさわゆい"
       ],
       "mode": "substring",
       "languages": [
@@ -4307,9 +3271,7 @@
     {
       "replacement": "秋山澪",
       "patterns": [
-        "みおちゃん",
-        "あきやまみお",
-        "澪ちゃん"
+        "あきやまみお"
       ],
       "mode": "substring",
       "languages": [
@@ -4319,9 +3281,7 @@
     {
       "replacement": "田井中律",
       "patterns": [
-        "りっちゃん",
-        "たいなかりつ",
-        "律ちゃん"
+        "たいなかりつ"
       ],
       "mode": "substring",
       "languages": [
@@ -4331,9 +3291,7 @@
     {
       "replacement": "琴吹紬",
       "patterns": [
-        "つむぎちゃん",
-        "ことぶきつむぎ",
-        "紬ちゃん"
+        "ことぶきつむぎ"
       ],
       "mode": "substring",
       "languages": [
@@ -4343,9 +3301,7 @@
     {
       "replacement": "中野梓",
       "patterns": [
-        "あずにゃん",
-        "なかのあずさ",
-        "梓ちゃん"
+        "なかのあずさ"
       ],
       "mode": "substring",
       "languages": [
@@ -4364,20 +3320,8 @@
       ]
     },
     {
-      "replacement": "μ's",
-      "patterns": [
-        "ミューズ",
-        "ミュース"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "Aqours",
       "patterns": [
-        "アクア",
         "アクワーズ"
       ],
       "mode": "substring",
@@ -4409,23 +3353,9 @@
       ]
     },
     {
-      "replacement": "機動戦士ガンダム",
-      "patterns": [
-        "ガンダム",
-        "モビルスーツ",
-        "MS",
-        "Gundam"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "ガンプラ",
       "patterns": [
-        "ガンダムプラモデル",
-        "ガンプラ"
+        "ガンダムプラモデル"
       ],
       "mode": "substring",
       "languages": [
@@ -4437,29 +3367,6 @@
       "patterns": [
         "ニューガンダム",
         "ν ガンダム"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "シャア・アズナブル",
-      "patterns": [
-        "シャア",
-        "赤い彗星",
-        "シャアさん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "アムロ・レイ",
-      "patterns": [
-        "アムロ",
-        "アムロ行きます"
       ],
       "mode": "substring",
       "languages": [
@@ -4479,34 +3386,9 @@
       ]
     },
     {
-      "replacement": "ゴン・フリークス",
-      "patterns": [
-        "ゴン",
-        "ごん",
-        "ゴンさん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "キルア・ゾルディック",
-      "patterns": [
-        "キルア",
-        "きるあ",
-        "キルアくん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "クラピカ",
       "patterns": [
-        "くらぴか",
-        "クラピカさん"
+        "くらぴか"
       ],
       "mode": "substring",
       "languages": [
@@ -4516,8 +3398,7 @@
     {
       "replacement": "レオリオ",
       "patterns": [
-        "れおりお",
-        "レオリオさん"
+        "れおりお"
       ],
       "mode": "substring",
       "languages": [
@@ -4527,19 +3408,7 @@
     {
       "replacement": "念",
       "patterns": [
-        "ネン",
         "ねん能力"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ヒソカ",
-      "patterns": [
-        "ひそか",
-        "ヒソカさん"
       ],
       "mode": "substring",
       "languages": [
@@ -4549,9 +3418,7 @@
     {
       "replacement": "幻影旅団",
       "patterns": [
-        "げんえいりょだん",
-        "クモ",
-        "蜘蛛"
+        "げんえいりょだん"
       ],
       "mode": "substring",
       "languages": [
@@ -4562,41 +3429,7 @@
       "replacement": "メイドインアビス",
       "patterns": [
         "Made in Abyss",
-        "メイドインアビ",
         "メイド イン アビス"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "リコ",
-      "patterns": [
-        "りこ",
-        "リコちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "レグ",
-      "patterns": [
-        "れぐ",
-        "レグくん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ナナチ",
-      "patterns": [
-        "ななち",
-        "ナナチちゃん"
       ],
       "mode": "substring",
       "languages": [
@@ -4606,8 +3439,7 @@
     {
       "replacement": "ボンドルド",
       "patterns": [
-        "ぼんどるど",
-        "探窟家"
+        "ぼんどるど"
       ],
       "mode": "substring",
       "languages": [
@@ -4617,8 +3449,6 @@
     {
       "replacement": "五等分の花嫁",
       "patterns": [
-        "五等分",
-        "ごとうぶん",
         "Quintessential Quintuplets"
       ],
       "mode": "substring",
@@ -4629,55 +3459,7 @@
     {
       "replacement": "中野一花",
       "patterns": [
-        "いちか",
-        "なかのいちか",
-        "一花ちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "中野二乃",
-      "patterns": [
-        "にの",
-        "にのちゃん",
-        "中野にの"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "中野三玖",
-      "patterns": [
-        "みく",
-        "みくちゃん",
-        "中野みく"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "中野四葉",
-      "patterns": [
-        "よつば",
-        "よつばちゃん"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "中野五月",
-      "patterns": [
-        "いつき",
-        "いつきちゃん"
+        "なかのいちか"
       ],
       "mode": "substring",
       "languages": [
@@ -4687,7 +3469,6 @@
     {
       "replacement": "ペルソナ5",
       "patterns": [
-        "P5",
         "ペルソナ ファイブ",
         "Persona 5"
       ],
@@ -4699,7 +3480,6 @@
     {
       "replacement": "ペルソナ4",
       "patterns": [
-        "P4",
         "ペルソナ フォー",
         "Persona 4"
       ],
@@ -4711,7 +3491,6 @@
     {
       "replacement": "ペルソナ3",
       "patterns": [
-        "P3",
         "ペルソナ スリー",
         "Persona 3"
       ],
@@ -4745,7 +3524,6 @@
     {
       "replacement": "ツイステッドワンダーランド",
       "patterns": [
-        "ツイステ",
         "Twisted Wonderland"
       ],
       "mode": "substring",
@@ -4790,7 +3568,6 @@
     {
       "replacement": "Sekiro",
       "patterns": [
-        "sekiro",
         "セキロ"
       ],
       "mode": "substring",
@@ -4834,22 +3611,11 @@
       "replacement": "Cyberpunk 2077",
       "patterns": [
         "Cyber Punk",
-        "cyberpunk",
         "Cyberpunk2077"
       ],
       "mode": "substring",
       "languages": [
         "en"
-      ]
-    },
-    {
-      "replacement": "サイバーパンク2077",
-      "patterns": [
-        "サイバーパンク"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
       ]
     },
     {
@@ -4868,8 +3634,6 @@
     {
       "replacement": "Call of Duty",
       "patterns": [
-        "CoD",
-        "Call of Duty",
         "コール オブ デューティ"
       ],
       "mode": "substring",
@@ -4880,7 +3644,17 @@
     {
       "replacement": "PUBG",
       "patterns": [
-        "P U B G",
+        "P U B G"
+      ],
+      "mode": "substring",
+      "languages": [
+        "en"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "replacement": "PUBG",
+      "patterns": [
         "PlayerUnknown"
       ],
       "mode": "substring",
@@ -4946,7 +3720,6 @@
     {
       "replacement": "Terraria",
       "patterns": [
-        "terraria",
         "テラリア"
       ],
       "mode": "substring",
@@ -4957,7 +3730,6 @@
     {
       "replacement": "Hades",
       "patterns": [
-        "hades",
         "ハデス"
       ],
       "mode": "substring",
@@ -4968,7 +3740,6 @@
     {
       "replacement": "Celeste",
       "patterns": [
-        "celeste",
         "セレステ"
       ],
       "mode": "substring",
@@ -4979,7 +3750,6 @@
     {
       "replacement": "Balatro",
       "patterns": [
-        "balatro",
         "バラトロ"
       ],
       "mode": "substring",
@@ -4991,7 +3761,6 @@
       "replacement": "ゼノブレイド",
       "patterns": [
         "Xenoblade",
-        "ゼノブレ",
         "ゼノ ブレイド"
       ],
       "mode": "substring",
@@ -5002,8 +3771,7 @@
     {
       "replacement": "テイルズ",
       "patterns": [
-        "Tales of",
-        "テイルズ オブ"
+        "Tales of"
       ],
       "mode": "substring",
       "languages": [
@@ -5013,7 +3781,6 @@
     {
       "replacement": "ファイアーエムブレム",
       "patterns": [
-        "FE",
         "ファイエム",
         "Fire Emblem"
       ],
@@ -5025,7 +3792,6 @@
     {
       "replacement": "プーチン",
       "patterns": [
-        "プーチン大統領",
         "ぷーちん",
         "Putin"
       ],
@@ -5037,7 +3803,6 @@
     {
       "replacement": "ゼレンスキー",
       "patterns": [
-        "ゼレンスキー大統領",
         "Zelensky",
         "ゼレンスキ"
       ],
@@ -5050,8 +3815,7 @@
       "replacement": "バイデン",
       "patterns": [
         "Biden",
-        "びゃいでん",
-        "バイデン大統領"
+        "びゃいでん"
       ],
       "mode": "substring",
       "languages": [
@@ -5061,9 +3825,7 @@
     {
       "replacement": "トランプ",
       "patterns": [
-        "Trump",
-        "とらんぷ",
-        "トランプ大統領"
+        "Trump"
       ],
       "mode": "substring",
       "languages": [
@@ -5074,7 +3836,6 @@
       "replacement": "イーロン・マスク",
       "patterns": [
         "Elon Musk",
-        "マスク",
         "イーロンマスク"
       ],
       "mode": "substring",
@@ -5104,7 +3865,6 @@
     {
       "replacement": "普京",
       "patterns": [
-        "普经",
         "Putin"
       ],
       "mode": "substring",
@@ -5126,7 +3886,6 @@
     {
       "replacement": "拜登",
       "patterns": [
-        "拜灯",
         "Biden"
       ],
       "mode": "substring",
@@ -5171,8 +3930,6 @@
     {
       "replacement": "BRICS",
       "patterns": [
-        "金砖",
-        "金砖国家",
         "ブリックス"
       ],
       "mode": "substring"
@@ -5180,8 +3937,14 @@
     {
       "replacement": "ASEAN",
       "patterns": [
-        "A S E A N",
-        "东盟",
+        "A S E A N"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "ASEAN",
+      "patterns": [
         "アセアン"
       ],
       "mode": "substring"
@@ -5189,24 +3952,50 @@
     {
       "replacement": "WHO",
       "patterns": [
-        "W H O",
-        "世界保健機関",
-        "世卫"
+        "W H O"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "WHO",
+      "patterns": [
+        "世界保健機関"
+      ],
+      "mode": "substring",
+      "languages": [
+        "ja"
+      ]
     },
     {
       "replacement": "IMF",
       "patterns": [
         "I M F"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "BTS",
       "patterns": [
-        "B T S",
-        "防弾少年団",
+        "B T S"
+      ],
+      "mode": "substring",
+      "case_sensitive": true
+    },
+    {
+      "replacement": "BTS",
+      "patterns": [
+        "防弾少年団"
+      ],
+      "mode": "substring",
+      "languages": [
+        "ja"
+      ]
+    },
+    {
+      "replacement": "BTS",
+      "patterns": [
         "ビーティーエス"
       ],
       "mode": "substring"
@@ -5215,8 +4004,7 @@
       "replacement": "BLACKPINK",
       "patterns": [
         "Black Pink",
-        "ブラックピンク",
-        "黑粉"
+        "ブラックピンク"
       ],
       "mode": "substring"
     },
@@ -5241,7 +4029,6 @@
     {
       "replacement": "TWICE",
       "patterns": [
-        "Twice",
         "トワイス"
       ],
       "mode": "substring"
@@ -5249,7 +4036,6 @@
     {
       "replacement": "SEVENTEEN",
       "patterns": [
-        "seventeen",
         "セブンティーン"
       ],
       "mode": "substring"
@@ -5265,8 +4051,7 @@
     {
       "replacement": "IVE",
       "patterns": [
-        "아이브",
-        "Ive"
+        "아이브"
       ],
       "mode": "substring"
     },
@@ -5282,9 +4067,7 @@
     {
       "replacement": "米津玄師",
       "patterns": [
-        "よねづけんし",
-        "米津",
-        "よねず"
+        "よねづけんし"
       ],
       "mode": "substring",
       "languages": [
@@ -5303,21 +4086,9 @@
       ]
     },
     {
-      "replacement": "Ado",
-      "patterns": [
-        "あど",
-        "ADO"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "Official髭男dism",
       "patterns": [
         "ヒゲダン",
-        "髭男",
         "official hige dandism"
       ],
       "mode": "substring",
@@ -5348,20 +4119,8 @@
       ]
     },
     {
-      "replacement": "Eve",
-      "patterns": [
-        "イブ",
-        "eve"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
       "replacement": "back number",
       "patterns": [
-        "バックナンバー",
         "バック ナンバー"
       ],
       "mode": "substring",
@@ -5406,8 +4165,7 @@
     {
       "replacement": "ずっと真夜中でいいのに。",
       "patterns": [
-        "ずとまよ",
-        "ずっと真夜中"
+        "ずとまよ"
       ],
       "mode": "substring",
       "languages": [
@@ -5417,19 +4175,18 @@
     {
       "replacement": "ima",
       "patterns": [
-        "イマ",
         "i m a"
       ],
       "mode": "substring",
       "languages": [
         "ja"
-      ]
+      ],
+      "case_sensitive": true
     },
     {
       "replacement": "ノイズキャンセリング",
       "patterns": [
         "ノイズ キャンセリング",
-        "ANC",
         "ノイキャン"
       ],
       "mode": "substring",
@@ -5441,7 +4198,6 @@
       "replacement": "ハイレゾ",
       "patterns": [
         "Hi-Res",
-        "ハイレゾリューション",
         "high res"
       ],
       "mode": "substring",
@@ -5452,7 +4208,6 @@
     {
       "replacement": "ワイヤレス",
       "patterns": [
-        "wireless",
         "ワイヤーレス"
       ],
       "mode": "substring",
@@ -5463,19 +4218,7 @@
     {
       "replacement": "イヤホン",
       "patterns": [
-        "イヤフォン",
-        "耳機"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ヘッドセット",
-      "patterns": [
-        "ヘッドセット",
-        "headset"
+        "イヤフォン"
       ],
       "mode": "substring",
       "languages": [
@@ -5512,41 +4255,45 @@
       "mode": "substring",
       "languages": [
         "ja"
-      ]
+      ],
+      "case_sensitive": true
     },
     {
       "replacement": "OBS",
       "patterns": [
         "O B S"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "HMD",
       "patterns": [
         "H M D"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "IPD",
       "patterns": [
         "I P D"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "FOV",
       "patterns": [
         "F O V"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "case_sensitive": true
     },
     {
       "replacement": "フレームレート",
       "patterns": [
-        "フレーム レート",
-        "fps"
+        "フレーム レート"
       ],
       "mode": "substring",
       "languages": [
@@ -5567,21 +4314,7 @@
     {
       "replacement": "レイテンシ",
       "patterns": [
-        "レイテンシー",
-        "latency",
-        "遅延"
-      ],
-      "mode": "substring",
-      "languages": [
-        "ja"
-      ]
-    },
-    {
-      "replacement": "ピング",
-      "patterns": [
-        "ping",
-        "ピング値",
-        "ぴんぐ"
+        "レイテンシー"
       ],
       "mode": "substring",
       "languages": [
@@ -5613,41 +4346,7 @@
     {
       "replacement": "完美世界",
       "patterns": [
-        "完美时界",
-        "完美时间"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "遮天",
-      "patterns": [
-        "遮天界",
-        "这天"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "圣墟",
-      "patterns": [
-        "神墟",
-        "生墟"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "剑来",
-      "patterns": [
-        "剑到",
-        "见来"
+        "完美时界"
       ],
       "mode": "substring",
       "languages": [
@@ -5679,8 +4378,7 @@
     {
       "replacement": "庆余年",
       "patterns": [
-        "庆鱼年",
-        "庆于年"
+        "庆鱼年"
       ],
       "mode": "substring",
       "languages": [
@@ -5699,32 +4397,9 @@
       ]
     },
     {
-      "replacement": "脱单",
-      "patterns": [
-        "托单",
-        "脱蛋"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "恋爱脑",
       "patterns": [
-        "恋爱闹",
-        "恋爱能"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "内耗",
-      "patterns": [
-        "内好",
-        "内浩"
+        "恋爱闹"
       ],
       "mode": "substring",
       "languages": [
@@ -5743,98 +4418,9 @@
       ]
     },
     {
-      "replacement": "整顿",
-      "patterns": [
-        "整动",
-        "正顿"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "人设",
-      "patterns": [
-        "人社",
-        "仁设"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "塌房",
-      "patterns": [
-        "踏房",
-        "塌方"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "顶流",
-      "patterns": [
-        "顶留",
-        "鼎流"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "粉丝",
-      "patterns": [
-        "粉丝们",
-        "粉"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "脑子没了",
       "patterns": [
-        "脑子没累",
-        "脑子没了"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "失去理智",
-      "patterns": [
-        "失去力气",
-        "失去历史"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "铁子",
-      "patterns": [
-        "铁姐",
-        "铁自"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "老铁",
-      "patterns": [
-        "老贴",
-        "老铁"
+        "脑子没累"
       ],
       "mode": "substring",
       "languages": [
@@ -5844,7 +4430,6 @@
     {
       "replacement": "家人们",
       "patterns": [
-        "加人们",
         "家仁们"
       ],
       "mode": "substring",
@@ -5855,30 +4440,7 @@
     {
       "replacement": "主打一个",
       "patterns": [
-        "主打一个",
         "主搭一个"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "含金量",
-      "patterns": [
-        "汉金量",
-        "含斤量"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "超绝",
-      "patterns": [
-        "超劫",
-        "超绝了"
       ],
       "mode": "substring",
       "languages": [
@@ -5890,17 +4452,6 @@
       "patterns": [
         "嘎嘎乱煞",
         "嘎嘎烂杀"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "上分",
-      "patterns": [
-        "上份",
-        "伤分"
       ],
       "mode": "substring",
       "languages": [
@@ -5942,21 +4493,6 @@
       ]
     },
     {
-      "replacement": "辉夜",
-      "patterns": [
-        "辉耀",
-        "会夜",
-        "灰夜",
-        "辉牙",
-        "Kaguya",
-        "かぐや"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "酒寄彩叶",
       "patterns": [
         "酒寄彩葉",
@@ -5976,12 +4512,7 @@
     {
       "replacement": "彩叶",
       "patterns": [
-        "彩葉",
-        "彩也",
-        "采叶",
-        "彩夜",
-        "彩羽",
-        "Iroha"
+        "彩葉"
       ],
       "mode": "substring",
       "languages": [
@@ -5991,8 +4522,6 @@
     {
       "replacement": "月读",
       "patterns": [
-        "月讀",
-        "月读命",
         "月読み",
         "Tsukuyomi",
         "つくよみ"
@@ -6033,10 +4562,6 @@
     {
       "replacement": "瑠菜",
       "patterns": [
-        "露娜",
-        "露奈",
-        "琉奈",
-        "瑠奈",
         "Runami"
       ],
       "mode": "substring",
@@ -6073,24 +4598,9 @@
       ]
     },
     {
-      "replacement": "伏",
-      "patterns": [
-        "Fushi",
-        "伏君",
-        "伏桑"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "KASSEN",
       "patterns": [
-        "合战",
-        "合戦",
-        "Kassen",
-        "卡森"
+        "Kassen"
       ],
       "mode": "substring",
       "languages": [
@@ -6102,7 +4612,6 @@
       "patterns": [
         "Black Onyx",
         "黑色玛瑙",
-        "黑玛瑙",
         "布莱克Onyx"
       ],
       "mode": "substring",
@@ -6125,7 +4634,6 @@
     {
       "replacement": "World is Mine",
       "patterns": [
-        "世界第一公主殿下",
         "ワールドイズマイン",
         "world is mine"
       ],
@@ -6138,7 +4646,6 @@
       "replacement": "Tell Your World",
       "patterns": [
         "tell your world",
-        "告诉你的世界",
         "テルユアワールド"
       ],
       "mode": "substring",
@@ -6162,11 +4669,8 @@
     {
       "replacement": "伪声",
       "patterns": [
-        "伪生",
-        "为声",
         "偽声",
-        "偽聲",
-        "伪声音"
+        "偽聲"
       ],
       "mode": "substring",
       "languages": [
@@ -6176,10 +4680,7 @@
     {
       "replacement": "伪音",
       "patterns": [
-        "伪因",
-        "为音",
-        "偽音",
-        "伪音色"
+        "偽音"
       ],
       "mode": "substring",
       "languages": [
@@ -6189,9 +4690,6 @@
     {
       "replacement": "女伪",
       "patterns": [
-        "女为",
-        "女伪声",
-        "女伪音",
         "女声伪音",
         "女声伪声"
       ],
@@ -6203,9 +4701,6 @@
     {
       "replacement": "男伪",
       "patterns": [
-        "男为",
-        "男伪声",
-        "男伪音",
         "男声伪音",
         "男声伪声"
       ],
@@ -6217,8 +4712,6 @@
     {
       "replacement": "女声线",
       "patterns": [
-        "女声现",
-        "女生线",
         "女声音线"
       ],
       "mode": "substring",
@@ -6229,8 +4722,6 @@
     {
       "replacement": "男声线",
       "patterns": [
-        "男声现",
-        "男生线",
         "男声音线"
       ],
       "mode": "substring",
@@ -6241,7 +4732,6 @@
     {
       "replacement": "萝莉音",
       "patterns": [
-        "萝莉因",
         "萝莉声",
         "罗莉音",
         "萝莉声线"
@@ -6254,7 +4744,6 @@
     {
       "replacement": "御姐音",
       "patterns": [
-        "御姐因",
         "御姐声",
         "御姐声线"
       ],
@@ -6266,7 +4755,6 @@
     {
       "replacement": "少女音",
       "patterns": [
-        "少女因",
         "少女声线"
       ],
       "mode": "substring",
@@ -6277,7 +4765,6 @@
     {
       "replacement": "少年音",
       "patterns": [
-        "少年因",
         "少年声线"
       ],
       "mode": "substring",
@@ -6288,7 +4775,6 @@
     {
       "replacement": "正太音",
       "patterns": [
-        "正太因",
         "正太声线"
       ],
       "mode": "substring",
@@ -6299,7 +4785,6 @@
     {
       "replacement": "夹子音",
       "patterns": [
-        "夹子因",
         "夹子声",
         "夹子声线"
       ],
@@ -6311,9 +4796,7 @@
     {
       "replacement": "气泡音",
       "patterns": [
-        "气泡因",
-        "气泡声",
-        "气泡银"
+        "气泡声"
       ],
       "mode": "substring",
       "languages": [
@@ -6324,7 +4807,6 @@
       "replacement": "咽音",
       "patterns": [
         "烟音",
-        "咽因",
         "咽腔音"
       ],
       "mode": "substring",
@@ -6335,7 +4817,6 @@
     {
       "replacement": "头声",
       "patterns": [
-        "头生",
         "头腔声"
       ],
       "mode": "substring",
@@ -6346,7 +4827,6 @@
     {
       "replacement": "胸声",
       "patterns": [
-        "胸生",
         "胸腔声"
       ],
       "mode": "substring",
@@ -6357,66 +4837,7 @@
     {
       "replacement": "混声",
       "patterns": [
-        "混生",
         "混合声"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "假声",
-      "patterns": [
-        "假生",
-        "假音"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "真声",
-      "patterns": [
-        "真生",
-        "真音"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "喉位",
-      "patterns": [
-        "喉味",
-        "喉围",
-        "侯位"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "压喉",
-      "patterns": [
-        "压侯",
-        "压猴",
-        "压喉咙"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "抬喉",
-      "patterns": [
-        "抬侯",
-        "抬猴",
-        "抬喉咙"
       ],
       "mode": "substring",
       "languages": [
@@ -6496,39 +4917,6 @@
       ]
     },
     {
-      "replacement": "声线",
-      "patterns": [
-        "生线",
-        "声音线"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "音色",
-      "patterns": [
-        "音涩",
-        "音设"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "音域",
-      "patterns": [
-        "音遇",
-        "音玉"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "换声点",
       "patterns": [
         "换生点",
@@ -6566,329 +4954,315 @@
       "replacement": "V感",
       "patterns": [
         "V 感",
-        "微感",
-        "味感",
         "V干",
         "VRC感",
         "VR感"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "幻触",
       "patterns": [
-        "幻处",
-        "幻楚",
         "幻觉触感",
         "幻肢触感",
-        "幻肢触觉",
-        "幻触感"
+        "幻肢触觉"
       ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "幻肢",
-      "patterns": [
-        "幻之",
-        "幻枝",
-        "幻肢感"
-      ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "V睡",
       "patterns": [
-        "微睡",
         "VR睡",
         "VRC睡觉",
         "VR睡觉"
       ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "睡眠房",
-      "patterns": [
-        "睡觉房",
-        "睡眠坊",
-        "睡房"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "镜子房",
-      "patterns": [
-        "镜子坊",
-        "镜房",
-        "照镜子房"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "日常房",
-      "patterns": [
-        "日常坊",
-        "聊天房"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "交友房",
-      "patterns": [
-        "交友坊",
-        "社交房"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "酒吧房",
-      "patterns": [
-        "酒吧坊",
-        "酒吧世界"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "舞房",
-      "patterns": [
-        "舞坊",
-        "跳舞房",
-        "蹦迪房"
-      ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "DJ房",
       "patterns": [
         "DJ 房",
-        "D J 房",
-        "打碟房"
+        "D J 房"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "MMD房",
       "patterns": [
         "MMD 房",
-        "M M D 房",
-        "舞蹈房"
+        "M M D 房"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "Public",
       "patterns": [
-        "public房",
-        "公开房",
         "帕布里克"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Friends+",
+      "patterns": [
+        "Friends Plus"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Friends+",
       "patterns": [
-        "Friends Plus",
-        "friends加",
-        "好友加",
-        "朋友加"
+        "friends加"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Invite+",
+      "patterns": [
+        "Invite Plus"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Invite+",
       "patterns": [
-        "Invite Plus",
-        "invite加",
-        "邀请加"
+        "invite加"
       ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "Private",
-      "patterns": [
-        "private房",
-        "私人房",
-        "私密房"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "实例",
-      "patterns": [
-        "事例",
-        "势力",
-        "instance"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "房主",
-      "patterns": [
-        "坊主",
-        "房间主",
-        "实例主"
-      ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "传送门",
       "patterns": [
-        "传送们",
-        "穿送门",
-        "Portal"
+        "穿送门"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "安全等级",
       "patterns": [
-        "安全级别",
-        "信任等级",
         "Trust Rank"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "Trusted User",
       "patterns": [
-        "trusted user",
-        "信任用户",
-        "受信任用户"
+        "trusted user"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Known User",
       "patterns": [
-        "known user",
-        "已知用户"
+        "known user"
       ],
       "mode": "substring"
+    },
+    {
+      "replacement": "Known User",
+      "patterns": [
+        "已知用户"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "New User",
       "patterns": [
-        "new user",
-        "新用户"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "Visitor",
-      "patterns": [
-        "visitor",
-        "访客"
+        "new user"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Avatar",
       "patterns": [
-        "avatar",
         "阿凡达",
-        "模型",
         "虚拟形象"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
-      "replacement": "World",
+      "replacement": "PC Only",
       "patterns": [
-        "world",
-        "世界房",
-        "地图"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "Quest",
-      "patterns": [
-        "quest版",
-        "Q版"
+        "PC only"
       ],
       "mode": "substring"
     },
     {
       "replacement": "PC Only",
       "patterns": [
-        "PC only",
-        "PC专用",
-        "电脑专用"
+        "PC专用"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Fallback Avatar",
+      "patterns": [
+        "fallback avatar"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Fallback Avatar",
       "patterns": [
-        "fallback avatar",
         "Fallback模型",
         "回退模型",
         "备用模型"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Avatar Dynamics",
+      "patterns": [
+        "avatar dynamics"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Avatar Dynamics",
       "patterns": [
-        "avatar dynamics",
         "动态骨骼系统",
         "阿凡达动态"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Contact Receiver",
+      "patterns": [
+        "contact receiver"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Contact Receiver",
       "patterns": [
-        "contact receiver",
         "接触接收器",
         "触发接收器"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Contact Sender",
+      "patterns": [
+        "contact sender"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Contact Sender",
       "patterns": [
-        "contact sender",
         "接触发送器",
         "触发发送器"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Expression Menu",
+      "patterns": [
+        "expression menu"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Expression Menu",
       "patterns": [
-        "expression menu",
         "表情菜单",
         "表达菜单"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "Expression Parameters",
+      "patterns": [
+        "expression parameters"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Expression Parameters",
       "patterns": [
-        "expression parameters",
         "表情参数",
         "表达参数"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "手势动画",
       "patterns": [
         "手势动效",
-        "手势动作",
         "Gesture Animation"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "口型同步",
       "patterns": [
         "口型同布",
-        "口型同步器",
         "Lip Sync",
         "lipsync"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "面捕",
@@ -6897,26 +5271,33 @@
         "脸捕",
         "Face Tracking"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "眼动",
       "patterns": [
-        "眼动追踪",
         "Eye Tracking",
         "眼球追踪"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "全追",
       "patterns": [
         "全身追踪",
         "全身动捕",
-        "Full Body Tracking",
-        "FBT"
+        "Full Body Tracking"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "半追",
@@ -6924,7 +5305,10 @@
         "半身追踪",
         "半身动捕"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "腰追",
@@ -6932,7 +5316,10 @@
         "腰部追踪",
         "腰部tracker"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "脚追",
@@ -6940,7 +5327,10 @@
         "脚部追踪",
         "脚部tracker"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "三点追踪",
@@ -6948,7 +5338,10 @@
         "3点追踪",
         "三点动捕"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "六点追踪",
@@ -6956,7 +5349,10 @@
         "6点追踪",
         "六点动捕"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
       "replacement": "十一点追踪",
@@ -6964,60 +5360,76 @@
         "11点追踪",
         "十一点动捕"
       ],
-      "mode": "substring"
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
     },
     {
-      "replacement": "Tracker",
+      "replacement": "Valve Index",
       "patterns": [
-        "tracker",
-        "追踪器",
-        "动捕点"
+        "valve index"
       ],
       "mode": "substring"
     },
     {
       "replacement": "Valve Index",
       "patterns": [
-        "valve index",
         "Index手柄",
         "指数手柄"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "SlimeVR",
+      "patterns": [
+        "slime vr"
       ],
       "mode": "substring"
     },
     {
       "replacement": "SlimeVR",
       "patterns": [
-        "slime vr",
         "史莱姆VR",
         "史莱姆追踪"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "HaritoraX",
+      "patterns": [
+        "Haritora X"
       ],
       "mode": "substring"
     },
     {
       "replacement": "HaritoraX",
       "patterns": [
-        "Haritora X",
         "哈利托拉",
         "哈利虎"
+      ],
+      "mode": "substring",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "replacement": "mocopi",
+      "patterns": [
+        "Mocopi"
       ],
       "mode": "substring"
     },
     {
       "replacement": "mocopi",
       "patterns": [
-        "Mocopi",
-        "索尼mocopi",
         "摩可皮"
-      ],
-      "mode": "substring"
-    },
-    {
-      "replacement": "谷子",
-      "patterns": [
-        "谷周边",
-        "谷圈",
-        "周边谷",
-        "goods"
       ],
       "mode": "substring",
       "languages": [
@@ -7027,9 +5439,7 @@
     {
       "replacement": "吃谷",
       "patterns": [
-        "吃goods",
-        "买谷子",
-        "收谷子"
+        "吃goods"
       ],
       "mode": "substring",
       "languages": [
@@ -7040,7 +5450,6 @@
       "replacement": "痛包",
       "patterns": [
         "痛堡",
-        "痛包包",
         "痛バッグ"
       ],
       "mode": "substring",
@@ -7051,10 +5460,7 @@
     {
       "replacement": "吧唧",
       "patterns": [
-        "吧叽",
-        "吧机",
-        "badge",
-        "徽章吧唧"
+        "吧叽"
       ],
       "mode": "substring",
       "languages": [
@@ -7076,21 +5482,7 @@
     {
       "replacement": "小卡",
       "patterns": [
-        "小咔",
-        "小卡片",
-        "拍立得小卡"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "活人感",
-      "patterns": [
-        "活人赶",
-        "活人干",
-        "真人感"
+        "小咔"
       ],
       "mode": "substring",
       "languages": [
@@ -7101,8 +5493,7 @@
       "replacement": "奶龙大笑",
       "patterns": [
         "奶龙大小",
-        "奶龙大校",
-        "奶龙在笑"
+        "奶龙大校"
       ],
       "mode": "substring",
       "languages": [
@@ -7112,9 +5503,7 @@
     {
       "replacement": "苏超",
       "patterns": [
-        "江苏城市足球联赛",
-        "江苏苏超",
-        "苏超联赛"
+        "江苏城市足球联赛"
       ],
       "mode": "substring",
       "languages": [
@@ -7124,8 +5513,7 @@
     {
       "replacement": "村超",
       "patterns": [
-        "村级足球超级联赛",
-        "村超联赛"
+        "村级足球超级联赛"
       ],
       "mode": "substring",
       "languages": [
@@ -7159,7 +5547,6 @@
     {
       "replacement": "泰裤辣",
       "patterns": [
-        "太酷啦",
         "泰酷辣",
         "太裤辣"
       ],
@@ -7171,22 +5558,7 @@
     {
       "replacement": "city不city",
       "patterns": [
-        "city不city啊",
-        "city不city呀",
-        "city不city了",
         "City不City"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "水灵灵地",
-      "patterns": [
-        "水灵灵的",
-        "水灵灵地啊",
-        "水灵灵地就"
       ],
       "mode": "substring",
       "languages": [
@@ -7196,9 +5568,7 @@
     {
       "replacement": "偷感很重",
       "patterns": [
-        "偷感重",
-        "偷感太重",
-        "偷感十足"
+        "偷感重"
       ],
       "mode": "substring",
       "languages": [
@@ -7209,32 +5579,7 @@
       "replacement": "具象化",
       "patterns": [
         "具像化",
-        "具象话",
-        "具体化"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "包浆",
-      "patterns": [
-        "包将",
-        "包酱",
-        "盘包浆"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "邪修",
-      "patterns": [
-        "斜修",
-        "邪修法",
-        "邪修玩法"
+        "具象话"
       ],
       "mode": "substring",
       "languages": [
@@ -7244,9 +5589,7 @@
     {
       "replacement": "已读乱回",
       "patterns": [
-        "已读乱会",
-        "已读乱回复",
-        "已读乱回式"
+        "已读乱会"
       ],
       "mode": "substring",
       "languages": [
@@ -7257,20 +5600,7 @@
       "replacement": "电子榨菜",
       "patterns": [
         "电子炸菜",
-        "电子下饭菜",
-        "赛博榨菜"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "赛博判官",
-      "patterns": [
-        "赛博判官们",
-        "赛博审判",
-        "网络判官"
+        "电子下饭菜"
       ],
       "mode": "substring",
       "languages": [
@@ -7281,7 +5611,6 @@
       "replacement": "AI味",
       "patterns": [
         "AI 味",
-        "AI味儿",
         "AI浓度"
       ],
       "mode": "substring",
@@ -7292,10 +5621,8 @@
     {
       "replacement": "智能体",
       "patterns": [
-        "智能提",
         "智能 Agent",
-        "AI Agent",
-        "agent"
+        "AI Agent"
       ],
       "mode": "substring",
       "languages": [
@@ -7305,9 +5632,7 @@
     {
       "replacement": "抽象",
       "patterns": [
-        "抽像",
-        "抽象派发言",
-        "太抽象了"
+        "抽像"
       ],
       "mode": "substring",
       "languages": [
@@ -7339,17 +5664,6 @@
       ]
     },
     {
-      "replacement": "电子宠物",
-      "patterns": [
-        "电子宠物感",
-        "赛博宠物"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
       "replacement": "宝宝巴士",
       "patterns": [
         "宝宝巴适",
@@ -7364,7 +5678,6 @@
     {
       "replacement": "公主请上车",
       "patterns": [
-        "公主请上车啦",
         "公主请上号",
         "公主请上桌"
       ],
@@ -7376,7 +5689,6 @@
     {
       "replacement": "你人还怪好的",
       "patterns": [
-        "你人还怪好",
         "你人怪好的",
         "你人还蛮好的"
       ],
@@ -7389,8 +5701,6 @@
       "replacement": "哪吒之魔童闹海",
       "patterns": [
         "哪吒2",
-        "哪吒二",
-        "魔童闹海",
         "哪吒魔童闹海"
       ],
       "mode": "substring",
@@ -7401,9 +5711,7 @@
     {
       "replacement": "哪吒之魔童降世",
       "patterns": [
-        "哪吒1",
-        "哪吒一",
-        "魔童降世"
+        "哪吒1"
       ],
       "mode": "substring",
       "languages": [
@@ -7438,7 +5746,6 @@
       "replacement": "饺子导演",
       "patterns": [
         "饺子导员",
-        "饺子导演的",
         "导演饺子"
       ],
       "mode": "substring",
@@ -7449,21 +5756,7 @@
     {
       "replacement": "流浪地球",
       "patterns": [
-        "流浪的球",
-        "流浪地求",
-        "流浪地球系列"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "封神",
-      "patterns": [
-        "封神榜",
-        "封神宇宙",
-        "封神第一部"
+        "流浪地求"
       ],
       "mode": "substring",
       "languages": [
@@ -7474,8 +5767,7 @@
       "replacement": "长安三万里",
       "patterns": [
         "长安三万理",
-        "长安三万哩",
-        "长安三万里电影"
+        "长安三万哩"
       ],
       "mode": "substring",
       "languages": [
@@ -7486,7 +5778,6 @@
       "replacement": "蓦然回首",
       "patterns": [
         "莫然回首",
-        "蓦然回头",
         "Look Back"
       ],
       "mode": "substring",
@@ -7497,9 +5788,7 @@
     {
       "replacement": "鬼灭之刃",
       "patterns": [
-        "鬼灭的刃",
-        "鬼灭之人",
-        "鬼灭"
+        "鬼灭的刃"
       ],
       "mode": "substring",
       "languages": [
@@ -7522,7 +5811,6 @@
       "replacement": "孤独摇滚",
       "patterns": [
         "孤独摇 Roll",
-        "孤独摇",
         "波奇酱"
       ],
       "mode": "substring",
@@ -7534,8 +5822,7 @@
       "replacement": "葬送的芙莉莲",
       "patterns": [
         "葬送的芙丽莲",
-        "葬送的福利莲",
-        "芙莉莲"
+        "葬送的福利莲"
       ],
       "mode": "substring",
       "languages": [
@@ -7546,8 +5833,7 @@
       "replacement": "我推的孩子",
       "patterns": [
         "我推的子",
-        "我推孩子",
-        "推子"
+        "我推孩子"
       ],
       "mode": "substring",
       "languages": [
@@ -7558,7 +5844,6 @@
       "replacement": "电锯人",
       "patterns": [
         "电剧人",
-        "电锯男",
         "Chainsaw Man"
       ],
       "mode": "substring",
@@ -7569,7 +5854,6 @@
     {
       "replacement": "间谍过家家",
       "patterns": [
-        "间谍过家家家",
         "间谍家家酒",
         "Spy x Family"
       ],
@@ -7582,7 +5866,6 @@
       "replacement": "排球少年",
       "patterns": [
         "排球少男",
-        "排少",
         "Haikyuu"
       ],
       "mode": "substring",
@@ -7594,20 +5877,7 @@
       "replacement": "进击的巨人",
       "patterns": [
         "进击巨人",
-        "进击的人",
         "Attack on Titan"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "新世纪福音战士",
-      "patterns": [
-        "EVA",
-        "福音战士",
-        "新世纪福音战士EVA"
       ],
       "mode": "substring",
       "languages": [
@@ -7618,19 +5888,7 @@
       "replacement": "初音未来",
       "patterns": [
         "初音未來",
-        "初音",
         "Hatsune Miku"
-      ],
-      "mode": "substring",
-      "languages": [
-        "zh"
-      ]
-    },
-    {
-      "replacement": "世界第一公主殿下",
-      "patterns": [
-        "World is Mine",
-        "世界第一公主"
       ],
       "mode": "substring",
       "languages": [
@@ -7641,8 +5899,7 @@
       "replacement": "术力口",
       "patterns": [
         "术力囗",
-        "ボカロ",
-        "Vocaloid"
+        "ボカロ"
       ],
       "mode": "substring",
       "languages": [
@@ -7652,8 +5909,6 @@
     {
       "replacement": "唱见",
       "patterns": [
-        "唱见区",
-        "翻唱见",
         "utaite"
       ],
       "mode": "substring",
@@ -7665,8 +5920,7 @@
       "replacement": "虚拟主播",
       "patterns": [
         "虚拟 UP 主",
-        "虚拟up主",
-        "VTuber"
+        "虚拟up主"
       ],
       "mode": "substring",
       "languages": [
