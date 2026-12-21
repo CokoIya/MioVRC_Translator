@@ -122,6 +122,23 @@
       border-radius: 8px;
       padding: 2px 6px;
     }
+    .meta code {
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 560px) {
+      body { padding: 20px 14px; }
+      .card { padding: 20px 16px; }
+      .meta code {
+        display: block;
+        margin-top: 4px;
+      }
+      .meta br { display: none; }
+      #meta-manifest-label {
+        display: block;
+        margin-top: 10px;
+      }
+      .grid { grid-template-columns: minmax(0, 1fr); }
+    }
   </style>
 </head>
 <body>
