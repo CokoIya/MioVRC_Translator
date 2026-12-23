@@ -7,7 +7,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>MioVRCT v1.6.12 · 下载</title>
+  <title>MioVRCT v1.6.13 · 下载</title>
   <meta name="description" content="框住告示后，MioVRCT 会按段落翻译，再根据每行的位置、宽度和倾角排版。译文盖住原文，尽量不遮挡相邻的行。">
   <link rel="icon" type="image/png" href="../assets/icons/app_icon_mio.png">
   <link rel="canonical" href="https://miovrc.com/downloads/">
@@ -120,12 +120,12 @@
   <main>
     <section class="hero" aria-labelledby="release">
       <div>
-        <div class="meta">Windows x64 <span>·</span> 421.0 MiB / 441.5 MB</div>
-        <h1 id="release">MioVRCT <span>v1.6.12</span></h1>
-        <p data-copy="install">首次安装和升级共用一个安装包。升级前请退出 MioVRCT。下载离线模型时可以选择存储位置。</p>
+        <div class="meta">Windows x64 <span>·</span> 424.0 MiB / 444.6 MB</div>
+        <h1 id="release">MioVRCT <span>v1.6.13</span></h1>
+        <p data-copy="install">首次安装和升级共用一个安装包。升级前请退出 MioVRCT。</p>
       </div>
-      <div class="actions" data-download-routes='{"version":"v1.6.12","size_bytes":441473862,"sha256":"5bf0a1ce3c51c4ca7802b011da642425187e5572577d74d2ccd3879c2bcad5b5"}'>
-        <a class="primary" id="download-direct-link" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.12/MioTranslator-Setup-v1.6.12.exe" download="MioTranslator-Setup-v1.6.12.exe">
+      <div class="actions" data-download-routes='{"version":"v1.6.13","size_bytes":444576046,"sha256":"c154a7170c5555dc630e98e4f18aaba7539d1c883f4f04a0b5be41d3451539cb"}'>
+        <a class="primary" id="download-direct-link" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.13/MioTranslator-Setup-v1.6.13.exe" download="MioTranslator-Setup-v1.6.13.exe">
           <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-default-label data-copy="download">GitHub 下载（大陆限速）</span><span data-smart-label hidden data-copy="downloadSmart">智能下载 Windows 安装包</span><span data-busy-label hidden data-copy="downloadLoading">正在准备下载…</span>
         </a>
         <div class="download-lines">
@@ -173,6 +173,10 @@
         <p data-copy="a4">使用在线 Edge 语音识别或 Qwen3-ASR 无需下载本地模型。安装包不含 SenseVoice 和语音合成模型，按需下载即可，已下载的模型可复用。默认使用 CPU。需要 GPU 加速时，可在设置里检测 NVIDIA 驱动并安装 CUDA 版 PyTorch。</p>
       </details>
       <details>
+        <summary><span data-copy="q7">如何在 VR 里放置空间翻译框？</span></summary>
+        <p data-copy="a7">打开「VR 头显字幕」，在「实时字幕」里选择「空间翻译框」。关闭 SteamVR 菜单，用手柄指向要放置的位置，按框内提示确认。字幕仅自己可见，不会自动跟随玩家。</p>
+      </details>
+      <details>
         <summary><span data-copy="q6">C 盘空间不足，如何迁移模型？</span></summary>
         <p data-copy="a6">先停止录音、朗读和下载，打开「设置 → 离线模型 → 迁移数据」，选择空间充足的文件夹。迁移完成前请保持两个盘连接。也可以在「离线模型」中单独卸载不用的模型。设置、词典和定点保留在原位置。</p>
       </details>
@@ -204,7 +208,9 @@
         downloadNotice: "Smart download checks your network region via Country.is. Choose a link manually to skip the check.",
         downloadFailed: "Mainland mirror unavailable. Using GitHub.",
         history: "Previous releases",
-        install: "Use the same installer for new installs and upgrades. Quit MioVRCT first. Choose a drive when downloading offline models.",
+        install: "Use the same installer for new installs and upgrades. Quit MioVRCT first.",
+        q7: "How do I place captions in VR?",
+        a7: "Enable headset captions and choose the spatial panel in Live Captions. Close the SteamVR menu, point at the location with your controller and follow the prompts to confirm. Only you see the captions. They stay in place and do not track people.",
         q6: "How do I free up space on my C drive?",
         a6: "Stop recording, playback and downloads. Open Settings → Offline models → Move data and choose a folder with enough space. Keep both drives connected until the transfer finishes. You can also uninstall individual models. Settings, dictionaries and pins stay in place.",
         heading: "Keep the sentence together",
@@ -239,7 +245,9 @@
         downloadNotice: "自動選択では Country.is で接続地域を確認します。手動で選ぶと確認を省略できます。",
         downloadFailed: "中国本土向けの配信元に接続できないため、GitHub に切り替えました。",
         history: "過去のバージョン",
-        install: "新規インストールと更新には同じファイルを使います。更新前に MioVRCT を終了してください。オフラインモデルの保存先はダウンロード時に選べます。",
+        install: "新規インストールと更新には同じファイルを使います。更新前に MioVRCT を終了してください。",
+        q7: "VR で字幕を置くには？",
+        a7: "ヘッドセット字幕を有効にし、リアルタイム字幕から空間翻訳パネルを選びます。SteamVR メニューを閉じ、コントローラーで場所を指して表示に従い確定します。字幕は自分だけに見え、プレイヤーを自動追跡しません。",
         q6: "C ドライブの空き容量が少ないときは？",
         a6: "録音、読み上げ、ダウンロードを停止し、設定 → オフラインモデル → データを移動 で空き容量のあるフォルダーを選びます。完了まで両方のドライブを接続したままにしてください。不要なモデルだけを削除することもできます。設定、辞書、ピン留めした内容は元の場所に残ります。",
         heading: "行をまたぐ文もまとめて翻訳",
@@ -274,7 +282,9 @@
         downloadNotice: "При автовыборе Country.is определяет регион сети. При ручном выборе проверки нет.",
         downloadFailed: "Сервер в Китае недоступен. Загрузка с GitHub.",
         history: "Прошлые версии",
-        install: "Для установки и обновления нужен один файл. Перед обновлением закройте MioVRCT. Диск для офлайн-моделей можно выбрать при загрузке.",
+        install: "Для установки и обновления нужен один файл. Перед обновлением закройте MioVRCT.",
+        q7: "Как разместить субтитры в VR?",
+        a7: "Включите субтитры в шлеме и выберите пространственную панель в разделе субтитров. Закройте меню SteamVR, укажите место контроллером и подтвердите выбор по подсказке. Панель видна только вам и не перемещается вслед за игроком.",
         q6: "Как освободить место на диске C?",
         a6: "Остановите запись, озвучку и загрузки. Откройте Настройки → Офлайн-модели → Перенос данных и выберите папку с достаточным местом. До конца переноса не отключайте оба диска. Можно удалить отдельные модели. Настройки, словари и закреплённые записи останутся на прежнем месте.",
         heading: "Перевод без разрывов фраз",
@@ -309,7 +319,9 @@
         downloadNotice: "자동 다운로드는 Country.is로 네트워크 지역을 확인합니다. 직접 선택하면 확인을 건너뜁니다.",
         downloadFailed: "중국 본토 서버를 사용할 수 없어 GitHub로 전환했습니다.",
         history: "이전 버전",
-        install: "설치와 업데이트에 같은 파일을 사용합니다. 먼저 MioVRCT를 종료하세요. 오프라인 모델을 다운로드할 때 저장 위치를 선택할 수 있습니다.",
+        install: "설치와 업데이트에 같은 파일을 사용합니다. 먼저 MioVRCT를 종료하세요.",
+        q7: "VR에서 자막을 어떻게 배치하나요?",
+        a7: "헤드셋 자막을 켜고 실시간 자막에서 공간 번역 창을 선택하세요. SteamVR 메뉴를 닫고 컨트롤러로 원하는 위치를 가리킨 후 안내에 따라 확정하세요. 자막은 나에게만 보이며 플레이어를 자동으로 따라가지 않습니다.",
         q6: "C 드라이브에 공간이 부족하면 어떻게 하나요?",
         a6: "녹음, 읽기, 다운로드를 중지한 뒤 설정 → 오프라인 모델 → 데이터 이동에서 여유 공간이 있는 폴더를 선택하세요. 완료될 때까지 두 드라이브를 연결해 두세요. 사용하지 않는 모델만 삭제할 수도 있습니다. 설정, 사전, 고정한 기록은 원래 위치에 남습니다.",
         heading: "여러 줄에 걸친 문장을 한 번에",

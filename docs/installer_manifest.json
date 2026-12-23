@@ -1,25 +1,25 @@
 {
-  "version": "v1.6.12",
-  "installer_name": "MioTranslator-Setup-v1.6.12.exe",
-  "installer_url": "https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.12/MioTranslator-Setup-v1.6.12.exe",
-  "size_bytes": 441473862,
-  "sha256": "5bf0a1ce3c51c4ca7802b011da642425187e5572577d74d2ccd3879c2bcad5b5",
+  "version": "v1.6.13",
+  "installer_name": "MioTranslator-Setup-v1.6.13.exe",
+  "installer_url": "https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.13/MioTranslator-Setup-v1.6.13.exe",
+  "size_bytes": 444576046,
+  "sha256": "c154a7170c5555dc630e98e4f18aaba7539d1c883f4f04a0b5be41d3451539cb",
   "installer_signature_algorithm": "ed25519",
   "installer_signature_key_id": "mio-installer-ed25519-v2",
-  "installer_signature": "9b9abf6062d8bb6976983a89c53d72a15199a607ea91f92a1ff5cc7b967a285c001aa5f83e40c7cb597e7edaa65aaf42db258d7e1cdaf335850b28fd42e17801",
-  "notes": "v1.6.12 · Recommended\n\n• Choose a drive before downloading or move existing models and caches.\n• Check disk usage and remove ASR or SBV2 voices in Offline Models.\n• Edit speech corrections in the app. Changes apply to the next phrase.\n• Quick controls now have translation and audio tabs. Background images add a frosted effect.",
+  "installer_signature": "f375af135ee4cb1ccc4f1009f6085de5eaf53fdbbabfbd3f90c75df99709bcef24ef5e30c72e119f9aa05c53dee2c2ba4b64d45fecf91422b396083c84ceb50f",
+  "notes": "v1.6.13 · Recommended\n\n• Place a caption panel with your VR controller and choose left, right or above.\n• Turn on Mic expression for Qwen cloned voices or Melo to follow your emphasis and pace.\n• Sync Qwen voice clones and their matching models. Regional addresses now fill in automatically.\n• Use the Windows file picker with image previews. Refreshed VR panels and frosted backgrounds.",
   "notes_i18n": {
-    "zh-CN": "v1.6.12 · 建议更新\n\n• 模型下载前可选盘，已下载的模型和缓存也能迁到其他盘。\n• 在「离线模型」查看占用，按需卸载语音识别和 SBV2 朗读模型。\n• 在软件里增删纠错词条，保存后从下一句生效。\n• 快捷面板分为翻译和语音两页，选用背景图后自动显示磨砂效果。",
-    "en": "v1.6.12 · Recommended\n\n• Choose a drive before downloading or move existing models and caches.\n• Check disk usage and remove ASR or SBV2 voices in Offline Models.\n• Edit speech corrections in the app. Changes apply to the next phrase.\n• Quick controls now have translation and audio tabs. Background images add a frosted effect.",
-    "ja": "v1.6.12 · 更新を推奨\n\n• モデルの保存先を選べます。既存のモデルとキャッシュも別のドライブに移せます。\n• オフラインモデルの容量を確認し、不要な音声認識モデルや SBV2 音声を削除できます。\n• アプリで辞書を編集すると、保存後の次の発話から反映されます。\n• クイック設定を翻訳と音声に分けました。背景画像を選ぶとすりガラス風の表示になります。",
-    "ru": "v1.6.12 · Рекомендуем\n\n• Выберите диск для загрузки или перенесите модели и кеш на другой диск.\n• Проверяйте размер моделей и удаляйте ненужные модели распознавания и голоса SBV2.\n• Правьте словарь в приложении. Изменения действуют со следующей фразы.\n• Перевод и звук теперь на отдельных вкладках. Фоновое изображение видно сквозь матовые панели.",
-    "ko": "v1.6.12 · 업데이트 권장\n\n• 다운로드할 드라이브를 선택하거나 모델과 캐시를 다른 드라이브로 옮길 수 있습니다.\n• 오프라인 모델에서 용량을 확인하고 음성 인식 모델과 SBV2 음성을 삭제할 수 있습니다.\n• 앱에서 교정 사전을 편집하면 저장 후 다음 문장부터 적용됩니다.\n• 빠른 설정을 번역과 음성 탭으로 나눴습니다. 배경 이미지를 고르면 반투명 유리 효과가 적용됩니다."
+    "zh-CN": "v1.6.13 · 建议更新\n\n• 用手柄放置空间翻译框，字幕可在目标左侧、右侧或上方显示。\n• 打开「麦克风语气」，让千问克隆或 Melo 跟随说话的轻重与节奏。\n• 千问可同步云端克隆音色与适用模型，优化区域地址填写。\n• 改用 Windows 文件选择窗口，图片可预览。优化 VR 面板和磨砂背景。",
+    "en": "v1.6.13 · Recommended\n\n• Place a caption panel with your VR controller and choose left, right or above.\n• Turn on Mic expression for Qwen cloned voices or Melo to follow your emphasis and pace.\n• Sync Qwen voice clones and their matching models. Regional addresses now fill in automatically.\n• Use the Windows file picker with image previews. Refreshed VR panels and frosted backgrounds.",
+    "ja": "v1.6.13 · 更新を推奨\n\n• コントローラーで翻訳枠を置き、字幕の位置を左・右・上から選べます。\n• マイクの話し方を有効にすると、Qwen のクローン音声や Melo が声の強弱とテンポを反映します。\n• Qwen のクローン音声と対応モデルを同期し、リージョン別の接続先を自動入力します。\n• Windows のファイル選択で画像をプレビューできます。VR パネルとすりガラス背景も改善しました。",
+    "ko": "v1.6.13 · 업데이트 권장\n\n• VR 컨트롤러로 번역 창을 놓고 자막 위치를 왼쪽, 오른쪽 또는 위로 정하세요.\n• 마이크 말투를 켜면 Qwen 복제 음성과 Melo가 말의 강약과 속도를 반영합니다.\n• Qwen 복제 음성과 지원 모델을 동기화하고 지역별 주소를 자동 입력합니다.\n• Windows 파일 선택 창에서 이미지를 미리 볼 수 있습니다. VR 패널과 반투명 배경도 개선했습니다.",
+    "ru": "v1.6.13 · Рекомендуем\n\n• Расположите субтитры контроллером VR слева, справа или над выбранной точкой.\n• Включите передачу интонации с микрофона для клонов Qwen и Melo.\n• Синхронизируйте голоса Qwen и подходящие модели. Адрес подставляется по региону.\n• Окно Windows показывает превью изображений. Обновлены панели VR и матовый фон."
   },
   "model_runtime_dir": "%LOCALAPPDATA%\\Mio RealTime Translator\\runtime_models\\iic--SenseVoiceSmall",
   "app_exe": "MioTranslator.exe",
   "homepage_url": "https://miovrc.com",
-  "published_at": "2026-12-22T13:59:46+09:00",
+  "published_at": "2026-12-23T16:46:21+09:00",
   "signature_algorithm": "ed25519",
   "signature_key_id": "mio-update-ed25519-v2",
-  "signature": "48cc3559a3ae9a4ee6ebb77acf5720518aabf1ebe4061434d702da21a4fbe870a9504ba4ab4adca7752b197f9007f4d2796270251d8b8cf7ebb0f35faf9e6808"
+  "signature": "8a2e029b4e8a94a34b644029737c8b3d3228819a1a9d0f857985a068b7240ae286b88224ed80ec3f01d7bc3469ac7a4f9678f79e93700d8f41dacd6585563504"
 }
