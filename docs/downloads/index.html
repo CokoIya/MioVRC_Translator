@@ -7,142 +7,255 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>MioVRCT v1.6.13 · 下载</title>
-  <meta name="description" content="框住告示后，MioVRCT 会按段落翻译，再根据每行的位置、宽度和倾角排版。译文盖住原文，尽量不遮挡相邻的行。">
+  <title>MioVRCT v1.6.14 · 下载</title>
+  <meta name="description" content="下载 Windows x64 版 MioVRCT v1.6.14，查看 VRChat 实时翻译、SteamVR 字幕和模型库的安装与升级说明。">
+  <meta name="theme-color" content="#f8f8fc">
   <link rel="icon" type="image/png" href="../assets/icons/app_icon_mio.png">
   <link rel="canonical" href="https://miovrc.com/downloads/">
+
   <script>
-    try {
-      const choice = localStorage.getItem('mio-site-theme');
-      if (choice === 'dark' || choice === 'light') document.documentElement.dataset.theme = choice;
-    } catch (_) {}
+    (() => {
+      let theme = 'system';
+      try { theme = localStorage.getItem('mio-site-theme'); } catch (_) {}
+      if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+    })();
   </script>
   <style>
     :root {
-      color-scheme: light dark;
-      --paper: light-dark(#f4f4f2,#161616);
-      --ink: light-dark(#222,#f1f1ef);
-      --muted: light-dark(#605f5c,#b3b3ae);
-      --line: light-dark(#dcdbd8,#41413e);
-      --panel: light-dark(#fff,#242424);
-      --green: light-dark(#34714a,#a6dbb6);
-      font-family: "Segoe UI Variable","Segoe UI","Microsoft YaHei UI","Yu Gothic UI","Malgun Gothic",system-ui,sans-serif;
+      color-scheme: light;
+      --paper: #f8f8fc; --panel: #fff; --ink: #1e1c2b; --muted: #5f5d71;
+      --line: #dedde9; --rule: #dcd4f2; --accent: #642ccb; --tint: #efe9ff;
+      --button: #7238e3; --button-hover: #5e27c7; --glow: #ebe5ff; --star: #8554e7;
+      --shadow: 0 10px 40px #3731610a;
+      font-family: "Segoe UI Variable Text","Segoe UI",system-ui,"Microsoft YaHei UI","Yu Gothic UI","Malgun Gothic",sans-serif;
+      font-synthesis: none;
     }
-    :root[data-theme=dark] { color-scheme: dark; }
-    :root[data-theme=light] { color-scheme: light; }
+    :root[data-theme=dark] {
+      color-scheme: dark;
+      --paper: #111116; --panel: #1b1b24; --ink: #f5f3ff; --muted: #bbb9cc;
+      --line: #363442; --rule: #483d67; --accent: #c6abff; --tint: #362755;
+      --glow: #261c41; --star: #bc96ff; --shadow: none;
+    }
     * { box-sizing: border-box; }
-    body { margin: auto; width: min(1080px, calc(100% - 96px)); color: var(--ink); background: var(--paper); }
-    h1,h2,p,figure { margin: 0; }
-    a { color: inherit; text-underline-offset: 4px; }
-    :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-    p { color: var(--muted); font-size: 15px; line-height: 1.8; }
-    nav,.brand,.hero,.actions,.segmented { display: flex; align-items: center; }
-    nav,.hero { justify-content: space-between; gap: 26px; }
-    nav { min-height: 84px; border-bottom: 1px solid var(--line); font-size: 14px; }
-    .brand { gap: 10px; text-decoration: none; margin-right: auto; font-size: 19px; font-weight: 650; letter-spacing: -.04em; }
-    .brand img { border-radius: 8px; }
-    .home { text-decoration: none; }
-    .home:hover { text-decoration: underline; }
-    select { font: inherit; color: inherit; cursor: pointer; background: var(--panel); padding: 7px 10px; border-radius: 12px; border: 1px solid var(--line); }
-    .hero { padding: clamp(36px,6vw,80px) 0; }
-    .meta { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
-    .meta::before { content: ""; width: 8px; height: 8px; background: var(--green); border-radius: 50%; }
-    h1 { font-size: clamp(36px,5.6vw,66px); letter-spacing: -.035em; font-weight: 640; margin: 12px 0; line-height: 1.1; }
-    h1 span { color: var(--muted); font-weight: 400; font-size: .78em; letter-spacing: -.05em; }
-    .hero p { max-width: 600px; }
-    .actions { flex-direction: column; gap: 13px; flex-shrink: 0; width: min(365px, 43%); text-align: center; }
-    .actions [hidden] { display: none !important; }
-    .download-lines { display: flex; flex-wrap: wrap; gap: 8px 12px; justify-content: center; align-items: center; font-size: 13px; line-height: 1.6; }
-    .download-lines [aria-disabled], .download-lines [data-pending] { color: var(--muted); }
-    .download-lines [data-pending] { font-size: 12px; }
-    .actions .download-hint { font-size: 12px; line-height: 1.65; }
-    .actions svg { flex-shrink: 0; }
+    body { margin: 0; color: var(--ink); background: var(--paper); overflow-wrap: anywhere; }
+    h1,h2,h3,p,figure { margin: 0; }
+    h1,h2,h3 { text-wrap: balance; font-weight: 675; }
+    h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: -.035em; line-height: 1.35; }
+    p { color: var(--muted); font-size: .965rem; line-height: 1.75; text-wrap: pretty; }
+    html:lang(ko) { word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .2em; }
+    svg { display: block; flex-shrink: 0; }
+    .icons { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .icon { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .wrap { max-width: 1120px; width: calc(100% - clamp(40px, 9vw, 144px)); margin-inline: auto; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    a:not(.primary):hover { color: var(--accent); }
+    button, select { font: inherit; cursor: pointer; color: inherit; }
+    [hidden] { display: none !important; }
+    nav,.brand,.home,.toolbar,.meta,.section-head,.release-links,.primary,.download-lines,.segmented,.text-link { display: flex; align-items: center; }
+    nav { min-height: 76px; gap: 24px; flex-wrap: wrap; padding-block: 12px; font-size: .9rem; }
+    .brand { gap: 10px; text-decoration: none; margin-right: auto; font-size: 1.25rem; font-weight: 720; letter-spacing: -.045em; }
+    .brand img { border-radius: 10px; }
+    .home,.text-link { gap: 7px; min-height: 40px; text-decoration: none; }
+    .home,.secondary { color: var(--muted); }
+    .text-link:hover,.home:hover { text-decoration: underline; }
+    .text-link .icon,.home .icon { width: 1rem; height: 1rem; }
+    .toolbar { gap: 8px; max-width: 100%; }
+    .toolbar button, select { height: 42px; border: 1px solid var(--line); background: var(--panel); border-radius: 12px; }
+    .toolbar button { width: 42px; display: grid; place-items: center; }
+    .toolbar button:hover,select:hover { color: var(--accent); border-color: var(--accent); }
+    select { min-width: 0; padding-inline: 12px 8px; }
+    .sky { position: relative; isolation: isolate; background: radial-gradient(ellipse 64% 120% at 38% 110%,var(--glow),transparent 84%); border-bottom: 1px solid var(--rule); }
+    .sky-art { position: absolute; z-index: -1; inset: 0; pointer-events: none; width: 100%; height: 100%; color: var(--star); }
+    .hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(340px,42%); gap: 5%; align-items: center; padding-block: clamp(52px,6.1vw,88px) clamp(70px,7vw,96px); }
+    .meta { color: var(--muted); font-size: .925rem; gap: 10px; font-variant-numeric: tabular-nums; flex-wrap: wrap; }
+    .meta > span:first-child { display: flex; align-items: center; gap: 9px; font-weight: 600; color: var(--ink); }
+    .meta .icon { color: var(--accent); width: 1.05rem; height: 1.05rem; }
+    h1 { margin: 12px 0 16px; font-size: clamp(2.5rem,5.4vw,4.7rem); line-height: 1.1; letter-spacing: -.05em; font-weight: 745; text-wrap: wrap; }
+    h1 span { display: inline-block; font-size: .72em; color: var(--accent); font-weight: 540; letter-spacing: -.05em; }
+    .hero-copy p { max-width: 32em; font-size: 1rem; text-wrap: balance; }
+    .actions { display: grid; gap: 13px; text-align: center; min-width: 0; }
+    .primary { justify-content: center; gap: 12px; width: 100%; padding: 16px 20px; min-height: 62px; font-size: 1.0625rem; line-height: 1.45; text-decoration: none; font-weight: 650; color: white; background: var(--button); border-radius: 17px; box-shadow: 0 9px 22px #6423cc24; }
+    .primary span { text-wrap: balance; }
+    .primary:hover { background: var(--button-hover); }
     .primary[aria-busy] { cursor: wait; }
-    .primary { display: inline-flex; justify-content: center; align-items: center; gap: 10px; border-radius: 100px; padding: 0 26px; min-height: 54px; background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 600; text-decoration: none; }
-    .primary:hover { opacity: .87; }
-    .primary:focus-visible { outline-color: var(--ink); }
-    .secondary { font-size: 13px; color: var(--muted); }
-    .showcase { display: grid; grid-template-columns: 1fr 1.7fr; gap: 5%; align-items: center; padding: clamp(24px,4vw,48px); background: var(--panel); border-radius: 28px; border: 1px solid var(--line); }
-    h2 { font-size: clamp(24px,2.45vw,32px); font-weight: 625; letter-spacing: -.035em; line-height: 1.35; text-wrap: balance; }
-    .showcase p { margin-top: 16px; }
-    .showcase .example { font-size: 14px; color: var(--ink); }
-    figure { min-width: 0; }
-    .segmented { position: relative; gap: 3px; border-radius: 24px; padding: 4px; width: fit-content; background: var(--paper); margin: 0 auto 16px; }
-    .segmented label { font-size: 13px; line-height: 1.4; cursor: pointer; padding: 8px 15px; color: var(--muted); text-align: center; border-radius: 22px; }
+    .primary .icon { width: 1.45rem; height: 1.45rem; stroke-width: 2; }
+    .download-lines { flex-wrap: wrap; gap: 6px 20px; justify-content: center; font-size: .875rem; line-height: 1.55; }
+    .download-lines a { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; color: var(--accent); font-weight: 560; }
+    .download-lines a:not([href]),.download-lines [data-pending] { color: var(--muted); }
+    .download-hint { font-size: .8125rem; line-height: 1.6; margin-top: -5px; }
+    .updates { padding-block: 44px 52px; }
+    .section-head,.release-links { flex-wrap: wrap; }
+    .section-head { justify-content: space-between; gap: 8px 22px; margin-bottom: 26px; }
+    .release-links { gap: 0 22px; font-size: .91rem; }
+    .notes { font-weight: 600; color: var(--accent); }
+    .features { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4%; }
+    .improvement { display: grid; grid-template-columns: auto minmax(0,1fr); align-content: start; column-gap: 14px; row-gap: 6px; }
+    .improvement > .glyph { display: grid; place-items: center; grid-row: 1 / span 2; width: 42px; height: 42px; border-radius: 13px; color: var(--accent); background: var(--tint); }
+    .glyph .icon { width: 23px; height: 23px; }
+    h3 { font-size: 1.065rem; line-height: 1.5; letter-spacing: -.01em; }
+    .improvement p { font-size: .915rem; }
+    .showcase { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.75fr); gap: 5%; align-items: center; padding: clamp(26px,3.6vw,48px); background: var(--panel); border: 1px solid var(--line); border-radius: 26px; box-shadow: var(--shadow); }
+    .showcase p { margin-top: 14px; }
+    .showcase .example { color: var(--ink); font-size: .89rem; }
+    .segmented { position: relative; gap: 3px; padding: 4px; background: var(--paper); border-radius: 13px; width: fit-content; max-width: 100%; margin: 0 auto 16px; }
+    .segmented label { color: var(--muted); border-radius: 10px; cursor: pointer; font-size: .85rem; line-height: 1.45; font-weight: 550; padding: 9px 16px; text-align: center; }
     .segmented input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
-    input:checked + label { color: var(--paper); background: var(--ink); }
-    input:focus-visible + label { outline: 2px solid var(--ink); outline-offset: 2px; }
+    input:checked + label { background: var(--tint); color: var(--accent); font-weight: 650; }
+    input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
     .picture { display: block; border-radius: 14px; overflow: hidden; cursor: zoom-in; background: #163f45; }
     .picture img { display: block; width: 100%; height: auto; }
     .source,figure:has(#original:checked) .result { display: none; }
     figure:has(#original:checked) .source { display: block; }
-    figcaption { font-size: 12px; line-height: 1.7; color: var(--muted); text-align: center; margin-top: 12px; }
-    .guide { padding: 60px 0 88px; }
-    .guide h2 { margin-bottom: 26px; }
+    figcaption { font-size: .8rem; line-height: 1.65; color: var(--muted); text-align: center; margin-top: 12px; }
+    .guide { padding-block: clamp(44px,6vw,76px); display: grid; grid-template-columns: 1fr 2.15fr; gap: 5%; }
+    .guide h2 { margin-top: 16px; }
     details { border-bottom: 1px solid var(--line); }
     details:first-of-type { border-top: 1px solid var(--line); }
-    summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 0; font-size: 16px; font-weight: 550; cursor: pointer; }
+    summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 0; font-size: 1rem; font-weight: 580; line-height: 1.55; cursor: pointer; }
     summary::-webkit-details-marker { display: none; }
-    summary::after { content: "+"; font: 23px/1 system-ui; color: var(--muted); }
+    summary::after { content: "+"; font: 1.45rem/1 system-ui; color: var(--accent); }
+    summary:hover,details[open] summary { color: var(--accent); }
     details[open] summary::after { content: "−"; }
-    details p { max-width: 78ch; padding-bottom: 24px; }
-    @media (max-width: 900px) {
-      body { width: min(720px, calc(100% - 48px)); }
-      .showcase { grid-template-columns: 1fr; gap: 24px; }
+    details p { max-width: 78ch; padding: 0 4% 22px 0; }
+    @media (max-width: 960px) {
+      .hero { gap: 4%; }
+      .improvement > .glyph { grid-row: 1; margin-bottom: 8px; }
+      .improvement h3,.improvement p { grid-column: 1 / -1; }
+      .showcase { grid-template-columns: minmax(0,1fr) minmax(0,1.35fr); gap: 4%; }
+    }
+    @media (max-width: 790px) {
+      .wrap { width: min(630px, calc(100% - 46px)); }
+      nav { min-height: 68px; gap: 15px; }
+      .hero,.showcase,.guide,.features { grid-template-columns: minmax(0,1fr); gap: 26px; }
+      .hero { text-align: center; padding-block: 38px 50px; }
+      .hero-copy p { margin-inline: auto; }
+      h1 { font-size: clamp(2.25rem,9.5vw,3.5rem); }
+      .actions { width: min(100%,475px); margin-inline: auto; }
+      .meta { justify-content: center; }
+      .sky-art { opacity: .7; mask-image: linear-gradient(90deg,#000,transparent 14% 86%,#000); }
+      .updates { padding-block: 36px 42px; }
+      .features { gap: 20px; }
+      .improvement { row-gap: 3px; }
+      .improvement > .glyph { grid-row: 1 / span 2; margin: 0; }
+      .improvement h3,.improvement p { grid-column: 2; }
       .showcase p { margin-top: 10px; }
+      .guide h2 { margin: 0; }
     }
-    @media (max-width: 700px) {
-      body { width: calc(100% - 36px); }
-      nav { min-height: 68px; font-size: 12px; gap: 12px; }
-      .brand { font-size: 17px; gap: 7px; }
-      .brand img { width: 25px; height: 25px; }
-      .hero { flex-direction: column; align-items: stretch; gap: 22px; }
-      .primary { width: 100%; padding: 0 12px; }
-      .actions { width: 100%; gap: 12px; }
-      .showcase { padding: 24px 16px 18px; border-radius: 21px; }
-      .segmented label { padding: 7px 11px; font-size: 12px; }
-      .guide { padding: 38px 0 60px; }
-      p,summary { font-size: 14px; }
-      .meta { font-size: 12px; gap: 7px; }
-    }
-    @media (max-width: 420px) { .home { display: none; } }
-    @supports not (color: light-dark(white,black)) {
-      :root { color-scheme: light; --paper: #f4f4f2; --ink: #222; --muted: #605f5c; --line: #dcdbd8; --panel: #fff; --green: #34714a; }
+    @media (max-width: 540px) {
+      .wrap { width: calc(100% - 36px); }
+      nav { font-size: .81rem; gap: 12px; }
+      .brand { font-size: 1.1rem; gap: 7px; }
+      .brand img { width: 28px; height: 28px; }
+      .home { display: none; }
+      select { padding-inline: 8px; }
+      .meta { font-size: .82rem; gap: 7px; }
+      .hero-copy p { font-size: .92rem; }
+      .primary { font-size: 1rem; min-height: 56px; padding: 13px 14px; gap: 8px; }
+      .download-lines { gap: 4px 12px; font-size: .8rem; }
+      .actions { gap: 12px; }
+      .section-head { gap: 3px 16px; margin-bottom: 17px; }
+      .release-links { font-size: .85rem; gap: 0 14px; }
+      .showcase { padding: 24px 16px 18px; border-radius: 21px; gap: 20px; }
+      .segmented label { padding: 8px 10px; font-size: .8rem; }
+      .guide { padding-block: 40px 60px; gap: 20px; }
+      .guide p,.showcase p { font-size: .9rem; }
+      summary { font-size: .96rem; padding-block: 17px; }
     }
   </style>
 </head>
 <body>
-  <nav>
-    <a class="brand" href="../index.html"><img src="../assets/icons/app_icon_mio.png" width="29" height="29" alt="">MioVRCT</a>
-    <a href="../index.html#download" class="home">← <span data-copy="home">返回首页</span></a>
-    <select id="lang-switcher" aria-label="网站语言"><option value="zh-CN" lang="zh-CN">简体中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="ru" lang="ru">Русский</option><option value="ko" lang="ko">한국어</option></select>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-system" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+    <symbol id="i-light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19m0-14-1.5 1.5m-11 11L5 19"/></symbol>
+    <symbol id="i-dark" viewBox="0 0 24 24"><path d="M21 13a9.1 9.1 0 0 1-10 8 9 9 0 0 1-1-18 8 8 0 0 0 11 10Z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H4m7 7-7-7 7-7"/></symbol>
+    <symbol id="i-helmet" viewBox="0 0 24 24"><path d="M5 5h14a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-2c-2 0-3-3-5-3s-3 3-5 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Z"/><path d="M6 9h1m10 0h1"/></symbol>
+    <symbol id="i-capture" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3M8 9h8m-4 0v7m-2 0h4"/></symbol>
+    <symbol id="i-disk" viewBox="0 0 24 24"><rect x="2" y="12" width="20" height="7" rx="2"/><path d="m2.3 13 3-7A2 2 0 0 1 7 5h10a2 2 0 0 1 1.7 1l3 7M6 15.5h.2m3.2 0h.2"/></symbol>
+    <symbol id="spark" viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C1-2 2-1 10 0 2 1 1 2 0 10-1 2-2 1-10 0-2-1-1-2 0-10Z"/></symbol>
+  </svg>
+  <nav class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/icons/app_icon_mio.png" width="33" height="33" alt="">MioVRCT</a>
+    <a href="../index.html#download" class="home"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg><span data-copy="home">返回首页</span></a>
+    <div class="toolbar">
+      <select id="lang-switcher" aria-label="网站语言"><option value="zh-CN" lang="zh-CN">简体中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="ru" lang="ru">Русский</option><option value="ko" lang="ko">한국어</option></select>
+      <button type="button" id="theme-toggle" aria-label="跟随系统，切换为浅色" hidden><svg class="icon" aria-hidden="true"><use href="#i-system"/></svg></button>
+    </div>
   </nav>
   <main>
-    <section class="hero" aria-labelledby="release">
-      <div>
-        <div class="meta">Windows x64 <span>·</span> 424.0 MiB / 444.6 MB</div>
-        <h1 id="release">MioVRCT <span>v1.6.13</span></h1>
-        <p data-copy="install">首次安装和升级共用一个安装包。升级前请退出 MioVRCT。</p>
-      </div>
-      <div class="actions" data-download-routes='{"version":"v1.6.13","size_bytes":444576046,"sha256":"c154a7170c5555dc630e98e4f18aaba7539d1c883f4f04a0b5be41d3451539cb"}'>
-        <a class="primary" id="download-direct-link" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.13/MioTranslator-Setup-v1.6.13.exe" download="MioTranslator-Setup-v1.6.13.exe">
-          <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-default-label data-copy="download">GitHub 下载（大陆限速）</span><span data-smart-label hidden data-copy="downloadSmart">智能下载 Windows 安装包</span><span data-busy-label hidden data-copy="downloadLoading">正在准备下载…</span>
-        </a>
-        <div class="download-lines">
-          <a data-cn aria-disabled="true"><span data-copy="downloadChina">中国大陆下载（海外限速）</span></a>
-          <span data-pending data-copy="downloadPending">等待新版同步</span>
-          <a data-github hidden><span data-copy="download">GitHub 下载（大陆限速）</span></a>
+    <section class="sky" aria-labelledby="release">
+      <svg class="sky-art" viewBox="0 0 1440 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1" opacity=".16">
+          <path d="M-90 235Q410 446 1030 331T1560 72"/>
+          <path d="M-90 271Q462 445 1030 355T1560 176"/>
+        </g>
+        <g fill="currentColor" opacity=".45">
+          <circle cx="48" cy="120" r="2.5"/><circle cx="74" cy="206" r="1.5"/><circle cx="159" cy="317" r="3"/>
+          <circle cx="328" cy="303" r="1.5"/><circle cx="495" cy="290" r="2"/>
+          <circle cx="681" cy="99" r="1.7"/><circle cx="760" cy="220" r="2.4"/>
+          <circle cx="1139" cy="282" r="1.5"/><circle cx="1335" cy="185" r="2"/>
+        </g>
+        <g opacity=".65">
+          <use href="#spark" x="95" y="62" width="20" height="20"/><use href="#spark" x="71" y="224" width="10" height="10"/>
+          <use href="#spark" x="610" y="300" width="13" height="13"/><use href="#spark" x="719" y="48" width="19" height="19"/>
+          <use href="#spark" x="872" y="291" width="20" height="20"/><use href="#spark" x="1355" y="59" width="24" height="24"/>
+          <use href="#spark" x="1392" y="80" width="9" height="9"/>
+        </g>
+      </svg>
+      <div class="hero wrap">
+        <div class="hero-copy">
+          <div class="meta"><span><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><path fill="currentColor" stroke="none" d="M0 0h9v9H0zm11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Windows x64</span><span>·</span>424.0 MiB / 444.6 MB</div>
+          <h1 id="release">MioVRCT <span>v1.6.14</span></h1>
+          <p data-copy="install">首次安装和升级共用一个安装包。升级前请退出 MioVRCT。</p>
         </div>
-        <p class="download-hint" data-route-note hidden data-copy="downloadNotice">智能下载通过 Country.is 判断网络出口。手动选择线路可跳过检测。</p>
-        <p class="download-hint" role="status" data-route-error hidden data-copy="downloadFailed">大陆线路暂不可用，已切换到 GitHub。</p>
-        <a class="secondary" href="https://github.com/CokoIya/MioVRC_Translator/releases" target="_blank" rel="noopener noreferrer"><span data-copy="history">历史版本</span> ↗</a>
+        <div class="actions" data-download-routes='{"version":"v1.6.14","size_bytes":444603309,"sha256":"8863ba27e7da60e30952a158c22df9c2ab8f965ee2770e0f742c4fb8ad7f32da"}'>
+          <a class="primary" id="download-direct-link" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.14/MioTranslator-Setup-v1.6.14.exe" download="MioTranslator-Setup-v1.6.14.exe">
+            <svg class="icon" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-default-label data-copy="download">GitHub 下载（大陆限速）</span><span data-smart-label hidden data-copy="downloadSmart">智能下载 Windows 安装包</span><span data-busy-label hidden data-copy="downloadLoading">正在准备下载…</span>
+          </a>
+          <div class="download-lines">
+            <a data-cn aria-disabled="true"><span data-copy="downloadChina">中国大陆下载（海外限速）</span></a>
+            <span data-pending data-copy="downloadPending">等待镜像同步</span>
+            <a data-github hidden><span data-copy="download">GitHub 下载（大陆限速）</span></a>
+          </div>
+          <p class="download-hint" data-route-note hidden data-copy="downloadNotice">智能下载通过 Country.is 判断网络出口。手动选择线路可跳过检测。</p>
+          <p class="download-hint" role="status" data-route-error hidden data-copy="downloadFailed">大陆线路暂不可用，已切换到 GitHub。</p>
+        </div>
       </div>
     </section>
-    <section class="showcase" id="capture" aria-labelledby="example-heading">
+    <section class="updates wrap" aria-labelledby="update-heading">
+      <div class="section-head">
+        <h2 id="update-heading" data-copy="updates">本版更新</h2>
+        <div class="release-links">
+          <a class="text-link notes" href="https://github.com/CokoIya/MioVRC_Translator/releases/tag/v1.6.14" target="_blank" rel="noopener noreferrer"><span data-copy="notes">完整更新说明</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="text-link secondary" href="https://github.com/CokoIya/MioVRC_Translator/releases" target="_blank" rel="noopener noreferrer"><span data-copy="history">历史版本</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+      </div>
+      <div class="features">
+        <div class="improvement">
+          <div class="glyph"><svg class="icon" aria-hidden="true"><use href="#i-helmet"/></svg></div>
+          <h3 data-copy="vrTitle">头显字幕</h3>
+          <p data-copy="vrText">SteamVR 启动较慢时，Mio 会更快重试连接。补齐 Vive 和 WMR 手柄默认绑定。</p>
+        </div>
+        <div class="improvement">
+          <div class="glyph"><svg class="icon" aria-hidden="true"><use href="#i-capture"/></svg></div>
+          <h3 data-copy="captureTitle">截图翻译</h3>
+          <p data-copy="captureText">翻译超时后，再次取景就能重试，无需重启 MioVRCT。</p>
+        </div>
+        <div class="improvement">
+          <div class="glyph"><svg class="icon" aria-hidden="true"><use href="#i-disk"/></svg></div>
+          <h3 data-copy="driveTitle">模型库重连</h3>
+          <p data-copy="driveText">硬盘换了盘符？重新关联原模型库，就能继续使用已下载的模型。</p>
+        </div>
+      </div>
+    </section>
+    <section class="showcase wrap" id="capture" aria-labelledby="example-heading">
       <div>
         <h2 id="example-heading" data-copy="heading">跨行的句子，连起来翻译</h2>
         <p data-copy="desc">框住告示后，MioVRCT 会按段落翻译，再根据每行的位置、宽度和倾角排版。译文盖住原文，尽量不遮挡相邻的行。</p>
-        <p class="example" data-copy="example">图中左侧的三行说明合成一段翻译，右侧的两句对话分开显示。</p>
+        <p class="example" data-copy="example">图中左侧的三行说明合并翻译，右侧对话按人物分开显示。</p>
       </div>
       <figure>
         <div class="segmented" role="radiogroup" aria-labelledby="example-heading">
@@ -154,36 +267,47 @@
         <figcaption data-copy="demo">排版示例使用模拟告示和固定译文，点击图片可放大。</figcaption>
       </figure>
     </section>
-    <section class="guide" id="guide">
-      <h2 data-copy="guide">安装与使用</h2>
-      <details>
-        <summary><span data-copy="q1">什么时候打开“忽略换行”？</span></summary>
-        <p data-copy="a1">菜单、双栏告示或多人对话建议保持关闭，让程序自动分段。只框住一段连续文字而且仍被拆开时，可以打开它，把框内文字合成一段翻译。译文过长时，卡片会显示省略号，完整内容保留在翻译结果中。</p>
-      </details>
-      <details>
-        <summary><span data-copy="q2">从旧版本升级会保留设置吗？</span></summary>
-        <p data-copy="a2">从 v1.3.8.5 及更早版本升级时，请手动运行安装包。使用过 1.6.0 至 1.6.3 新界面版的用户，可以保留向导中默认勾选的卸载选项，设置、API 密钥和已下载的模型会保留。新安装优先选择非系统盘。</p>
-      </details>
-      <details>
-        <summary><span data-copy="q3">在 SteamVR 里怎么取景和查看书签？</span></summary>
-        <p data-copy="a3">桌面模式无需头显。开启 SteamVR 后，按住两侧握持键取景，按住左扳机并抬腕查看书签。手动放置的字幕固定在追踪空间，传送后可能需要重新放置。书签和普通历史只留在本次会话，主动保存的定点可在「定点历史」中查看。</p>
-      </details>
-      <details>
-        <summary><span data-copy="q4">语音模型和显卡支持怎么选？</span></summary>
-        <p data-copy="a4">使用在线 Edge 语音识别或 Qwen3-ASR 无需下载本地模型。安装包不含 SenseVoice 和语音合成模型，按需下载即可，已下载的模型可复用。默认使用 CPU。需要 GPU 加速时，可在设置里检测 NVIDIA 驱动并安装 CUDA 版 PyTorch。</p>
-      </details>
-      <details>
-        <summary><span data-copy="q7">如何在 VR 里放置空间翻译框？</span></summary>
-        <p data-copy="a7">打开「VR 头显字幕」，在「实时字幕」里选择「空间翻译框」。关闭 SteamVR 菜单，用手柄指向要放置的位置，按框内提示确认。字幕仅自己可见，不会自动跟随玩家。</p>
-      </details>
-      <details>
-        <summary><span data-copy="q6">C 盘空间不足，如何迁移模型？</span></summary>
-        <p data-copy="a6">先停止录音、朗读和下载，打开「设置 → 离线模型 → 迁移数据」，选择空间充足的文件夹。迁移完成前请保持两个盘连接。也可以在「离线模型」中单独卸载不用的模型。设置、词典和定点保留在原位置。</p>
-      </details>
-      <details>
-        <summary><span data-copy="q5">如何让 VRChat 里的其他人听到朗读？</span></summary>
-        <p data-copy="a5">将译文或手打文字的朗读声音送入 MixLine 虚拟麦克风，在 VRChat 中选择该麦克风。使用 VOICEVOX 时还需启动本机引擎。新安装默认关闭“和 VRChat 同步静音”。在“VRChat 与高级设置”中开启后，游戏内静音时 Mio 也会静音麦克风，不影响“听别人说话”和按键通话。升级时保留原设置。</p>
-      </details>
+
+    <section class="guide wrap" id="guide" aria-labelledby="guide-heading">
+      <h2 id="guide-heading" data-copy="guide">安装与使用</h2>
+      <div class="answers">
+        <details>
+          <summary><span data-copy="q2">从旧版本升级会保留设置吗？</span></summary>
+          <p data-copy="a2">从 v1.3.8.5 及更早版本升级时，请手动运行安装包。使用过 1.6.0 至 1.6.3 新界面版的用户，可以保留向导中默认勾选的卸载选项，设置、API 密钥和已下载的模型会保留。新安装优先选择非系统盘。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q8">模型盘的盘符变了，怎么恢复？</span></summary>
+          <p data-copy="a8">打开「设置 → 离线模型 → 迁移数据」，选择原来的 MioVRCT Data 文件夹，点「重新关联」并核对新旧路径。只更新路径，不复制或删除文件。若选回本机初始位置，部分模型可能需要重新下载。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q6">C 盘空间不足，如何迁移模型？</span></summary>
+          <p data-copy="a6">先停止录音、朗读和下载，打开「设置 → 离线模型 → 迁移数据」，选择空间充足的文件夹。迁移完成前请保持两个盘连接。也可以在「离线模型」中单独卸载不用的模型。设置、词典和定点保留在原位置。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q4">语音模型和显卡支持怎么选？</span></summary>
+          <p data-copy="a4">使用在线 Edge 语音识别或 Qwen3-ASR 无需下载本地模型。安装包不含 SenseVoice 和语音合成模型，按需下载即可，已下载的模型可复用。默认使用 CPU。需要 GPU 加速时，可在设置里检测 NVIDIA 驱动并安装 CUDA 版 PyTorch。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q5">如何让 VRChat 里的其他人听到朗读？</span></summary>
+          <p data-copy="a5">将译文或手打文字的朗读声音送入 MixLine 虚拟麦克风，在 VRChat 中选择该麦克风。使用 VOICEVOX 时还需启动本机引擎。新安装默认关闭“和 VRChat 同步静音”。在“OSC 与快捷键”中开启后，游戏内静音时 Mio 也会静音麦克风，不影响“听别人说话”和按键通话。升级时保留原设置。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q3">在 SteamVR 里怎么取景和查看书签？</span></summary>
+          <p data-copy="a3">桌面模式无需头显。开启 SteamVR 后，按住两侧握持键取景，按住左扳机并抬腕查看书签。手动放置的字幕固定在追踪空间，传送后可能需要重新放置。书签和普通历史只留在本次会话，主动保存的定点可在「定点历史」中查看。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q7">如何在 VR 里放置空间翻译框？</span></summary>
+          <p data-copy="a7">开启「VR 头显字幕」。在 SteamVR 的 Mio 面板中选择「实时字幕 → 空间翻译框」，关闭 SteamVR 菜单，把手柄指向要放置的位置，按提示确认。字幕仅自己可见，不会自动跟随玩家。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q1">什么时候开启“合并换行翻译”？</span></summary>
+          <p data-copy="a1">菜单、双栏告示或多人对话建议保持关闭，让程序自动分段。只框住一段连续文字而且仍被拆开时，可以打开它，把框内文字合成一段翻译。译文过长时，卡片会显示省略号，完整内容保留在翻译结果中。</p>
+        </details>
+        <details>
+          <summary><span data-copy="q9">哪些数据会发给在线服务？</span></summary>
+          <p data-copy="a9">使用在线识别、翻译或朗读时，相应服务会收到处理所需的音频或文字。若开启自动后备，其他服务也可能收到需要处理的内容。点击智能下载时，Country.is 会通过你的 IP 判断网络出口地区。手动选择下载线路可跳过这一步。</p>
+        </details>
+      </div>
     </section>
   </main>
   <script>
@@ -194,7 +318,11 @@
     const translations = {
       'zh-CN': {
         ...Object.fromEntries(Array.from(fields, el => [el.dataset.copy, el.textContent])),
-        title: '下载', language: picker.getAttribute('aria-label'), sourceAlt: source.alt, resultAlt: result.alt
+        title: '下载', language: picker.getAttribute('aria-label'), sourceAlt: source.alt, resultAlt: result.alt,
+        themeSystem: "跟随系统，切换为浅色",
+        themeLight: "浅色模式，切换为深色",
+        themeDark: "深色模式，切换为跟随系统",
+        meta: "下载 Windows x64 版 MioVRCT v1.6.14，查看 VRChat 实时翻译、SteamVR 字幕和模型库的安装与升级说明。"
       },
       "en": {
         home: "Home",
@@ -204,13 +332,13 @@
         downloadChina: "Mainland China (slower overseas)",
         downloadSmart: "Smart download for Windows",
         downloadLoading: "Preparing download…",
-        downloadPending: "Awaiting next release",
+        downloadPending: "Mirror pending",
         downloadNotice: "Smart download checks your network region via Country.is. Choose a link manually to skip the check.",
         downloadFailed: "Mainland mirror unavailable. Using GitHub.",
         history: "Previous releases",
         install: "Use the same installer for new installs and upgrades. Quit MioVRCT first.",
         q7: "How do I place captions in VR?",
-        a7: "Enable headset captions and choose the spatial panel in Live Captions. Close the SteamVR menu, point at the location with your controller and follow the prompts to confirm. Only you see the captions. They stay in place and do not track people.",
+        a7: "Enable Headset subtitles. In the Mio panel in SteamVR, choose Captions → Spatial captions. Close the SteamVR menu, point with your controller and follow the prompts. Only you see the captions. They stay in place and do not track people.",
         q6: "How do I free up space on my C drive?",
         a6: "Stop recording, playback and downloads. Open Settings → Offline models → Move data and choose a folder with enough space. Keep both drives connected until the transfer finishes. You can also uninstall individual models. Settings, dictionaries and pins stay in place.",
         heading: "Keep the sentence together",
@@ -222,7 +350,7 @@
         sourceAlt: "Japanese sign with a three-line instruction on the left and two speakers on the right",
         resultAlt: "The Chinese translation follows the three original lines and keeps each speaker separate",
         guide: "Installation and setup",
-        q1: "When should I merge paragraphs?",
+        q1: "When should I use “Merge lines before translating”?",
         a1: "Keep this option off for menus, columns or dialogue so MioVRCT can separate the text automatically. Turn it on if a single passage inside the frame still gets split. An ellipsis marks text that cannot fit on the card. The full translation stays in the result.",
         q2: "Can I keep my settings when updating?",
         a2: "For v1.3.8.5 or earlier, run the installer manually. If you installed the newer interface in 1.6.0–1.6.3, leave the uninstall option checked. Your settings, API keys and downloaded models are preserved. New installations prefer a non-system drive.",
@@ -231,7 +359,23 @@
         q4: "Do I need voice models or a GPU?",
         a4: "Edge online recognition and Qwen3-ASR work without local models. Download SenseVoice and speech synthesis models as needed. Existing models are reused. CPU is the default. For GPU acceleration, Settings can check your NVIDIA driver and install PyTorch with CUDA.",
         q5: "How can others hear my speech in VRChat?",
-        a5: "Route spoken translations or typed text to the MixLine virtual microphone and select it in VRChat. Start the local engine if you use VOICEVOX. Microphone mute sync is off by default for new installs. Turn it on in VRChat and advanced settings to follow the in-game mute state. Listening and push-to-talk still work. Updates keep your preference."
+        a5: "Route spoken translations or typed text to the MixLine virtual microphone and select it in VRChat. Start the local engine if you use VOICEVOX. Microphone mute sync is off by default for new installs. Turn it on in OSC & shortcuts to follow the in-game mute state. Listening and push-to-talk still work. Updates keep your preference.",
+        updates: "What’s new",
+        notes: "Release notes",
+        vrTitle: "Headset subtitles",
+        vrText: "Mio retries sooner when SteamVR starts slowly. Default controller bindings now cover Vive and WMR grips.",
+        captureTitle: "Screenshot translation",
+        captureText: "After a timeout, capture the text again to retry the translation without restarting MioVRCT.",
+        driveTitle: "Reconnect a library",
+        driveText: "If a drive letter changes, reconnect your existing model library to keep using your downloads.",
+        themeSystem: "System theme. Switch to light",
+        themeLight: "Light theme. Switch to dark",
+        themeDark: "Dark theme. Use system theme",
+        q8: "How do I reconnect a drive after its letter changes?",
+        a8: "Open Settings → Offline models → Move data. Choose your original MioVRCT Data folder, select Reconnect and check both paths. Only the path changes. No files are copied or deleted. Going back to the default location may require new downloads.",
+        q9: "What data goes to online services?",
+        a9: "Online speech recognition, translation and speech synthesis providers receive the audio or text they need. If automatic fallback is enabled, another provider may process the request. Smart download uses Country.is to check your region by IP. Choose a download link manually to skip the lookup.",
+        meta: "Download MioVRCT v1.6.14 for Windows x64. Set up VRChat translation, SteamVR captions and your model library."
       },
       "ja": {
         home: "ホームへ",
@@ -239,15 +383,15 @@
         title: "ダウンロード",
         download: "GitHub（中国本土では速度制限あり）",
         downloadChina: "中国本土向け（海外では速度制限あり）",
-        downloadSmart: "Windows 版を自動選択でダウンロード",
+        downloadSmart: "ダウンロード（自動選択）",
         downloadLoading: "ダウンロードを準備中…",
-        downloadPending: "次のバージョンで公開予定",
+        downloadPending: "ミラーの同期を待機中",
         downloadNotice: "自動選択では Country.is で接続地域を確認します。手動で選ぶと確認を省略できます。",
         downloadFailed: "中国本土向けの配信元に接続できないため、GitHub に切り替えました。",
         history: "過去のバージョン",
         install: "新規インストールと更新には同じファイルを使います。更新前に MioVRCT を終了してください。",
         q7: "VR で字幕を置くには？",
-        a7: "ヘッドセット字幕を有効にし、リアルタイム字幕から空間翻訳パネルを選びます。SteamVR メニューを閉じ、コントローラーで場所を指して表示に従い確定します。字幕は自分だけに見え、プレイヤーを自動追跡しません。",
+        a7: "「VR ヘッドセット字幕」を有効にし、SteamVR の Mio パネルで「字幕 → 空間翻訳パネル」を選びます。メニューを閉じてコントローラーで場所を指定し、表示に従って確定します。字幕は自分だけに見え、プレイヤーを自動追跡しません。",
         q6: "C ドライブの空き容量が少ないときは？",
         a6: "録音、読み上げ、ダウンロードを停止し、設定 → オフラインモデル → データを移動 で空き容量のあるフォルダーを選びます。完了まで両方のドライブを接続したままにしてください。不要なモデルだけを削除することもできます。設定、辞書、ピン留めした内容は元の場所に残ります。",
         heading: "行をまたぐ文もまとめて翻訳",
@@ -259,7 +403,7 @@
         sourceAlt: "左に扉の開け方を説明する 3 行、右に 2 人の会話がある日本語の案内板",
         resultAlt: "元の 3 行に沿って訳文を配置し、右の会話を話者ごとに分けた中国語の表示例",
         guide: "インストールと使い方",
-        q1: "改行を無視する設定はいつ使いますか？",
+        q1: "「改行をまとめて翻訳」はいつ使いますか？",
         a1: "メニューや複数の段、会話がある場合はオフのまま自動で区切ります。一つの文章だけを囲んでも分かれてしまう場合はオンにしてください。訳文が長いとカードでは省略されますが、翻訳結果には全文が残ります。",
         q2: "更新しても設定は残りますか？",
         a2: "v1.3.8.5 以前の方は手動でインストーラーを実行してください。1.6.0～1.6.3 の新 UI 版をお使いの場合は、アンインストールのチェックを付けたまま進めてください。設定、API キー、取得済みモデルは残ります。新規インストール時はシステムドライブ以外が優先されます。",
@@ -268,7 +412,23 @@
         q4: "音声モデルや GPU は必要ですか？",
         a4: "オンラインの Edge 音声認識と Qwen3-ASR はローカルモデルなしで使えます。SenseVoice や音声合成モデルは必要に応じてダウンロードし、取得済みのモデルを再利用できます。標準は CPU です。設定から NVIDIA ドライバーを確認し、CUDA 版 PyTorch を導入できます。",
         q5: "VRChat で相手に読み上げ音声を届けるには？",
-        a5: "訳文や入力した文字の読み上げ先を MixLine の仮想マイクにして、VRChat 側でもそのマイクを選びます。VOICEVOX を使う場合はローカルエンジンを起動してください。新規インストールではミュート同期はオフです。VRChat と詳細設定でオンにするとゲーム内のミュートに連動します。相手の音声の翻訳とプッシュトゥトークには影響しません。更新時は設定が引き継がれます。"
+        a5: "訳文や入力した文字の読み上げ先を MixLine の仮想マイクにして、VRChat 側でもそのマイクを選びます。VOICEVOX を使う場合はローカルエンジンを起動してください。新規インストールではミュート同期はオフです。OSC とショートカットでオンにするとゲーム内のミュートに連動します。相手の音声の翻訳とプッシュトゥトークには影響しません。更新時は設定が引き継がれます。",
+        updates: "今回の更新",
+        notes: "リリースノート",
+        vrTitle: "ヘッドセット字幕",
+        vrText: "SteamVR の起動が遅いときの再接続を早め、Vive と WMR のグリップ操作を追加しました。",
+        captureTitle: "スクリーンショット翻訳",
+        captureText: "翻訳がタイムアウトしても、MioVRCT を再起動せずにもう一度撮影して翻訳できます。",
+        driveTitle: "モデルの再接続",
+        driveText: "ドライブ文字が変わっても、保存先を再指定すれば、以前ダウンロードしたモデルを使えます。",
+        themeSystem: "システム設定。ライトに切り替え",
+        themeLight: "ライト。ダークに切り替え",
+        themeDark: "ダーク。システム設定に切り替え",
+        q8: "ドライブ文字が変わったらどうすればいいですか？",
+        a8: "「設定 → オフラインモデル → データを移動」で元の MioVRCT Data フォルダーを指定し、「再接続」を押して新旧の場所を確認します。パスだけが変わり、ファイルのコピーや削除は行いません。初期の保存先に戻す場合は再ダウンロードが必要になることがあります。",
+        q9: "オンラインサービスに送られるデータは？",
+        a9: "オンラインでの認識・翻訳・読み上げには、必要な音声やテキストをサービスに送ります。自動切り替えが有効な場合は別のサービスにも送ることがあります。ダウンロードの自動選択では Country.is が IP アドレスで地域を判定します。手動で選ぶと地域判定を省略できます。",
+        meta: "Windows x64 版 MioVRCT v1.6.14 のダウンロード、VRChat 翻訳・SteamVR 字幕の設定とモデルの移動方法。"
       },
       "ru": {
         home: "Главная",
@@ -276,15 +436,15 @@
         title: "Скачать",
         download: "GitHub (медленнее в Китае)",
         downloadChina: "Китай (медленнее за рубежом)",
-        downloadSmart: "Скачать для Windows автоматически",
+        downloadSmart: "Скачать (автовыбор)",
         downloadLoading: "Подготовка загрузки…",
-        downloadPending: "Ожидает новой версии",
+        downloadPending: "Зеркало ещё не готово",
         downloadNotice: "При автовыборе Country.is определяет регион сети. При ручном выборе проверки нет.",
         downloadFailed: "Сервер в Китае недоступен. Загрузка с GitHub.",
         history: "Прошлые версии",
         install: "Для установки и обновления нужен один файл. Перед обновлением закройте MioVRCT.",
         q7: "Как разместить субтитры в VR?",
-        a7: "Включите субтитры в шлеме и выберите пространственную панель в разделе субтитров. Закройте меню SteamVR, укажите место контроллером и подтвердите выбор по подсказке. Панель видна только вам и не перемещается вслед за игроком.",
+        a7: "Включите «Субтитры в шлеме». На панели Mio в SteamVR выберите «Субтитры → Субтитры в VR». Закройте меню SteamVR, укажите место контроллером и подтвердите выбор. Панель видна только вам и не перемещается вслед за игроком.",
         q6: "Как освободить место на диске C?",
         a6: "Остановите запись, озвучку и загрузки. Откройте Настройки → Офлайн-модели → Перенос данных и выберите папку с достаточным местом. До конца переноса не отключайте оба диска. Можно удалить отдельные модели. Настройки, словари и закреплённые записи останутся на прежнем месте.",
         heading: "Перевод без разрывов фраз",
@@ -296,7 +456,7 @@
         sourceAlt: "На японской вывеске слева три строки инструкции, справа две реплики",
         resultAlt: "Китайский перевод занимает те же три строки, а реплики справа разделены",
         guide: "Установка и настройка",
-        q1: "Когда стоит объединять абзацы?",
+        q1: "Когда включать «Объединять строки для перевода»?",
         a1: "Для меню, колонок и диалогов оставьте автоматическое разделение. Если вы выделили один абзац, но приложение всё ещё делит его на части, включите объединение. Длинный текст на карточке сокращается многоточием. В результате остаётся полный перевод.",
         q2: "Сохранятся ли настройки при обновлении?",
         a2: "Для v1.3.8.5 и более ранних версий запустите установщик вручную. Если у вас версия 1.6.0–1.6.3 с новым интерфейсом, оставьте галочку удаления этой версии. Настройки, ключи API и модели сохранятся. При первой установке предпочтение отдаётся несистемному диску.",
@@ -305,7 +465,23 @@
         q4: "Нужны ли модели речи или видеокарта?",
         a4: "Онлайн-распознавание Edge и Qwen3-ASR работает без локальных моделей. Модели SenseVoice и синтеза речи загружаются по мере необходимости. Ранее загруженные модели используются повторно. По умолчанию работает процессор. В настройках можно проверить драйвер NVIDIA и установить PyTorch с CUDA.",
         q5: "Как передать озвученный текст в VRChat?",
-        a5: "Направьте озвученный перевод или набранный текст в виртуальный микрофон MixLine и выберите его в VRChat. Для VOICEVOX запустите локальный движок. Синхронизация отключения микрофона с игрой по умолчанию выключена. Её можно включить в расширенных настройках VRChat. Перевод речи собеседников и разговор по кнопке продолжат работать. При обновлении выбор сохраняется."
+        a5: "Направьте озвученный перевод или набранный текст в виртуальный микрофон MixLine и выберите его в VRChat. Для VOICEVOX запустите локальный движок. Синхронизация отключения микрофона с игрой по умолчанию выключена. Её можно включить в разделе «OSC и клавиши». Перевод речи собеседников и разговор по кнопке продолжат работать. При обновлении выбор сохраняется.",
+        updates: "Что нового",
+        notes: "Описание выпуска",
+        vrTitle: "Субтитры в шлеме",
+        vrText: "Если SteamVR запускается медленно, Mio быстрее повторит попытку. Добавлены привязки для кнопок захвата Vive и WMR.",
+        captureTitle: "Перевод скриншотов",
+        captureText: "После тайм-аута сделайте новый снимок. Для повторного перевода перезапускать MioVRCT не нужно.",
+        driveTitle: "Библиотека моделей",
+        driveText: "Если буква диска изменилась, укажите новый путь к библиотеке, чтобы продолжить использовать скачанные модели.",
+        themeSystem: "Как в системе. Включить светлую тему",
+        themeLight: "Светлая тема. Включить тёмную",
+        themeDark: "Тёмная тема. Использовать системную",
+        q8: "Как вернуть библиотеку после смены буквы диска?",
+        a8: "Откройте «Настройки → Офлайн-модели → Перенос данных». Выберите исходную папку MioVRCT Data, нажмите «Подключить» и проверьте оба пути. Изменится только путь. Файлы не копируются и не удаляются. При возврате к папке по умолчанию может потребоваться повторная загрузка.",
+        q9: "Какие данные получают онлайн-сервисы?",
+        a9: "Онлайн-сервисы распознавания, перевода и озвучки получают нужное аудио или текст. При автоматическом переключении запрос также может получить резервный сервис. Для автоматического выбора сервера Country.is определяет регион по IP. При ручном выборе проверки нет.",
+        meta: "Скачайте MioVRCT v1.6.14 для Windows x64 и настройте перевод VRChat, субтитры SteamVR и библиотеку моделей."
       },
       "ko": {
         home: "홈으로",
@@ -315,13 +491,13 @@
         downloadChina: "중국 본토 다운로드 (해외 속도 제한)",
         downloadSmart: "Windows용 자동 다운로드",
         downloadLoading: "다운로드 준비 중…",
-        downloadPending: "새 버전 준비 중",
+        downloadPending: "미러 동기화 대기 중",
         downloadNotice: "자동 다운로드는 Country.is로 네트워크 지역을 확인합니다. 직접 선택하면 확인을 건너뜁니다.",
         downloadFailed: "중국 본토 서버를 사용할 수 없어 GitHub로 전환했습니다.",
         history: "이전 버전",
         install: "설치와 업데이트에 같은 파일을 사용합니다. 먼저 MioVRCT를 종료하세요.",
         q7: "VR에서 자막을 어떻게 배치하나요?",
-        a7: "헤드셋 자막을 켜고 실시간 자막에서 공간 번역 창을 선택하세요. SteamVR 메뉴를 닫고 컨트롤러로 원하는 위치를 가리킨 후 안내에 따라 확정하세요. 자막은 나에게만 보이며 플레이어를 자동으로 따라가지 않습니다.",
+        a7: "‘VR 헤드셋 자막’을 켜고 SteamVR의 Mio 패널에서 ‘자막 → 공간 번역창’을 선택하세요. SteamVR 메뉴를 닫고 컨트롤러로 원하는 위치를 가리킨 뒤 안내에 따라 확정하세요. 자막은 나에게만 보이며 플레이어를 자동으로 따라가지 않습니다.",
         q6: "C 드라이브에 공간이 부족하면 어떻게 하나요?",
         a6: "녹음, 읽기, 다운로드를 중지한 뒤 설정 → 오프라인 모델 → 데이터 이동에서 여유 공간이 있는 폴더를 선택하세요. 완료될 때까지 두 드라이브를 연결해 두세요. 사용하지 않는 모델만 삭제할 수도 있습니다. 설정, 사전, 고정한 기록은 원래 위치에 남습니다.",
         heading: "여러 줄에 걸친 문장을 한 번에",
@@ -333,7 +509,7 @@
         sourceAlt: "왼쪽에는 문을 여는 방법이 세 줄로, 오른쪽에는 두 사람의 대화가 적힌 일본어 안내판",
         resultAlt: "원래 세 줄의 위치를 따르고 대화를 화자별로 나누어 표시한 중국어 번역 예시",
         guide: "설치와 사용 방법",
-        q1: "줄바꿈 무시는 언제 켜나요?",
+        q1: "‘줄 바꿈을 합쳐 번역’은 언제 켜나요?",
         a1: "메뉴나 여러 단으로 된 안내문, 대화는 자동으로 나눌 수 있게 이 옵션을 꺼 두세요. 한 문단만 선택해도 문장이 나뉘면 켜세요. 카드에 다 들어가지 않는 번역문은 말줄임표로 표시되며 번역 결과에는 전체 내용이 남습니다.",
         q2: "업데이트해도 설정이 유지되나요?",
         a2: "v1.3.8.5 이전 버전과 해당 버전은 설치 파일을 직접 실행하세요. 1.6.0~1.6.3의 새 UI 버전을 설치했다면 제거 옵션을 선택한 상태로 진행하세요. 설정과 API 키, 다운로드한 모델은 유지됩니다. 새로 설치할 때는 시스템 드라이브 이외의 위치가 우선됩니다.",
@@ -342,19 +518,61 @@
         q4: "음성 모델이나 GPU가 필요한가요?",
         a4: "온라인 Edge 음성 인식과 Qwen3-ASR은 로컬 모델 없이 사용합니다. SenseVoice 및 음성 합성 모델은 필요할 때 다운로드하며 기존 모델은 재사용합니다. 기본값은 CPU입니다. 설정에서 NVIDIA 드라이버를 확인하고 CUDA용 PyTorch를 설치할 수 있습니다.",
         q5: "VRChat에서 다른 사람에게 음성 읽기를 들려주려면?",
-        a5: "번역문이나 입력한 글의 읽기 출력을 MixLine 가상 마이크로 보내고 VRChat에서 해당 마이크를 선택하세요. VOICEVOX는 로컬 엔진을 실행해야 합니다. 새로 설치하면 음소거 동기화가 꺼져 있습니다. VRChat 및 고급 설정에서 켜면 게임 내 음소거에 연동됩니다. 상대방 음성 번역과 눌러서 말하기에는 영향을 주지 않습니다. 업데이트 시 설정은 유지됩니다."
+        a5: "번역문이나 입력한 글의 읽기 출력을 MixLine 가상 마이크로 보내고 VRChat에서 해당 마이크를 선택하세요. VOICEVOX는 로컬 엔진을 실행해야 합니다. 새로 설치하면 음소거 동기화가 꺼져 있습니다. OSC 및 단축키에서 켜면 게임 내 음소거에 연동됩니다. 상대방 음성 번역과 눌러서 말하기에는 영향을 주지 않습니다. 업데이트 시 설정은 유지됩니다.",
+        updates: "이번 업데이트",
+        notes: "업데이트 내역",
+        vrTitle: "헤드셋 자막",
+        vrText: "SteamVR 시작이 늦을 때 더 빨리 다시 연결합니다. Vive와 WMR의 기본 그립 버튼 설정도 보완했습니다.",
+        captureTitle: "스크린샷 번역",
+        captureText: "번역 시간이 초과되면 MioVRCT를 재시작할 필요 없이 다시 캡처해 번역할 수 있습니다.",
+        driveTitle: "모델 라이브러리 연결",
+        driveText: "드라이브 문자가 바뀌어도 기존 라이브러리를 다시 연결하면 다운로드한 모델을 계속 쓸 수 있습니다.",
+        themeSystem: "시스템 설정. 라이트 모드로 변경",
+        themeLight: "라이트 모드. 다크 모드로 변경",
+        themeDark: "다크 모드. 시스템 설정 사용",
+        q8: "드라이브 문자가 바뀌면 어떻게 하나요?",
+        a8: "‘설정 → 오프라인 모델 → 데이터 이동’에서 원래 MioVRCT Data 폴더를 선택한 다음 ‘다시 연결’을 누르고 두 경로를 확인하세요. 파일을 복사하거나 삭제하지 않고 경로만 변경합니다. 기본 위치로 돌아가면 일부 모델을 다시 다운로드해야 할 수 있습니다.",
+        q9: "온라인 서비스에 어떤 데이터가 전송되나요?",
+        a9: "온라인 인식, 번역, 음성 합성 서비스에 필요한 음성이나 텍스트가 전송됩니다. 자동 전환을 켜면 다른 서비스가 요청을 처리할 수도 있습니다. 자동 다운로드는 Country.is에서 IP로 접속 지역을 확인합니다. 직접 경로를 선택하면 이 확인을 건너뜁니다.",
+        meta: "Windows x64용 MioVRCT v1.6.14 다운로드 및 VRChat 번역, SteamVR 자막과 모델 라이브러리 설정 안내."
       }
     };
+
+    const system = matchMedia('(prefers-color-scheme: dark)');
+    const themeButton = document.getElementById('theme-toggle');
+    const choices = ['system', 'light', 'dark'];
+    let theme = 'system';
+    try {
+      const saved = localStorage.getItem('mio-site-theme');
+      if (choices.includes(saved)) theme = saved;
+    } catch (_) {}
+    function applyTheme() {
+      const active = theme === 'system' ? (system.matches ? 'dark' : 'light') : theme;
+      document.documentElement.dataset.theme = active;
+      document.querySelector('meta[name="theme-color"]').content = active === 'dark' ? '#111116' : '#f8f8fc';
+      const label = translations[picker.value]['theme' + theme[0].toUpperCase() + theme.slice(1)];
+      themeButton.title = label;
+      themeButton.setAttribute('aria-label', label);
+      themeButton.querySelector('use').setAttribute('href', '#i-' + theme);
+      themeButton.hidden = false;
+    }
+    themeButton.addEventListener('click', () => {
+      theme = choices[(choices.indexOf(theme) + 1) % choices.length];
+      try { localStorage.setItem('mio-site-theme', theme); } catch (_) {}
+      applyTheme();
+    });
+    system.addEventListener('change', () => { if (theme === 'system') applyTheme(); });
     function applyLanguage(lang) {
       const copy = translations[lang];
       picker.value = lang;
       picker.setAttribute('aria-label', copy.language);
       document.documentElement.lang = lang;
       document.title = document.getElementById('release').textContent + ' · ' + copy.title;
-      document.querySelector('meta[name="description"]').content = copy.desc;
+      document.querySelector('meta[name="description"]').content = copy.meta;
       fields.forEach(el => { el.textContent = copy[el.dataset.copy]; });
       source.alt = copy.sourceAlt;
       result.alt = copy.resultAlt;
+      applyTheme();
     }
     function initialLanguage() {
       const languages = Object.keys(translations);

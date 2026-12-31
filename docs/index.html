@@ -4,25 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f4f4f2">
+  <meta name="theme-color" content="#f8f8fc">
   <title>MioVRCT · VRChat 实时语音翻译</title>
-  <meta name="description" content="MioVRCT v1.6.13 为 VRChat 提供免费双向语音翻译和 SteamVR 字幕。用手柄放置空间翻译框，让译文朗读跟随你的语气。">
+  <meta name="description" content="MioVRCT v1.6.14 为 VRChat 提供免费双向语音翻译和 SteamVR 字幕。用手柄放置空间翻译框，让译文朗读跟随你的语气。">
   <link rel="canonical" href="https://miovrc.com/">
   <link rel="icon" type="image/png" href="assets/icons/app_icon_mio.png">
   <link rel="apple-touch-icon" href="assets/icons/app_icon_mio.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MioVRCT">
   <meta property="og:title" content="MioVRCT · VRChat 实时语音翻译">
-  <meta property="og:description" content="MioVRCT v1.6.13 为 VRChat 提供免费双向语音翻译和 SteamVR 字幕。用手柄放置空间翻译框，让译文朗读跟随你的语气。">
+  <meta property="og:description" content="MioVRCT v1.6.14 为 VRChat 提供免费双向语音翻译和 SteamVR 字幕。用手柄放置空间翻译框，让译文朗读跟随你的语气。">
   <meta property="og:url" content="https://miovrc.com/">
-  <meta property="og:image" content="https://miovrc.com/assets/screens/en/dark/main.webp">
-  <meta property="og:image:width" content="2048">
-  <meta property="og:image:height" content="1416">
+  <meta property="og:image" content="https://miovrc.com/assets/screens/en/dark/main.webp?v=1.6.14">
+  <meta property="og:image:width" content="1796">
+  <meta property="og:image:height" content="912">
   <meta property="og:image:alt" content="MioVRCT real-time conversation window">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MioVRCT · Real-time voice translation for VRChat">
-  <meta name="twitter:description" content="MioVRCT v1.6.13 offers free two-way translation for VRChat. Place captions in SteamVR and let speech follow your tone.">
-  <meta name="twitter:image" content="https://miovrc.com/assets/screens/en/dark/main.webp">
+  <meta name="twitter:description" content="MioVRCT v1.6.14 offers free two-way translation for VRChat. Place captions in SteamVR and let speech follow your tone.">
+  <meta name="twitter:image" content="https://miovrc.com/assets/screens/en/dark/main.webp?v=1.6.14">
   <script>
     // Apply the saved appearance before the first paint. Storage may be unavailable.
     try {
@@ -34,10 +34,10 @@
   <style>
     :root {
       color-scheme: light;
-      --bg: #f4f4f2; --ink: #222; --muted: #62625f; --faint: #71716e;
+      --bg: #f8f8fc; --ink: #1b1928; --muted: #606071; --faint: #6b6878;
       --glass: rgb(255 255 255 / .66); --soft: rgb(255 255 255 / .4);
       --line: rgb(0 0 0 / .11); --edge: rgb(255 255 255 / .9);
-      --solid: #fafafa; --button: #282828; --button-ink: #fff;
+      --solid: #fff; --accent: #6b31d7; --tint: #7238e312; --button: #7238e3; --button-ink: #fff;
       --shadow: 0 16px 52px rgb(0 0 0 / .055); --green: #46835b;
       --max: 1280px; --ease: cubic-bezier(.2,.8,.25,1.15);
       font-family: "Segoe UI Variable", "Segoe UI", "Microsoft YaHei UI", "Yu Gothic UI", "Malgun Gothic", system-ui, sans-serif;
@@ -46,18 +46,18 @@
     }
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        color-scheme: dark; --bg: #161616; --ink: #f1f1ef; --muted: #b0b0ac; --faint: #989894;
-        --glass: rgb(42 42 42 / .68); --soft: rgb(255 255 255 / .025);
+        color-scheme: dark; --bg: #111116; --ink: #f1f1ef; --muted: #c0bdd0; --faint: #aaa7bd;
+        --glass: rgb(29 28 39 / .85); --soft: rgb(255 255 255 / .025);
         --line: rgb(255 255 255 / .12); --edge: rgb(255 255 255 / .07);
-        --solid: #242424; --button: #eeeeeb; --button-ink: #202020;
+        --solid: #1b1a24; --accent: #c4a5ff; --tint: #a683ff25; --button: #7842e7; --button-ink: #fff;
         --shadow: 0 16px 52px rgb(0 0 0 / .18); --green: #a6dbb6;
       }
     }
     :root[data-theme="dark"] {
-      color-scheme: dark; --bg: #161616; --ink: #f1f1ef; --muted: #b0b0ac; --faint: #989894;
-      --glass: rgb(42 42 42 / .68); --soft: rgb(255 255 255 / .025);
+      color-scheme: dark; --bg: #111116; --ink: #f1f1ef; --muted: #c0bdd0; --faint: #aaa7bd;
+      --glass: rgb(29 28 39 / .85); --soft: rgb(255 255 255 / .025);
       --line: rgb(255 255 255 / .12); --edge: rgb(255 255 255 / .07);
-      --solid: #242424; --button: #eeeeeb; --button-ink: #202020;
+      --solid: #1b1a24; --accent: #c4a5ff; --tint: #a683ff25; --button: #7842e7; --button-ink: #fff;
       --shadow: 0 16px 52px rgb(0 0 0 / .18); --green: #a6dbb6;
     }
     *, *::before, *::after { box-sizing: border-box; }
@@ -107,39 +107,111 @@
     .icon-button { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 9px; background: transparent; }
     .icon-button svg { width: 17px; height: 17px; }
     .menu-button { display: none; }
-    .hero { padding-block: 100px 90px; }
-    .hero-grid { display: grid; grid-template-columns: .85fr 1.6fr; align-items: center; gap: 20px; }
-    .hero-visual { width: 100%; min-width: 0; }
-    .hero-copy { padding-bottom: 22px; position: relative; z-index: 2; }
-    .release-pill { display: inline-flex; align-items: center; gap: 9px; padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 11px; margin-bottom: 26px; }
-    .status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); flex: 0 0 auto; }
-    h1 { font-size: clamp(52px, 5.4vw, 76px); line-height: 1.03; letter-spacing: -.065em; font-weight: 620; margin-left: -4px; }
-    .hero-line { margin-top: 25px; font-size: clamp(22px, 2vw, 29px); line-height: 1.5; font-weight: 500; letter-spacing: -.04em; max-width: 420px; text-wrap: balance; }
-    .hero-description { margin-top: 18px; font-size: 15px; line-height: 1.85; color: var(--muted); max-width: 360px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-    .privacy-line { display: flex; align-items: flex-start; gap: 7px; font-size: 11px; line-height: 1.8; color: var(--faint); max-width: 370px; margin-top: 22px; }
-    .privacy-line svg { width: 13px; height: 13px; margin-top: 3px; }
-    .hero-demo { position: relative; width: 100%; max-width: 1080px; aspect-ratio: 1.36; margin: 0 auto; }
-    .hero-main { position: absolute; top: 0; left: -2%; width: 97%; max-width: 1024px; }
-    .hero-island { position: absolute; width: 43%; max-width: 360px; aspect-ratio: 544 / 508; right: -1%; bottom: 0; }
-    .hero-frame { position: absolute; inset: 0; width: 100%; opacity: 0; transform: translateY(7px); transition: opacity 380ms ease, transform 380ms ease; }
-    .hero-frame.is-active { opacity: 1; transform: translateY(0); }
-    .demo-caption { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 3px; font-size: 10px; color: var(--faint); }
-    .demo-controls { display: inline-flex; align-items: center; gap: 5px; }
-    .demo-controls button { width: 28px; height: 28px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: transparent; }
-    .demo-controls svg { width: 12px; height: 12px; }
-    .demo-counter { font-variant-numeric: tabular-nums; font-size: 10px; }
-    .hero-foot { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 48px; color: var(--faint); font-size: 11px; }
-    .hero-foot span { display: inline-flex; align-items: center; gap: 8px; }
-    .hero-foot svg { width: 13px; height: 13px; }
-    .tour-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 88px; align-items: start; }
-    .tour-stage { position: sticky; top: 116px; aspect-ratio: 1.2; overflow: hidden; }
+    .hero { padding-block: clamp(48px,5.6vw,96px); scroll-margin-top: 80px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, .79fr) minmax(0,1.21fr); gap: clamp(26px,4vw,60px); align-items: center; }
+    .release-pill { display: inline-flex; gap: 9px; align-items: center; color: var(--accent); font-size: 13px; font-weight: 600; letter-spacing: .035em; margin-bottom: 24px; }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px var(--tint); margin-left: 5px; }
+    h1 { font-size: clamp(44px,4.35vw,64px); line-height: 1.22; letter-spacing: -.052em; font-weight: 720; text-wrap: balance; }
+    h1 span { display: block; }
+    h1 span + span { color: var(--accent); }
+    :is(:lang(ru),:lang(ja)) h1 { font-size: clamp(36px,3.55vw,54px); }
+    .hero-description { color: var(--muted); margin-top: 21px; max-width: 27em; text-wrap: pretty; font-size: 17px; line-height: 1.8; }
+    .hero-actions, .hero-foot, .hero-foot > span, .demo-caption, .demo-controls, .view-switch, .view-switch button { display: flex; align-items: center; }
+    .hero-actions { flex-wrap: wrap; gap: 12px; margin-top: 31px; }
+    .hero-actions .primary { box-shadow: 0 5px 20px #6420de26; padding-inline: 24px; }
+    .hero-foot { flex-wrap: wrap; gap: 10px 20px; font-size: 12px; margin-top: 21px; color: var(--muted); }
+    .hero-foot > span { gap: 6px; }
+    .hero-foot svg, .view-switch svg, .demo-controls svg { width: 17px; height: 17px; }
+    .hero-visual { min-width: 0; width: 100%; }
+    .hero-demo { position: relative; isolation: isolate; overflow: hidden; border-radius: 26px; width: 100%; aspect-ratio: 1200/820; background: #312868 url("assets/night-lake.svg") center/cover no-repeat; box-shadow: inset 0 0 0 1px #ffffff18,0 14px 42px #29166b1c; }
+    .hero-demo > img, .hero-island { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 86%; filter: drop-shadow(0 14px 26px #10052e66); }
+    .hero-main { border-radius: clamp(5px,.75vw,13px); }
+    .hero-island { width: 51%; aspect-ratio: 654 / 583; }
+    .hero-frame { position: absolute; inset: 0; opacity: 0; transition: opacity .24s ease; }
+    .hero-frame.is-active { opacity: 1; }
+    .hero-demo > .hero-caption { top: 68%; width: 84%; }
+    .demo-controls { position: absolute; bottom: 14px; right: 14px; gap: 9px; color: white; font-size: 11px; font-variant-numeric: tabular-nums; }
+    #demo-toggle, .enlarge, #close-preview { border-radius: 50%; background: #121126a8; color: white; display: grid; place-items: center; height: 36px; width: 36px; border: 1px solid #ffffff4d; }
+    .enlarge { position: absolute; top: 14px; right: 14px; z-index: 2; }
+    .enlarge:hover, #close-preview:hover, #demo-toggle:hover { background: #201945; }
+    .demo-caption { margin-top: 16px; justify-content: space-between; gap: 14px; flex-wrap: wrap; color: var(--muted); font-size: 12px; }
+    .view-switch { border-radius: 14px; border: 1px solid var(--line); padding: 4px; gap: 2px; background: var(--glass); }
+    .view-switch button { justify-content: center; border-radius: 10px; padding: 9px 14px; font-size: 13px; font-weight: 600; background: transparent; gap: 7px; }
+    .view-switch button:hover { color: var(--ink); }
+    .view-switch button[aria-pressed=true] { background: var(--tint); color: var(--accent); }
+    .eyebrow, .mini-card > svg, .nav-link[aria-current], .text-link { color: var(--accent); }
+    .section { padding-block: 78px; }
+    #features { border-top: 1px solid var(--line); padding-bottom: 36px; }
+    .section-heading { margin-bottom: 34px; }
+    .tour-layout { display: grid; align-items: center; grid-template-columns: 1.5fr 1fr; gap: 5%; }
+    .tour-stage { scroll-margin-top: 84px; position: relative; overflow: hidden; aspect-ratio: 1.32; background: radial-gradient(ellipse at 50% 32%,var(--tint),transparent),var(--glass); }
     .tour-slides { position: absolute; inset: 0 0 66px; }
-    .tour-slide { position: absolute; inset: 0; display: grid; align-items: center; justify-items: center; padding: 32px 20px; opacity: 0; transform: translateY(12px); transition: opacity 400ms ease, transform 400ms ease; }
-    .tour-slide.is-active { opacity: 1; transform: translateY(0); z-index: 1; }
-    .tour-slide img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; min-height: 0; }
-    .tour-slide.floating img { max-width: 360px; width: 70%; }
-    .tour-slide.headset { background: #101112; padding: 52px 32px 28px; }
+    .tour-slide { position: absolute; inset: 0; display: none; place-items: center; padding: 22px; }
+    .tour-slide.is-active { display: grid; }
+    .tour-slide img { width: 100%; height: 100%; min-height: 0; min-width: 0; object-fit: contain; filter: drop-shadow(0 10px 16px #16084218); }
+    .tour-slide.headset { background: #171727; padding: 56px 32px 28px; }
+    .tour-slide[data-tour="2"] { background: #171727 url(assets/night-lake.svg) center/cover; }
+    .step-toggle { width: 100%; background: transparent; display: flex; align-items: center; gap: 18px; text-align: start; padding: 16px 0; line-height: 1.25; font-size: clamp(16px,1.55vw,21px); font-weight: 600; }
+    .step-toggle::after { content: "+"; font-weight: 400; margin-left: auto; }
+    .step-toggle[aria-expanded=true]::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+    .step-toggle[aria-expanded=true] { cursor: default; }
+    .step-toggle[aria-expanded=true], .step-toggle:hover { color: var(--accent); }
+    .step-number { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+    .feature-step { border-bottom: 1px solid var(--line); }
+    .step-text { padding: 0 0 18px 32px; color: var(--muted); font-size: 15px; line-height: 1.8; }
+    .step-note { font-size: 13px; color: var(--accent); margin-top: 10px; }
+    #preview { background: transparent; border: 0; color: white; padding: 0; max-width: 96vw; max-height: 94dvh; }
+    #preview::backdrop { background: #0c0924db; backdrop-filter: blur(10px); }
+    #preview img { max-width: 96vw; max-height: 90dvh; object-fit: contain; }
+    #close-preview { position: fixed; top: 18px; right: 18px; width: 44px; height: 44px; font-size: 24px; }
+    html:has(dialog[open]) { overflow: hidden; }
+    @media (max-width: 1199px) {
+      .hero-description { font-size: 15px; }
+      .demo-caption { flex-direction: column; gap: 8px; }
+      .guide-layout { gap: 50px; }
+      .step-toggle { padding-block: 12px; }
+      .tour-layout { grid-template-columns: 1.2fr 1fr; }
+    }
+    @media (max-width: 999px) {
+      .hero-grid { grid-template-columns: minmax(0,1fr); text-align: center; gap: 30px; }
+      .hero-visual { max-width: 760px; margin: auto; }
+      .hero-description { margin: 15px auto 0; max-width: 35em; }
+      .hero-actions, .hero-foot { justify-content: center; }
+      .hero-actions { margin-top: 22px; }
+      .hero-foot { margin-top: 16px; }
+      .tour-layout { grid-template-columns: minmax(0,1fr); gap: 18px; }
+      .tour-stage { aspect-ratio: auto; height: min(58vw,500px); }
+    }
+    @media (max-width: 759px) {
+      .hero { padding-block: 38px; }
+      .release-pill { margin-bottom: 16px; font-size: 12px; }
+      h1 { font-size: clamp(33px,9.6vw,48px); }
+      :is(:lang(ru),:lang(ja)) h1 { font-size: clamp(26px,7.3vw,39px); }
+      .hero-description { font-size: 14px; }
+      .hero-foot { font-size: 11px; gap: 10px; }
+      .hero-actions { gap: 8px; }
+      .button { font-size: 13px; padding: 12px 15px; }
+      .hero-actions .primary { padding-inline: 16px; }
+      .hero-demo { border-radius: 16px; }
+      .hero-demo > .hero-main { width: 89%; }
+      .demo-caption { font-size: 11px; margin-top: 12px; }
+      .view-switch { width: 100%; max-width: 410px; }
+      .view-switch button { font-size: 12px; flex: 1 1 auto; padding-inline: 6px; gap: 4px; }
+      .demo-controls { right: 5px; bottom: 4px; }
+      .enlarge { top: 5px; right: 5px; }
+      #hero-demo .enlarge { width: 31px; height: 31px; }
+      .tour-stage { height: 73vw; }
+      .tour-slide { padding: 12px; }
+      .tour-slide.headset { padding: 42px 15px 15px; }
+      .tour-stage .stage-caption { height: 44px; padding: 10px 12px; gap: 12px; }
+      .tour-stage .stage-progress i { width: 7px; }
+      .tour-slides { bottom: 44px; }
+      .step-text { font-size: 14px; }
+    }
+    @media (max-width: 390px) {
+      .view-switch button svg { display: none; }
+      .hero-actions .button { padding-inline: 10px; gap: 6px; }
+    }
     .headset::before { content: attr(data-headset-label); position: absolute; left: 24px; top: 22px; color: #b5b5b5; font-size: 9px; letter-spacing: .14em; }
     .headset::after { content: ""; position: absolute; inset: 44px 20px 16px; border: 1px solid rgb(255 255 255 / .08); border-radius: 14px; pointer-events: none; }
     .stage-caption { position: absolute; bottom: 0; left: 0; right: 0; height: 66px; display: flex; align-items: center; gap: 20px; padding: 20px 24px; border-top: 1px solid var(--line); font-size: 12px; }
@@ -147,13 +219,7 @@
     .stage-progress { display: flex; gap: 5px; margin-left: auto; }
     .stage-progress i { display: block; width: 13px; height: 3px; background: var(--line); border-radius: 3px; }
     .stage-progress i.is-active { background: var(--ink); }
-    .feature-step { min-height: 570px; min-height: max(460px, 65vh); display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--line); padding-block: 48px; }
-    .feature-step:first-child { border-top: 0; }
-    .step-number { font-size: 11px; font-variant-numeric: tabular-nums; color: var(--faint); margin-bottom: 22px; }
-    .feature-step h3 { font-size: 28px; letter-spacing: -.04em; }
-    .feature-step p { color: var(--muted); font-size: 15px; line-height: 1.9; margin-top: 16px; max-width: 360px; }
-    .feature-step .step-note { margin-top: 24px; font-size: 11px; color: var(--faint); }
-    .inline-media { display: none; }
+
     .also { padding-block: 30px 104px; }
     .also-heading { font-size: 15px; margin-bottom: 24px; font-weight: 500; color: var(--muted); }
     .also-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
@@ -224,13 +290,10 @@
       .motion-ready .reveal { opacity: 0; transform: translateY(12px); transition: opacity 550ms ease var(--delay, 0ms), transform 550ms ease var(--delay, 0ms); }
       .motion-ready .reveal.is-visible { opacity: 1; transform: translateY(0); }
     }
-    @media (min-width: 1800px) { :root { --max: 1360px; } .hero { padding-block: 130px 112px; } }
+    @media (min-width: 1800px) { :root { --max: 1360px; } }
     @media (max-width: 1199px) {
       .nav-bar { gap: 16px; } .nav-link { padding-inline: 8px; font-size: 11px; }
-      .hero-grid { grid-template-columns: .9fr 1.3fr; gap: 10px; }
-      .hero-line { font-size: 25px; } .hero-demo { aspect-ratio: 1.22; }
-      .hero-main { top: 5%; } .hero-island { width: 46%; }
-      .tour-layout { gap: 54px; } .guide-layout { gap: 64px; }
+
     }
     @media (max-width: 999px) {
       .wrap { width: calc(100% - 64px); }
@@ -239,22 +302,7 @@
       .nav-links { display: none; position: absolute; top: calc(100% + 8px); left: 32px; right: 32px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--solid); box-shadow: var(--shadow); }
       .nav-links.is-open { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
       .nav-link { font-size: 13px; padding: 12px; white-space: normal; }
-      .hero { padding-block: 64px 70px; }
-      .hero-grid { display: flex; flex-direction: column; gap: 28px; }
-      .hero-copy { text-align: center; padding: 0; }
-      h1 { font-size: 70px; }
-      .hero-line { margin-inline: auto; max-width: 600px; font-size: 27px; }
-      .hero-description { max-width: 550px; margin-inline: auto; }
-      .hero-actions, .privacy-line { justify-content: center; } .privacy-line { margin-inline: auto; max-width: 550px; }
-      .hero-demo { max-width: 800px; aspect-ratio: 1.65; }
-      .hero-main { width: 90%; left: 0; top: 0; }
-      .hero-island { width: 35%; right: 0; bottom: -4%; }
-      .demo-caption { margin-top: 18px; }
-      .hero-foot { justify-content: center; margin-top: 36px; }
-      .tour-layout { grid-template-columns: 1.25fr 1fr; gap: 32px; }
-      .tour-stage { top: 96px; aspect-ratio: .95; }
-      .tour-slide { padding-inline: 12px; } .tour-slide.headset { padding-inline: 24px; }
-      .feature-step h3 { font-size: 25px; }
+
       .also-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
       .download-card { padding: 28px; }
     }
@@ -267,28 +315,7 @@
       .nav-controls { gap: 5px; } .language { min-width: 86px; width: 86px; padding-inline: 5px; font-size: 11px; }
       .icon-button { width: 33px; height: 36px; }
       .nav-links { left: 20px; right: 20px; }
-      .hero { padding-block: 50px 56px; }
-      .release-pill { margin-bottom: 22px; font-size: 10px; }
-      h1 { font-size: 57px; } .hero-line { font-size: 24px; margin-top: 21px; }
-      .hero-description { font-size: 13px; margin-top: 16px; }
-      .hero-actions { margin-top: 24px; } .button { font-size: 13px; padding: 12px 17px; }
-      .privacy-line { font-size: 10px; max-width: 330px; }
-      .hero-grid { gap: 32px; }
-      .hero-demo { aspect-ratio: 1.4; }
-      .hero-main { width: 100%; left: -3%; }
-      .hero-island { width: 45%; bottom: -3%; right: -2%; }
-      .demo-caption { font-size: 9px; gap: 8px; margin-top: 12px; }
-      .hero-foot { gap: 14px; font-size: 10px; margin-top: 29px; }
-      .tour-layout { display: block; } .tour-stage { display: none; }
-      .feature-step { min-height: auto; padding-block: 35px 42px; }
-      .feature-step:first-child { padding-top: 0; }
-      .step-number { margin-bottom: 14px; } .feature-step h3 { font-size: 26px; }
-      .feature-step p { max-width: 560px; font-size: 14px; margin-top: 12px; }
-      .feature-step .step-note { margin-top: 16px; }
-      .inline-media { display: grid; place-items: center; position: relative; margin-top: 26px; padding: 12px; border-radius: 18px; border: 1px solid var(--line); background: var(--soft); }
-      .inline-media img { width: auto; height: auto; max-height: 500px; object-fit: contain; }
-      .inline-media.floating img { max-width: 320px; width: 80%; }
-      .inline-media.headset { padding: 48px 20px 22px; background: #101112; }
+
       .also { padding-block: 8px 64px; }
       .also-grid { gap: 12px; } .mini-card { padding: 22px 18px; }
       .mini-card > svg { margin-bottom: 18px; } .mini-card h3 { font-size: 14px; }
@@ -305,7 +332,7 @@
       .footer-row { flex-direction: column; gap: 20px; }
       .site-footer { padding-bottom: 32px; }
     }
-    @media (max-width: 379px) { .wrap { width: calc(100% - 32px); } .brand { font-size: 16px; } .brand img { width: 23px; height: 23px; } .nav-bar { gap: 6px; } h1 { font-size: 52px; } .also-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 379px) { .wrap { width: calc(100% - 32px); } .brand { font-size: 16px; } .brand img { width: 23px; height: 23px; } .nav-bar { gap: 6px; } .also-grid { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after, details::details-content { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
@@ -317,6 +344,8 @@
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-float" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><rect x="11" y="10" width="8" height="7" rx="1"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z"/></symbol>
@@ -358,54 +387,86 @@
     <section class="hero wrap" id="home" aria-labelledby="hero-title">
       <div class="hero-grid">
         <div class="hero-copy">
-          <div class="release-pill"><span class="status-dot"></span><span data-i18n="heroBadge">为 VRChat 而做 · v1.6.13</span></div>
-          <h1 id="hero-title">MioVRCT</h1>
-          <p class="hero-line" data-i18n="heroLine">说你的语言，聊同一个世界。</p>
-          <p class="hero-description" data-i18n="heroDescription">你说的话，译成对方能读懂的聊天框文字；对方的声音，也能实时译回你的语言。</p>
+          <div class="release-pill"><span class="status-dot"></span><span data-i18n="heroBadge">为 VRChat 而做 · v1.6.14</span></div>
+          <h1 id="hero-title"><span data-i18n="heroLine">在 VRChat 里，</span><span data-i18n="heroAccent">说自己的语言。</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">MioVRCT 把你的话译成对方能读懂的聊天框文字。对方开口时，译文实时显示在桌面或头显里。</p>
           <div class="hero-actions">
-            <a class="button primary press" href="#download"><svg aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="navDownload">下载</span></a>
-            <a class="button press" href="https://www.bilibili.com/video/BV1SPDTBhEdK/?share_source=copy_web&amp;vd_source=9902314fcc4f4815dd6d12f4d7fa82e2" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="tutorial">视频教学</span></a>
+            <a class="button primary press" href="./downloads/index.html"><svg aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="heroDownload">下载 Windows 版</span></a>
+            <a class="button press" href="https://www.bilibili.com/video/BV1SPDTBhEdK/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="tutorial">视频教学</span></a>
           </div>
-          <p class="privacy-line"><svg aria-hidden="true"><use href="#i-shield"/></svg><span data-i18n="heroPrivacy">没有项目自有云服务，在线服务由你选择。</span></p>
+          <div class="hero-foot"><span><svg aria-hidden="true"><use href="#i-system"/></svg>Windows x64</span><span><svg aria-hidden="true"><use href="#i-headset"/></svg>SteamVR</span><span><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="freeGpl">免费 · GPL</span></span></div>
         </div>
         <div class="hero-visual">
-          <figure class="hero-demo" id="hero-demo" aria-label="主窗口与悬浮窗会话演示" data-label="demoLabel">
-            <img class="hero-main" data-scene="main" src="assets/screens/zh-CN/dark/main.webp" width="1354" height="933" decoding="async" loading="eager" fetchpriority="high" alt="MioVRCT 主窗口中的双向翻译对话" data-alt="mainAlt">
-            <div class="hero-island">
-              <img class="hero-frame is-active" data-scene="island-1" src="assets/screens/zh-CN/dark/island-1.webp" width="654" height="583" decoding="async" loading="eager" alt="悬浮窗：收到对方的第一句译文" data-alt="frame1Alt">
-              <img class="hero-frame" data-scene="island-2" src="assets/screens/zh-CN/dark/island-2.webp" width="654" height="583" decoding="async" loading="eager" alt="悬浮窗：我的话已识别并翻译" data-alt="frame2Alt" aria-hidden="true">
-              <img class="hero-frame" data-scene="island-3" src="assets/screens/zh-CN/dark/island-3.webp" width="654" height="583" decoding="async" loading="eager" alt="悬浮窗：收到对方的下一句话" data-alt="frame3Alt" aria-hidden="true">
-              <img class="hero-frame" data-scene="island-4" src="assets/screens/zh-CN/dark/island-4.webp" width="654" height="583" decoding="async" loading="eager" alt="悬浮窗：我的下一句也已识别并翻译" data-alt="frame4Alt" aria-hidden="true">
-              <img class="hero-frame" data-scene="island-5" src="assets/screens/zh-CN/dark/island-5.webp" width="654" height="583" decoding="async" loading="eager" alt="悬浮窗：完整的双向翻译会话" data-alt="islandAlt" aria-hidden="true">
+          <figure class="hero-demo" id="hero-demo" aria-label="界面预览" data-label="demoLabel">
+            <img class="hero-main" data-view="desktop" data-scene="main" src="assets/screens/zh-CN/dark/main.webp?v=1.6.14" width="898" height="456" decoding="async" loading="eager" fetchpriority="high" alt="MioVRCT 主窗口中的双向翻译对话" data-alt="mainAlt">
+            <div class="hero-island" data-view="float" hidden>
+              <img class="hero-frame is-active" data-scene="island-1" src="assets/screens/zh-CN/dark/island-1.webp?v=1.6.14" width="654" height="583" decoding="async" loading="lazy" alt="悬浮窗：收到对方的第一句译文" data-alt="frame1Alt">
+              <img class="hero-frame" data-scene="island-2" src="assets/screens/zh-CN/dark/island-2.webp?v=1.6.14" width="654" height="583" decoding="async" loading="lazy" alt="悬浮窗：我的话已识别并翻译" data-alt="frame2Alt" aria-hidden="true">
+              <img class="hero-frame" data-scene="island-3" src="assets/screens/zh-CN/dark/island-3.webp?v=1.6.14" width="654" height="583" decoding="async" loading="lazy" alt="悬浮窗：收到对方的下一句话" data-alt="frame3Alt" aria-hidden="true">
+              <img class="hero-frame" data-scene="island-4" src="assets/screens/zh-CN/dark/island-4.webp?v=1.6.14" width="654" height="583" decoding="async" loading="lazy" alt="悬浮窗：我的下一句也已识别并翻译" data-alt="frame4Alt" aria-hidden="true">
+              <img class="hero-frame" data-scene="island-5" src="assets/screens/zh-CN/dark/island-5.webp?v=1.6.14" width="654" height="583" decoding="async" loading="lazy" alt="悬浮窗：完整的双向翻译会话" data-alt="islandAlt" aria-hidden="true">
             </div>
+            <img class="hero-caption" data-view="vr" data-scene="vr-caption" src="assets/screens/zh-CN/dark/vr-caption.webp?v=1.6.14" width="1200" height="245" decoding="async" loading="lazy" alt="SteamVR 头显里的原文和翻译字幕" data-alt="captionAlt" hidden>
+            <button type="button" class="enlarge press" aria-label="放大截图" data-label="zoom"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+            <div class="demo-controls" hidden><span class="demo-counter" id="demo-counter" aria-hidden="true">01 / 05</span><button class="press" id="demo-toggle" type="button" aria-label="暂停演示"><svg aria-hidden="true"><use href="#i-pause"/></svg></button></div>
           </figure>
-          <div class="demo-caption"><span data-i18n="demoCaption">真实界面 · 示例对话</span><div class="demo-controls"><span class="demo-counter" id="demo-counter" aria-hidden="true">01 / 05</span><button class="press" id="demo-toggle" type="button" aria-label="暂停演示"><svg aria-hidden="true"><use href="#i-pause"/></svg></button></div></div>
+          <div class="demo-caption">
+            <div class="view-switch" role="group" aria-label="界面预览" data-label="demoLabel">
+              <button type="button" data-mode="desktop" aria-pressed="true"><svg aria-hidden="true"><use href="#i-system"/></svg><span data-i18n="desktop">桌面</span></button>
+              <button type="button" data-mode="float" aria-pressed="false"><svg aria-hidden="true"><use href="#i-float"/></svg><span data-i18n="floating">悬浮窗</span></button>
+              <button type="button" data-mode="vr" aria-pressed="false"><svg aria-hidden="true"><use href="#i-headset"/></svg>SteamVR</button>
+            </div>
+            <span data-i18n="demoCaption">真实界面 · 示例对话</span>
+          </div>
         </div>
       </div>
-      <div class="hero-foot"><span><svg aria-hidden="true"><use href="#i-system"/></svg>Windows x64</span><span><svg aria-hidden="true"><use href="#i-headset"/></svg>SteamVR</span><span><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="freeGpl">免费 · GPL 开源</span></span></div>
+      <dialog id="preview" aria-label="功能截图" data-label="stageLabel">
+        <button id="close-preview" type="button" aria-label="关闭" data-label="close" autofocus>×</button>
+        <img alt="">
+      </dialog>
+      <noscript><style>.view-switch,.enlarge,.tour-stage {display:none}.tour-layout{display:block}.step-toggle::after{content:none}.step-toggle{cursor:default}</style></noscript>
     </section>
 
     <section class="section wrap" id="features" aria-labelledby="features-title">
       <div class="section-heading reveal"><p class="eyebrow"><span class="rule"></span><span data-i18n="navFeatures">功能</span></p><h2 id="features-title" data-i18n="featuresTitle">从桌面，到你眼前。</h2><p class="intro" data-i18n="featuresIntro">把翻译放在顺手的地方，让注意力留给眼前的人。</p></div>
       <div class="tour-layout">
         <div class="tour-stage glass" aria-label="功能截图" data-label="stageLabel">
+          <button type="button" class="enlarge press" aria-label="放大截图" data-label="zoom"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
           <div class="tour-slides">
-            <figure class="tour-slide is-active" data-tour="0"><img data-scene="main" src="assets/screens/zh-CN/dark/main.webp" width="1354" height="933" loading="lazy" decoding="async" alt="MioVRCT 主窗口中的双向翻译对话" data-alt="mainAlt"></figure>
-            <figure class="tour-slide floating" data-tour="1" aria-hidden="true"><img data-scene="island-5" src="assets/screens/zh-CN/dark/island-5.webp" width="654" height="583" loading="lazy" decoding="async" alt="悬浮窗：完整的双向翻译会话" data-alt="islandAlt"></figure>
-            <figure class="tour-slide headset" data-tour="2" data-headset-label="STEAMVR / 头显视图" aria-hidden="true"><img data-scene="vr-caption" src="assets/screens/zh-CN/dark/vr-caption.webp" width="1200" height="245" loading="lazy" decoding="async" alt="SteamVR 头显里的原文和翻译字幕" data-alt="captionAlt"></figure>
-            <figure class="tour-slide headset" data-tour="3" data-headset-label="STEAMVR / 头显视图" aria-hidden="true"><img data-scene="vr-wrist" src="assets/screens/zh-CN/dark/vr-wrist.webp" width="1280" height="1120" loading="lazy" decoding="async" alt="手腕面板中的双向翻译历史记录" data-alt="wristAlt"></figure>
-            <figure class="tour-slide headset" data-tour="4" data-headset-label="STEAMVR / 头显视图" aria-hidden="true"><img data-scene="vr-result" src="assets/screens/zh-CN/dark/vr-result.webp" width="1000" height="820" loading="lazy" decoding="async" alt="SteamVR 取景翻译的结果面板" data-alt="resultAlt"></figure>
-            <figure class="tour-slide" data-tour="5" aria-hidden="true"><img data-scene="settings-voice" src="assets/screens/zh-CN/dark/settings-voice.webp" width="1354" height="933" loading="lazy" decoding="async" alt="设置中的 AI 朗读服务与声音选项" data-alt="voiceAlt"></figure>
+            <figure class="tour-slide is-active" data-tour="0"><img data-scene="main" src="assets/screens/zh-CN/dark/main.webp?v=1.6.14" width="898" height="456" loading="lazy" decoding="async" alt="MioVRCT 主窗口中的双向翻译对话" data-alt="mainAlt"></figure>
+            <figure class="tour-slide floating" data-tour="1" aria-hidden="true"><img data-scene="island-5" src="assets/screens/zh-CN/dark/island-5.webp?v=1.6.14" width="654" height="583" loading="lazy" decoding="async" alt="悬浮窗：完整的双向翻译会话" data-alt="islandAlt"></figure>
+            <figure class="tour-slide headset" data-tour="2" data-headset-label="STEAMVR / 头显视图" aria-hidden="true"><img data-scene="vr-caption" src="assets/screens/zh-CN/dark/vr-caption.webp?v=1.6.14" width="1200" height="245" loading="lazy" decoding="async" alt="SteamVR 头显里的原文和翻译字幕" data-alt="captionAlt"></figure>
+            <figure class="tour-slide headset" data-tour="3" data-headset-label="STEAMVR / 头显视图" aria-hidden="true"><img data-scene="vr-wrist" src="assets/screens/zh-CN/dark/vr-wrist.webp?v=1.6.14" width="1280" height="1120" loading="lazy" decoding="async" alt="手腕面板中的双向翻译历史记录" data-alt="wristAlt"></figure>
+            <figure class="tour-slide headset" data-tour="4" data-headset-label="STEAMVR / 头显视图" aria-hidden="true"><img data-scene="vr-result" src="assets/screens/zh-CN/dark/vr-result.webp?v=1.6.14" width="1000" height="820" loading="lazy" decoding="async" alt="SteamVR 取景翻译的结果面板" data-alt="resultAlt"></figure>
+            <figure class="tour-slide" data-tour="5" aria-hidden="true"><img data-scene="settings-voice" src="assets/screens/zh-CN/dark/settings-voice.webp?v=1.6.14" width="1354" height="933" loading="lazy" decoding="async" alt="设置中的 AI 朗读服务与声音选项" data-alt="voiceAlt"></figure>
           </div>
           <div class="stage-caption"><span class="stage-count" id="stage-count">01 / 06</span><span id="stage-title" data-i18n="feature1Title">实时互译</span><div class="stage-progress" aria-hidden="true"><i class="is-active"></i><i></i><i></i><i></i><i></i><i></i></div></div>
         </div>
         <div class="tour-steps">
-          <article class="feature-step" data-step="0"><div class="reveal"><div class="step-number">01 / 06</div><h3 data-i18n="feature1Title">实时互译</h3><p data-i18n="feature1Body">你说中文，聊天框就能显示对方的语言。对方说的话，也能实时译回中文，来回聊天都跟得上。</p><p class="step-note" data-i18n="feature1Note">麦克风 → 对方的语言　·　对方的声音 → 你的语言</p></div><figure class="inline-media"><img data-scene="main" src="assets/screens/zh-CN/dark/main.webp" width="1354" height="933" loading="lazy" decoding="async" alt="MioVRCT 主窗口中的双向翻译对话" data-alt="mainAlt"></figure></article>
-          <article class="feature-step" data-step="1"><div class="reveal"><div class="step-number">02 / 06</div><h3 data-i18n="feature2Title">悬浮窗</h3><p data-i18n="feature2Body">打开悬浮窗，把翻译留在游戏旁边。窗口大小和透明度都能调；看对方的译文，也能确认自己的话有没有识别对。</p><p class="step-note" data-i18n="feature2Note">少占一点屏幕，多留一点空间。</p></div><figure class="inline-media floating"><img data-scene="island-5" src="assets/screens/zh-CN/dark/island-5.webp" width="654" height="583" loading="lazy" decoding="async" alt="悬浮窗：完整的双向翻译会话" data-alt="islandAlt"></figure></article>
-          <article class="feature-step" data-step="2"><div class="reveal"><div class="step-number">03 / 06</div><h3 data-i18n="feature3Title">头显字幕</h3><p data-i18n="feature3Body">戴着头显，也能直接看到译文。用控制器射线操作 Mio 面板，还可以让 Mio 随 SteamVR 一起启动。</p><p class="step-note" data-i18n="feature3Note">字幕跟着你，聊天不用切回桌面。</p></div><figure class="inline-media headset" data-headset-label="STEAMVR / 头显视图"><img data-scene="vr-caption" src="assets/screens/zh-CN/dark/vr-caption.webp" width="1200" height="245" loading="lazy" decoding="async" alt="SteamVR 头显里的原文和翻译字幕" data-alt="captionAlt"></figure></article>
-          <article class="feature-step" data-step="3"><div class="reveal"><div class="step-number">04 / 06</div><h3 data-i18n="feature4Title">手腕面板</h3><p data-i18n="feature4Body">抬起手腕，回看双方刚刚说过的话。原文和译文放在一起，不用摘下头显，也不用担心漏看一句。</p><p class="step-note" data-i18n="feature4Note">本次会话的双向记录，抬手就能看。</p></div><figure class="inline-media headset" data-headset-label="STEAMVR / 头显视图"><img data-scene="vr-wrist" src="assets/screens/zh-CN/dark/vr-wrist.webp" width="1280" height="1120" loading="lazy" decoding="async" alt="手腕面板中的双向翻译历史记录" data-alt="wristAlt"></figure></article>
-          <article class="feature-step" data-step="4"><div class="reveal"><div class="step-number">05 / 06</div><h3 data-i18n="feature5Title">取景翻译</h3><p data-i18n="feature5Body">用两只控制器框住路牌、菜单或说明。MioVRCT 会把跨行的句子连起来翻译，再按原文每行的位置和倾角显示译文。</p><p class="step-note" data-i18n="feature5Note">也可以切换到拍照或二维码模式。</p></div><figure class="inline-media headset" data-headset-label="STEAMVR / 头显视图"><img data-scene="vr-result" src="assets/screens/zh-CN/dark/vr-result.webp" width="1000" height="820" loading="lazy" decoding="async" alt="SteamVR 取景翻译的结果面板" data-alt="resultAlt"></figure></article>
-          <article class="feature-step" data-step="5"><div class="reveal"><div class="step-number">06 / 06</div><h3 data-i18n="feature6Title">AI 朗读</h3><p data-i18n="feature6Body">用喜欢的 AI 声音读出译文，支持 VOICEVOX 和云端语音等服务。搭配 MixLine 虚拟麦克风，让游戏里的人也能听到；不想开口时，打字也能聊。</p><p class="step-note" data-i18n="feature6Note">你的表达，也可以有另一种声音。</p></div><figure class="inline-media"><img data-scene="settings-voice" src="assets/screens/zh-CN/dark/settings-voice.webp" width="1354" height="933" loading="lazy" decoding="async" alt="设置中的 AI 朗读服务与声音选项" data-alt="voiceAlt"></figure></article>
+          <article class="feature-step" data-step="0">
+            <h3><button type="button" class="step-toggle" aria-expanded="true" aria-controls="detail-0"><span class="step-number" aria-hidden="true">01</span><span data-i18n="feature1Title">实时互译</span></button></h3>
+            <div class="step-text" id="detail-0"><p data-i18n="feature1Body">你说中文，聊天框就能显示对方的语言。对方说的话，也能实时译回中文，来回聊天都跟得上。</p><p class="step-note" data-i18n="feature1Note">麦克风 → 对方的语言　·　对方的声音 → 你的语言</p></div>
+          </article>
+          <article class="feature-step" data-step="1">
+            <h3><button type="button" class="step-toggle" aria-expanded="true" aria-controls="detail-1"><span class="step-number" aria-hidden="true">02</span><span data-i18n="feature2Title">悬浮窗</span></button></h3>
+            <div class="step-text" id="detail-1"><p data-i18n="feature2Body">打开悬浮窗，把翻译留在游戏旁边。窗口大小和透明度都能调；看对方的译文，也能确认自己的话有没有识别对。</p><p class="step-note" data-i18n="feature2Note">少占一点屏幕，多留一点空间。</p></div>
+          </article>
+          <article class="feature-step" data-step="2">
+            <h3><button type="button" class="step-toggle" aria-expanded="true" aria-controls="detail-2"><span class="step-number" aria-hidden="true">03</span><span data-i18n="feature3Title">头显字幕</span></button></h3>
+            <div class="step-text" id="detail-2"><p data-i18n="feature3Body">戴着头显，也能直接看到译文。用控制器射线操作 Mio 面板，还可以让 Mio 随 SteamVR 一起启动。</p><p class="step-note" data-i18n="feature3Note">字幕跟着你，聊天不用切回桌面。</p></div>
+          </article>
+          <article class="feature-step" data-step="3">
+            <h3><button type="button" class="step-toggle" aria-expanded="true" aria-controls="detail-3"><span class="step-number" aria-hidden="true">04</span><span data-i18n="feature4Title">手腕面板</span></button></h3>
+            <div class="step-text" id="detail-3"><p data-i18n="feature4Body">抬起手腕，回看双方刚刚说过的话。原文和译文放在一起，不用摘下头显，也不用担心漏看一句。</p><p class="step-note" data-i18n="feature4Note">本次会话的双向记录，抬手就能看。</p></div>
+          </article>
+          <article class="feature-step" data-step="4">
+            <h3><button type="button" class="step-toggle" aria-expanded="true" aria-controls="detail-4"><span class="step-number" aria-hidden="true">05</span><span data-i18n="feature5Title">取景翻译</span></button></h3>
+            <div class="step-text" id="detail-4"><p data-i18n="feature5Body">用两只控制器框住路牌、菜单或说明。MioVRCT 会把跨行的句子连起来翻译，再按原文每行的位置和倾角显示译文。</p><p class="step-note" data-i18n="feature5Note">也可以切换到拍照或二维码模式。</p></div>
+          </article>
+          <article class="feature-step" data-step="5">
+            <h3><button type="button" class="step-toggle" aria-expanded="true" aria-controls="detail-5"><span class="step-number" aria-hidden="true">06</span><span data-i18n="feature6Title">AI 朗读</span></button></h3>
+            <div class="step-text" id="detail-5"><p data-i18n="feature6Body">用喜欢的 AI 声音读出译文，支持 VOICEVOX 和云端语音等服务。搭配 MixLine 虚拟麦克风，让游戏里的人也能听到；不想开口时，打字也能聊。</p><p class="step-note" data-i18n="feature6Note">你的表达，也可以有另一种声音。</p></div>
+          </article>
         </div>
       </div>
     </section>
@@ -416,17 +477,17 @@
         <article class="mini-card glass reveal" style="--delay:0ms"><svg aria-hidden="true"><use href="#i-globe"/></svg><h3 data-i18n="also1Title">免费翻译，自动换路线</h3><p data-i18n="also1Body">在中国大陆，Edge 接口不可用时，自动切换到 Bing 官网路线（cn.bing.com）。</p></article>
         <article class="mini-card glass reveal" style="--delay:60ms"><svg aria-hidden="true"><use href="#i-chip"/></svg><h3 data-i18n="also2Title">本地模型，按需下载</h3><p data-i18n="also2Body">可以选本地语音识别。用在线服务时，不必先下载本地模型。</p></article>
         <article class="mini-card glass reveal" style="--delay:120ms"><svg aria-hidden="true"><use href="#i-language"/></svg><h3 data-i18n="also3Title">5 种界面语言</h3><p data-i18n="also3Body">简体中文、English、日本語、Русский、한국어，换成熟悉的语言再开始。</p></article>
-        <article class="mini-card glass reveal" style="--delay:180ms"><svg aria-hidden="true"><use href="#i-shield"/></svg><h3 data-i18n="also4Title">记录只留在本次会话</h3><p data-i18n="also4Body">VR 记录和书签不做永久保存；图片只有在你点击保存后才写入本地。</p></article>
+        <article class="mini-card glass reveal" style="--delay:180ms"><svg aria-hidden="true"><use href="#i-shield"/></svg><h3 data-i18n="also4Title">会话记录与定点</h3><p data-i18n="also4Body">VR 记录和书签随会话清除。手动保存的定点可以在下次进入时继续使用。</p></article>
       </div>
     </section>
 
     <section class="section wrap" id="guide" aria-labelledby="guide-title">
       <div class="guide-layout">
-        <div class="guide-aside reveal"><p class="eyebrow"><span class="rule"></span><span data-i18n="navGuide">使用说明</span></p><h2 id="guide-title" data-i18n="guideTitle">几步，开始聊天。</h2><p class="intro" data-i18n="guideIntro">先把翻译跑起来，再慢慢调成适合自己的样子。</p><a class="text-link press" href="https://www.bilibili.com/video/BV1SPDTBhEdK/?share_source=copy_web&amp;vd_source=9902314fcc4f4815dd6d12f4d7fa82e2" target="_blank" rel="noopener noreferrer"><span data-i18n="tutorialLong">跟着视频设置（Bilibili）</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <div class="guide-aside reveal"><p class="eyebrow"><span class="rule"></span><span data-i18n="navGuide">使用说明</span></p><h2 id="guide-title" data-i18n="guideTitle">几步，开始聊天。</h2><p class="intro" data-i18n="guideIntro">先把翻译跑起来，再慢慢调成适合自己的样子。</p><a class="text-link press" href="https://www.bilibili.com/video/BV1SPDTBhEdK/" target="_blank" rel="noopener noreferrer"><span data-i18n="tutorialLong">跟着视频设置（Bilibili）</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
         <ol class="guide-list">
           <li class="reveal"><div><h3 data-i18n="guide1Title">下载并安装 MioVRCT</h3><p data-i18n="guide1Body">下载 Windows x64 安装包，按提示安装，然后打开程序。</p></div></li>
           <li class="reveal"><div><h3 data-i18n="guide2Title">选择语音识别和翻译服务</h3><p data-i18n="guide2Body">在设置里选择服务、输入语言和目标语言。免费选项不用填密钥，也能开始用。</p></div></li>
-          <li class="reveal"><div><h3 data-i18n="guide3Title">开启 VRChat OSC</h3><p data-i18n="guide3Body">在 VRChat 中打开 Options → OSC → Enable。MioVRCT 设置里的“发送翻译到聊天框”默认已开启。</p></div></li>
+          <li class="reveal"><div><h3 data-i18n="guide3Title">开启 VRChat OSC</h3><p data-i18n="guide3Body">在 VRChat 中打开 Options → OSC → Enable。MioVRCT 设置里的“自动发送到聊天框”默认已开启。</p></div></li>
           <li class="reveal"><div><h3 data-i18n="guide4Title">需要 AI 朗读？接上 MixLine</h3><p data-i18n="guide4Body">把朗读声音送进 MixLine 虚拟麦克风，再在游戏里选择这个麦克风。不需要朗读可以跳过。</p></div></li>
           <li class="reveal"><div><h3 data-i18n="guide5Title">戴头显时，开启 SteamVR 功能</h3><p data-i18n="guide5Body">在设置里开启头显功能。建议同时打开“随 SteamVR 启动”，下次进 VR 就能一起启动。</p></div></li>
         </ol>
@@ -446,12 +507,12 @@
     </section>
 
     <section class="section wrap" id="download" aria-labelledby="download-title">
-      <div class="section-heading reveal"><p class="eyebrow"><span class="rule"></span><span data-i18n="navDownload">下载</span></p><h2 id="download-title" data-i18n="downloadTitle">下一个世界，一起聊。</h2><p class="intro" data-i18n="downloadIntro">MioVRCT v1.6.13 可以把字幕放在对话位置旁。打开「麦克风语气」，千问克隆音色和 Melo 还能跟随你说话的轻重与节奏。</p></div>
+      <div class="section-heading reveal"><p class="eyebrow"><span class="rule"></span><span data-i18n="navDownload">下载</span></p><h2 id="download-title" data-i18n="downloadTitle">下一个世界，一起聊。</h2><p class="intro" data-i18n="downloadIntro">MioVRCT v1.6.14 改善了 SteamVR 连接。截图翻译超时后，下次取景会重新连接。刷新音色列表也会保留你的选择。</p></div>
       <div class="download-grid">
-        <article class="download-card glass reveal" data-download-routes='{"version":"v1.6.13","size_bytes":444576046,"sha256":"c154a7170c5555dc630e98e4f18aaba7539d1c883f4f04a0b5be41d3451539cb"}'>
-          <div class="download-brand"><img src="assets/icons/app_icon_mio.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><h3>MioVRCT</h3><div class="download-meta">Windows x64 · <span data-release="version">v1.6.13</span> · <span data-release="sizeLabel">424 MiB</span></div></div></div>
+        <article class="download-card glass reveal" data-download-routes='{"version":"v1.6.14","size_bytes":444603309,"sha256":"8863ba27e7da60e30952a158c22df9c2ab8f965ee2770e0f742c4fb8ad7f32da"}'>
+          <div class="download-brand"><img src="assets/icons/app_icon_mio.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><h3>MioVRCT</h3><div class="download-meta">Windows x64 · <span data-release="version">v1.6.14</span> · <span data-release="sizeLabel">424 MiB</span></div></div></div>
           <p data-i18n="downloadNote">安装包不捆绑本地语音模型，使用时可在设置里按需下载。</p>
-          <div class="download-primary"><a class="button primary press" id="download-direct-link" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.13/MioTranslator-Setup-v1.6.13.exe" download="MioTranslator-Setup-v1.6.13.exe"><svg aria-hidden="true"><use href="#i-download"/></svg><span data-default-label data-i18n="downloadButton">GitHub 下载（大陆限速）</span><span data-smart-label hidden data-i18n="downloadSmart">智能下载 Windows 安装包</span><span data-busy-label hidden data-i18n="downloadLoading">正在准备下载…</span></a><a class="release-link press" href="https://github.com/CokoIya/MioVRC_Translator/releases" target="_blank" rel="noopener noreferrer"><span data-i18n="releaseNotes">GitHub 发布记录</span> ↗</a></div>
+          <div class="download-primary"><a class="button primary press" id="download-direct-link" href="https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.14/MioTranslator-Setup-v1.6.14.exe" download="MioTranslator-Setup-v1.6.14.exe"><svg aria-hidden="true"><use href="#i-download"/></svg><span data-default-label data-i18n="downloadButton">GitHub 下载（大陆限速）</span><span data-smart-label hidden data-i18n="downloadSmart">智能下载 Windows 安装包</span><span data-busy-label hidden data-i18n="downloadLoading">正在准备下载…</span></a><a class="release-link press" href="https://github.com/CokoIya/MioVRC_Translator/releases" target="_blank" rel="noopener noreferrer"><span data-i18n="releaseNotes">GitHub 发布记录</span> ↗</a></div>
           <div class="download-lines">
             <a data-cn aria-disabled="true"><span data-i18n="downloadChina">中国大陆下载（海外限速）</span></a>
             <span data-pending data-i18n="downloadPending">等待新版同步</span>
@@ -466,30 +527,30 @@
       </div>
       <details class="older"><summary><span data-i18n="olderTitle">历史版本</span></summary><div class="detail-body"><p class="older-note" data-i18n="olderNote">v1.3.8.5 及更早版本无法自动更新，请下载上面的安装包手动安装。</p><div class="older-links"><a class="button small press" href="https://github.com/CokoIya/MioVRC_Translator/releases/tag/v1.5.1" target="_blank" rel="noopener noreferrer">v1.5.1</a><a class="button small press" href="https://github.com/CokoIya/MioVRC_Translator/releases/tag/v1.5.0" target="_blank" rel="noopener noreferrer">v1.5.0</a><a class="button small press" href="https://github.com/CokoIya/MioVRC_Translator/releases/tag/v1.4.1" target="_blank" rel="noopener noreferrer">v1.4.1</a><a class="button small press" href="https://github.com/CokoIya/MioVRC_Translator/releases/tag/v1.4.0" target="_blank" rel="noopener noreferrer">v1.4.0</a><a class="button small press" href="https://github.com/CokoIya/MioVRC_Translator/releases/tag/v1.3.9.3" target="_blank" rel="noopener noreferrer">v1.3.9.3</a><a class="button small press" href="https://github.com/CokoIya/MioVRC_Translator/releases" target="_blank" rel="noopener noreferrer" data-i18n="allReleases">全部版本 ↗</a></div></div></details>
     </section>
-    <aside class="privacy-block wrap" aria-labelledby="privacy-title"><svg aria-hidden="true"><use href="#i-shield"/></svg><div><h2 id="privacy-title" data-i18n="privacyTitle">关于你的数据</h2><p data-i18n="privacyBody">在线识别、翻译和朗读会把必要内容发送给你选择的服务商。普通翻译历史和 VR 书签随会话结束清除。主动保存的定点由 Windows 加密保存在本机，图片需手动保存。</p></div></aside>
+    <aside class="privacy-block wrap" aria-labelledby="privacy-title"><svg aria-hidden="true"><use href="#i-shield"/></svg><div><h2 id="privacy-title" data-i18n="privacyTitle">关于你的数据</h2><p data-i18n="privacyBody">在线识别、翻译和朗读会将必要内容发送给你选择的服务商，启用后备服务时也可能发送给后备服务商。普通翻译历史和 VR 书签随会话清除。手动保存的定点由 Windows 加密保存在本机，图片需手动保存。</p></div></aside>
   </main>
-  <footer class="site-footer wrap"><div class="footer-row"><div><a class="footer-brand press" href="#home">MioVRCT</a><p class="footer-copy"><span data-i18n="footerMaker">由 VRChat 玩家 酒寄 みお 制作。</span><br><span data-i18n="footerLicense">官方版本免费 · GPL 开源 · MioVRCT 品牌受保护</span><br><span data-i18n="footerPrivacy">在线服务的数据处理遵循你所选服务商的政策。</span></p></div><div class="footer-links"><a class="press" href="/vrca/">MioVRCA ↗</a><a class="press" href="https://github.com/CokoIya/MioVRC_Translator" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer>
+  <footer class="site-footer wrap"><div class="footer-row"><div><a class="footer-brand press" href="#home">MioVRCT</a><p class="footer-copy"><span data-i18n="footerMaker">由 VRChat 玩家 酒寄 みお 制作。</span><br><span data-i18n="footerLicense">官方版本免费 · GPL · MioVRCT 品牌受保护</span><br><span data-i18n="footerPrivacy">在线服务的数据处理遵循你所选服务商的政策。</span></p></div><div class="footer-links"><a class="press" href="/vrca/">MioVRCA ↗</a><a class="press" href="https://github.com/CokoIya/MioVRC_Translator" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer>
 
   <script>
     // RELEASE: update at publish time
     const RELEASE = {
-      version: '1.6.13',
-      file: 'MioTranslator-Setup-v1.6.13.exe',
-      url: 'https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.13/MioTranslator-Setup-v1.6.13.exe',
+      version: '1.6.14',
+      file: 'MioTranslator-Setup-v1.6.14.exe',
+      url: 'https://github.com/CokoIya/MioVRC_Translator/releases/download/v1.6.14/MioTranslator-Setup-v1.6.14.exe',
       sizeLabel: '424 MiB',
     };
 
     const translations = {
       'zh-CN': {
         pageTitle: 'MioVRCT · VRChat 实时语音翻译',
-        description: 'MioVRCT v1.6.13 为 VRChat 提供免费双向语音翻译和 SteamVR 字幕。用手柄放置空间翻译框，让译文朗读跟随你的语气。',
+        description: 'MioVRCT v1.6.14 为 VRChat 提供免费双向语音翻译和 SteamVR 字幕。用手柄放置空间翻译框，让译文朗读跟随你的语气。',
         skip: '跳到正文', navLabel: '主导航', languageLabel: '网站语言', menuLabel: '展开或收起导航',
         navFeatures: '功能', navGuide: '使用说明', navFaq: '常见问题', navDownload: '下载',
         themeSystem: '主题：跟随系统（点击切换浅色）', themeLight: '主题：浅色（点击切换深色）', themeDark: '主题：深色（点击跟随系统）',
-        heroBadge: '为 VRChat 而做 · v1.6.13', heroLine: '说你的语言，聊同一个世界。',
-        heroDescription: '你说的话，译成对方能读懂的聊天框文字；对方的声音，也能实时译回你的语言。',
-        tutorial: '视频教学', heroPrivacy: '没有项目自有云服务，在线服务由你选择。', freeGpl: '免费 · GPL 开源',
-        demoLabel: '主窗口与悬浮窗会话演示', demoCaption: '真实界面 · 示例对话', demoPause: '暂停演示', demoPlay: '播放演示', demoStatic: '已减少动态效果：显示完整会话', stageLabel: '功能截图', headsetLabel: 'STEAMVR / 头显视图',
+        heroAccent: '说自己的语言。', heroDownload: '下载 Windows 版', desktop: '桌面', floating: '悬浮窗', zoom: '放大截图', close: '关闭', heroBadge: '为 VRChat 而做 · v1.6.14', heroLine: '在 VRChat 里，',
+        heroDescription: 'MioVRCT 把你的话译成对方能读懂的聊天框文字。对方开口时，译文实时显示在桌面或头显里。',
+        tutorial: '视频教学', heroPrivacy: '没有项目自有云服务，在线服务由你选择。', freeGpl: '免费 · GPL',
+        demoLabel: '界面预览', demoCaption: '真实界面 · 示例对话', demoPause: '暂停演示', demoPlay: '播放演示', demoStatic: '已减少动态效果：显示完整会话', stageLabel: '功能截图', headsetLabel: 'STEAMVR / 头显视图',
         mainAlt: 'MioVRCT 主窗口中的双向翻译对话', frame1Alt: '悬浮窗：收到对方的第一句译文', frame2Alt: '悬浮窗：我的话已识别并翻译', frame3Alt: '悬浮窗：收到对方的下一句话', frame4Alt: '悬浮窗：我的下一句也已识别并翻译', islandAlt: '悬浮窗：完整的双向翻译会话', captionAlt: 'SteamVR 头显里的原文和翻译字幕', wristAlt: '手腕面板中的双向翻译历史记录', resultAlt: 'SteamVR 取景翻译的结果面板', voiceAlt: '设置中的 AI 朗读服务与声音选项',
         featuresTitle: '从桌面，到你眼前。', featuresIntro: '把翻译放在顺手的地方，让注意力留给眼前的人。',
         feature1Title: '实时互译', feature1Body: '你说中文，聊天框就能显示对方的语言。对方说的话，也能实时译回中文，来回聊天都跟得上。', feature1Note: '麦克风 → 对方的语言　·　对方的声音 → 你的语言',
@@ -498,24 +559,24 @@
         feature4Title: '手腕面板', feature4Body: '抬起手腕，回看双方刚刚说过的话。原文和译文放在一起，不用摘下头显，也不用担心漏看一句。', feature4Note: '本次会话的双向记录，抬手就能看。',
         feature5Title: '取景翻译', feature5Body: '用两只控制器框住路牌、菜单或说明。MioVRCT 会把跨行的句子连起来翻译，再按原文每行的位置和倾角显示译文。', feature5Note: '也可以切换到拍照或二维码模式。',
         feature6Title: 'AI 朗读', feature6Body: '用喜欢的 AI 声音读出译文，支持 VOICEVOX 和云端语音等服务。搭配 MixLine 虚拟麦克风，让游戏里的人也能听到；不想开口时，打字也能聊。', feature6Note: '你的表达，也可以有另一种声音。',
-        alsoTitle: '还有这些，替你想到了。', also1Title: '免费翻译，自动换路线', also1Body: '在中国大陆，Edge 接口不可用时，自动切换到 Bing 官网路线（cn.bing.com）。', also2Title: '本地模型，按需下载', also2Body: '可以选本地语音识别。用在线服务时，不必先下载本地模型。', also3Title: '5 种界面语言', also3Body: '简体中文、English、日本語、Русский、한국어，换成熟悉的语言再开始。', also4Title: '记录只留在本次会话', also4Body: 'VR 记录和书签不做永久保存；图片只有在你点击保存后才写入本地。',
+        alsoTitle: '还有这些，替你想到了。', also1Title: '免费翻译，自动换路线', also1Body: '在中国大陆，Edge 接口不可用时，自动切换到 Bing 官网路线（cn.bing.com）。', also2Title: '本地模型，按需下载', also2Body: '可以选本地语音识别。用在线服务时，不必先下载本地模型。', also3Title: '5 种界面语言', also3Body: '简体中文、English、日本語、Русский、한국어，换成熟悉的语言再开始。', also4Title: '会话记录与定点', also4Body: 'VR 记录和书签随会话清除。手动保存的定点可以在下次进入时继续使用。',
         guideTitle: '几步，开始聊天。', guideIntro: '先把翻译跑起来，再慢慢调成适合自己的样子。', tutorialLong: '跟着视频设置（Bilibili）',
-        guide1Title: '下载并安装 MioVRCT', guide1Body: '下载 Windows x64 安装包，按提示安装，然后打开程序。', guide2Title: '选择语音识别和翻译服务', guide2Body: '在设置里选择服务、输入语言和目标语言。免费选项不用填密钥，也能开始用。', guide3Title: '开启 VRChat OSC', guide3Body: '在 VRChat 中打开 Options → OSC → Enable。MioVRCT 设置里的“发送翻译到聊天框”默认已开启。', guide4Title: '需要 AI 朗读？接上 MixLine', guide4Body: '把朗读声音送进 MixLine 虚拟麦克风，再在游戏里选择这个麦克风。不需要朗读可以跳过。', guide5Title: '戴头显时，开启 SteamVR 功能', guide5Body: '在设置里开启头显功能。建议同时打开“随 SteamVR 启动”，下次进 VR 就能一起启动。',
+        guide1Title: '下载并安装 MioVRCT', guide1Body: '下载 Windows x64 安装包，按提示安装，然后打开程序。', guide2Title: '选择语音识别和翻译服务', guide2Body: '在设置里选择服务、输入语言和目标语言。免费选项不用填密钥，也能开始用。', guide3Title: '开启 VRChat OSC', guide3Body: '在 VRChat 中打开 Options → OSC → Enable。MioVRCT 设置里的“自动发送到聊天框”默认已开启。', guide4Title: '需要 AI 朗读？接上 MixLine', guide4Body: '把朗读声音送进 MixLine 虚拟麦克风，再在游戏里选择这个麦克风。不需要朗读可以跳过。', guide5Title: '戴头显时，开启 SteamVR 功能', guide5Body: '在设置里开启头显功能。建议同时打开“随 SteamVR 启动”，下次进 VR 就能一起启动。',
         faqTitle: '遇到一点小问题？', faq1Title: '免费翻译（Bing）用不了？', faq1Body: 'MioVRCT 现在会自动回退到 Bing 官网路线。如果仍然失败，检查代理或 VPN 的设置，或者换一个翻译服务再试。', faq2Title: '先开 SteamVR 再开程序就卡住？', faq2Body: '部分电脑会遇到 SteamVR 端无响应的问题。MioVRCT 会继续翻译，并显示“SteamVR 没有响应”。建议打开“随 SteamVR 启动”。', faq2More: '确认 Steam、SteamVR、VRChat 没有设置为管理员运行或兼容模式；逐个禁用 SteamVR 附加组件，并关闭 RTSS、录屏工具等叠加层注入程序后再试。', faq3Title: '聊天框没有字？', faq3Body: '先在 VRChat 中开启 Options → OSC → Enable。点 Mio 主窗口里的“VRChat 开关”，可以查看分步说明。', faq4Title: '怎么让游戏里的人听到 AI 朗读？', faq4Body: '用 MixLine 把 MioVRCT 的朗读声音送进虚拟麦克风，然后在 VRChat 的麦克风设置里选中它。', faq5Title: '本地模型要下载吗？', faq5Body: '用在线服务不需要下载本地模型。想用本地语音识别或本地语音时，再到设置里按需下载。', faq6Title: '我的数据会上传吗？', faq6Body: '项目没有自有云服务。在线语音识别、翻译和 AI 朗读会把必要内容发给你选择的服务商，按该服务商的政策处理。VR 记录只在本次会话保留。',
         releaseGuide: '查看取景翻译示例和安装说明',
-        downloadTitle: '下一个世界，一起聊。', downloadIntro: 'MioVRCT v1.6.13 可以把字幕放在对话位置旁。打开「麦克风语气」，千问克隆音色和 Melo 还能跟随你说话的轻重与节奏。', downloadNote: '安装包不捆绑本地语音模型，使用时可在设置里按需下载。', downloadButton: 'GitHub 下载（大陆限速）', downloadChina: '中国大陆下载（海外限速）', downloadSmart: '智能下载 Windows 安装包', downloadLoading: '正在准备下载…', downloadPending: '等待新版同步', downloadNotice: '智能下载通过 Country.is 判断网络出口。手动选择线路可跳过检测。', downloadFailed: '大陆线路暂不可用，已切换到 GitHub。', releaseNotes: 'GitHub 发布记录', qq1: 'QQ 1 群', qq2: 'QQ 2 群', communityNote: '下载较慢时，可在 QQ 群文件获取安装包和图文教程。', dictTitle: 'ASR 官方词典', dictBody: '官方识别词典和更新文件。只有你手动打开或更新时才会访问。', dictPage: '打开词典页面', dictManifest: '查看更新清单', dictFile: '下载词典文件', dictNote: '软件里的“更新词典”会从这里获取官方词典。', olderTitle: '历史版本', olderNote: 'v1.3.8.5 及更早版本无法自动更新，请下载上面的安装包手动安装。', allReleases: '全部版本 ↗',
-        privacyTitle: '关于你的数据', privacyBody: '在线识别、翻译和朗读会把必要内容发送给你选择的服务商。普通翻译历史和 VR 书签随会话结束清除。主动保存的定点由 Windows 加密保存在本机，图片需手动保存。', footerMaker: '由 VRChat 玩家 酒寄 みお 制作。', footerLicense: '官方版本免费 · GPL 开源 · MioVRCT 品牌受保护', footerPrivacy: '在线服务的数据处理遵循你所选服务商的政策。',
+        downloadTitle: '下一个世界，一起聊。', downloadIntro: 'MioVRCT v1.6.14 改善了 SteamVR 连接。截图翻译超时后，下次取景会重新连接。刷新音色列表也会保留你的选择。', downloadNote: '安装包不捆绑本地语音模型，使用时可在设置里按需下载。', downloadButton: 'GitHub 下载（大陆限速）', downloadChina: '中国大陆下载（海外限速）', downloadSmart: '智能下载 Windows 安装包', downloadLoading: '正在准备下载…', downloadPending: '等待新版同步', downloadNotice: '智能下载通过 Country.is 判断网络出口。手动选择线路可跳过检测。', downloadFailed: '大陆线路暂不可用，已切换到 GitHub。', releaseNotes: 'GitHub 发布记录', qq1: 'QQ 1 群', qq2: 'QQ 2 群', communityNote: '下载较慢时，可在 QQ 群文件获取安装包和图文教程。', dictTitle: 'ASR 官方词典', dictBody: '官方识别词典和更新文件。只有你手动打开或更新时才会访问。', dictPage: '打开词典页面', dictManifest: '查看更新清单', dictFile: '下载词典文件', dictNote: '软件里的“更新词典”会从这里获取官方词典。', olderTitle: '历史版本', olderNote: 'v1.3.8.5 及更早版本无法自动更新，请下载上面的安装包手动安装。', allReleases: '全部版本 ↗',
+        privacyTitle: '关于你的数据', privacyBody: '在线识别、翻译和朗读会将必要内容发送给你选择的服务商，启用后备服务时也可能发送给后备服务商。普通翻译历史和 VR 书签随会话清除。手动保存的定点由 Windows 加密保存在本机，图片需手动保存。', footerMaker: '由 VRChat 玩家 酒寄 みお 制作。', footerLicense: '官方版本免费 · GPL · MioVRCT 品牌受保护', footerPrivacy: '在线服务的数据处理遵循你所选服务商的政策。',
       },
       en: {
         pageTitle: 'MioVRCT · Real-time voice translation for VRChat',
-        description: 'MioVRCT v1.6.13 offers free two-way translation for VRChat. Place captions in SteamVR and let speech follow your tone.',
+        description: 'MioVRCT v1.6.14 offers free two-way translation for VRChat. Place captions in SteamVR and let speech follow your tone.',
         skip: 'Skip to content', navLabel: 'Main navigation', languageLabel: 'Site language', menuLabel: 'Toggle navigation',
         navFeatures: 'Features', navGuide: 'Get started', navFaq: 'FAQ', navDownload: 'Download',
         themeSystem: 'Theme: system (switch to light)', themeLight: 'Theme: light (switch to dark)', themeDark: 'Theme: dark (follow system)',
-        heroBadge: 'Made for VRChat · v1.6.13', heroLine: 'Your language. A shared conversation.',
-        heroDescription: 'Speak your language; others read the translation in the chatbox. Hear them speak, and see their words translated back into yours.',
-        tutorial: 'Video guide', heroPrivacy: 'No project-owned cloud. You choose your online providers.', freeGpl: 'Free · GPL open source',
-        demoLabel: 'Conversation demo in the main and floating windows', demoCaption: 'Actual interface · Sample conversation', demoPause: 'Pause demo', demoPlay: 'Play demo', demoStatic: 'Reduced motion: showing the full conversation', stageLabel: 'Feature screenshots', headsetLabel: 'STEAMVR / HEADSET VIEW',
+        heroAccent: 'in VRChat.', heroDownload: 'Get for Windows', desktop: 'Desktop', floating: 'Overlay', zoom: 'Enlarge screenshot', close: 'Close', heroBadge: 'Made for VRChat · v1.6.14', heroLine: 'Speak your way',
+        heroDescription: 'MioVRCT translates your voice into the VRChat chatbox. See replies in your own language on your desktop or in your headset.',
+        tutorial: 'Video guide', heroPrivacy: 'No project-owned cloud. You choose your online providers.', freeGpl: 'Free · GPL',
+        demoLabel: 'Interface preview', demoCaption: 'Actual interface · Sample conversation', demoPause: 'Pause demo', demoPlay: 'Play demo', demoStatic: 'Reduced motion: showing the full conversation', stageLabel: 'Feature screenshots', headsetLabel: 'STEAMVR / HEADSET VIEW',
         mainAlt: 'Two-way translated conversation in the MioVRCT main window', frame1Alt: 'Floating window: the first translated line arrives', frame2Alt: 'Floating window: my sentence is recognised and translated', frame3Alt: 'Floating window: the next reply arrives', frame4Alt: 'Floating window: my next sentence is translated too', islandAlt: 'Floating window with the full two-way conversation', captionAlt: 'Original speech and translated subtitles in SteamVR', wristAlt: 'Two-way translation history in the wrist panel', resultAlt: 'Screenshot translation result in SteamVR', voiceAlt: 'AI voice providers and voice options in Settings',
         featuresTitle: 'From your desktop to your headset.', featuresIntro: 'Keep translations within reach, and your attention on the people with you.',
         feature1Title: 'Translate both ways', feature1Body: 'Your speech appears in the VRChat chatbox in their language. Their voice is translated back into yours, so you can follow both sides of the conversation.', feature1Note: 'Your mic → their language · Their voice → yours',
@@ -524,24 +585,24 @@
         feature4Title: 'Your wrist, your history', feature4Body: 'Lift your wrist to revisit both sides of the conversation. Originals and translations sit together, without taking your headset off.', feature4Note: 'This session’s conversation, a glance away.',
         feature5Title: 'Frame it. Translate it.', feature5Body: 'Frame a sign, menu or notice with both controllers. MioVRCT translates wrapped sentences together and places the translation at the position and angle of each original line.', feature5Note: 'Switch to photo or QR mode when needed.',
         feature6Title: 'Give translations a voice', feature6Body: 'Read translations aloud with VOICEVOX, cloud voices and other AI voice services. Route the audio through a MixLine virtual mic for others to hear. Prefer not to speak? Type instead.', feature6Note: 'Another way to make yourself heard.',
-        alsoTitle: 'A few more things, taken care of.', also1Title: 'Free translation, with fallback', also1Body: 'In mainland China, MioVRCT switches to Bing’s own site route (cn.bing.com) when the Edge endpoint is blocked.', also2Title: 'Local models are optional', also2Body: 'Choose local speech recognition if you like. Online services work without downloading a local model first.', also3Title: 'Five interface languages', also3Body: 'Simplified Chinese, English, Japanese, Russian and Korean. Start in a language you know.', also4Title: 'History stays in this session', also4Body: 'VR history and bookmarks are temporary. Images are written to disk only when you choose to save them.',
+        alsoTitle: 'A few more things, taken care of.', also1Title: 'Free translation, with fallback', also1Body: 'In mainland China, MioVRCT switches to Bing’s own site route (cn.bing.com) when the Edge endpoint is blocked.', also2Title: 'Local models are optional', also2Body: 'Choose local speech recognition if you like. Online services work without downloading a local model first.', also3Title: 'Five interface languages', also3Body: 'Simplified Chinese, English, Japanese, Russian and Korean. Start in a language you know.', also4Title: 'History and saved pins', also4Body: 'VR history and bookmarks clear with the session. Save a pin to use it next time.',
         guideTitle: 'A few steps. Then say hello.', guideIntro: 'Get translation running first. Make it your own as you go.', tutorialLong: 'Follow the video guide (Bilibili)',
         guide1Title: 'Download and install MioVRCT', guide1Body: 'Download the Windows x64 installer, follow the prompts and open the app.', guide2Title: 'Choose speech and translation services', guide2Body: 'Pick your providers, input language and target language in Settings. Free options work without an API key.', guide3Title: 'Enable VRChat OSC', guide3Body: 'In VRChat, go to Options → OSC → Enable. “Send translation to chatbox” is already on by default in MioVRCT’s settings.', guide4Title: 'Want read-aloud? Connect MixLine', guide4Body: 'Route the voice output to a MixLine virtual microphone, then select that mic in the game. Skip this if you don’t need read-aloud.', guide5Title: 'Enable SteamVR headset features', guide5Body: 'Turn on headset features in Settings. Enable “Start with SteamVR” to launch them together next time.',
         faqTitle: 'Need a little help?', faq1Title: 'Free translation (Bing) isn’t working?', faq1Body: 'MioVRCT now falls back to Bing’s own site route automatically. If it still fails, check your proxy or VPN settings, or try another translation provider.', faq2Title: 'The app stalls when SteamVR is already open?', faq2Body: 'On some PCs, SteamVR can stop responding. MioVRCT keeps translating and shows “SteamVR is not responding”. Try enabling “Start with SteamVR”.', faq2More: 'Make sure Steam, SteamVR and VRChat are not set to run as administrator or in compatibility mode. Disable SteamVR add-ons one at a time, and close overlay injectors such as RTSS and recording tools.', faq3Title: 'Nothing appears in the chatbox?', faq3Body: 'In VRChat, turn on Options → OSC → Enable. The “OSC” button in Mio’s main window opens a step-by-step guide.', faq4Title: 'How can others hear the AI voice in-game?', faq4Body: 'Use MixLine to route MioVRCT’s voice output into a virtual microphone. Select that microphone in VRChat’s audio settings.', faq5Title: 'Do I have to download local models?', faq5Body: 'Not for online services. Download models in Settings when you want to use local speech recognition or local voices.', faq6Title: 'Is my data uploaded?', faq6Body: 'There is no project-owned cloud. Online speech recognition, translation and AI voices send necessary content to the providers you select, under their policies. VR history stays in the current session.',
         releaseGuide: 'See a translation example and installation tips',
-        downloadTitle: 'See you in the next world.', downloadIntro: 'In MioVRCT v1.6.13, point your VR controller to place captions. Turn on Mic expression to let Qwen cloned voices or Melo follow your emphasis and pace.', downloadNote: 'Local speech models are not bundled. Download them in Settings when you need them.', downloadButton: 'GitHub download (slower in mainland China)', downloadChina: 'Mainland China (slower overseas)', downloadSmart: 'Smart download for Windows', downloadLoading: 'Preparing download…', downloadPending: 'Awaiting next release', downloadNotice: 'Smart download checks your network region via Country.is. Choose a link manually to skip the check.', downloadFailed: 'Mainland mirror unavailable. Using GitHub.', releaseNotes: 'GitHub releases', qq1: 'QQ group 1', qq2: 'QQ group 2', communityNote: 'If downloads are slow, the QQ groups have installer files and illustrated guides.', dictTitle: 'Official ASR dictionary', dictBody: 'Official recognition terms and update files. Accessed only when you open them or request an update.', dictPage: 'Open dictionary page', dictManifest: 'View update manifest', dictFile: 'Download dictionary file', dictNote: 'The app’s “Update dictionary” action retrieves the official dictionary here.', olderTitle: 'Older versions', olderNote: 'v1.3.8.5 and earlier cannot update themselves. Install the package above manually.', allReleases: 'All releases ↗',
-        privacyTitle: 'About your data', privacyBody: 'Online speech, translation and voice services receive the content needed for your request. Ordinary history and VR bookmarks expire with the session. Windows encrypts the pins you save on this PC. Images are saved only on request.', footerMaker: 'Made by VRChat player 酒寄 みお.', footerLicense: 'Free official builds · GPL open source · MioVRCT brand protected', footerPrivacy: 'Online data handling follows your chosen providers’ policies.',
+        downloadTitle: 'See you in the next world.', downloadIntro: 'MioVRCT v1.6.14 improves SteamVR connections, reconnects after a screenshot translation timeout on the next capture and keeps your voice selection on refresh.', downloadNote: 'Local speech models are not bundled. Download them in Settings when you need them.', downloadButton: 'GitHub download (slower in mainland China)', downloadChina: 'Mainland China (slower overseas)', downloadSmart: 'Smart download for Windows', downloadLoading: 'Preparing download…', downloadPending: 'Awaiting next release', downloadNotice: 'Smart download checks your network region via Country.is. Choose a link manually to skip the check.', downloadFailed: 'Mainland mirror unavailable. Using GitHub.', releaseNotes: 'GitHub releases', qq1: 'QQ group 1', qq2: 'QQ group 2', communityNote: 'If downloads are slow, the QQ groups have installer files and illustrated guides.', dictTitle: 'Official ASR dictionary', dictBody: 'Official recognition terms and update files. Accessed only when you open them or request an update.', dictPage: 'Open dictionary page', dictManifest: 'View update manifest', dictFile: 'Download dictionary file', dictNote: 'The app’s “Update dictionary” action retrieves the official dictionary here.', olderTitle: 'Older versions', olderNote: 'v1.3.8.5 and earlier cannot update themselves. Install the package above manually.', allReleases: 'All releases ↗',
+        privacyTitle: 'About your data', privacyBody: 'Online recognition, translation and speech send necessary content to your chosen providers, including fallback services when used. History and VR bookmarks clear at session end. Windows encrypts saved pins locally. Images are saved manually.', footerMaker: 'Made by VRChat player 酒寄 みお.', footerLicense: 'Free official builds · GPL · MioVRCT brand protected', footerPrivacy: 'Online data handling follows your chosen providers’ policies.',
       },
       ja: {
         pageTitle: 'MioVRCT · VRChat のリアルタイム音声翻訳',
-        description: 'MioVRCT v1.6.13 は VRChat 向けの無料双方向音声翻訳アプリです。SteamVR での字幕配置と、声の抑揚を生かした読み上げに対応します。',
+        description: 'MioVRCT v1.6.14 は VRChat 向けの無料双方向音声翻訳アプリです。SteamVR での字幕配置と、声の抑揚を生かした読み上げに対応します。',
         skip: '本文へ移動', navLabel: 'メインナビゲーション', languageLabel: 'サイトの言語', menuLabel: 'メニューを開閉',
         navFeatures: '機能', navGuide: '使い方', navFaq: 'よくある質問', navDownload: 'ダウンロード',
         themeSystem: 'テーマ：システム（ライトに切り替え）', themeLight: 'テーマ：ライト（ダークに切り替え）', themeDark: 'テーマ：ダーク（システム設定に切り替え）',
-        heroBadge: 'VRChat のために · v1.6.13', heroLine: '言葉が違っても、同じ会話を。',
-        heroDescription: '自分の言葉で話すと、相手の言語でチャットボックスに表示。相手の声も、自分の言語にリアルタイムで翻訳します。',
-        tutorial: '解説動画', heroPrivacy: '独自クラウドはありません。オンラインサービスは自分で選べます。', freeGpl: '無料 · GPL オープンソース',
-        demoLabel: 'メイン画面とフローティングウィンドウの会話デモ', demoCaption: '実際の画面 · 会話サンプル', demoPause: 'デモを一時停止', demoPlay: 'デモを再生', demoStatic: '動きを抑える設定：会話の最終フレームを表示', stageLabel: '機能のスクリーンショット', headsetLabel: 'STEAMVR / ヘッドセット内の表示',
+        heroAccent: '自分の言葉で。', heroDownload: 'Windows 版を入手', desktop: 'デスクトップ', floating: 'フロート', zoom: '画面を拡大', close: '閉じる', heroBadge: 'VRChat のために · v1.6.14', heroLine: 'VRChat でも、',
+        heroDescription: 'MioVRCT があなたの声を翻訳してチャットボックスへ。相手の言葉は、デスクトップやヘッドセットにリアルタイムで翻訳表示します。',
+        tutorial: '解説動画', heroPrivacy: '独自クラウドはありません。オンラインサービスは自分で選べます。', freeGpl: '無料 · GPL',
+        demoLabel: '画面プレビュー', demoCaption: '実際の画面 · 会話サンプル', demoPause: 'デモを一時停止', demoPlay: 'デモを再生', demoStatic: '動きを抑える設定：会話の最終フレームを表示', stageLabel: '機能のスクリーンショット', headsetLabel: 'STEAMVR / ヘッドセット内の表示',
         mainAlt: 'MioVRCT のメイン画面に表示された双方向の翻訳', frame1Alt: 'フローティングウィンドウ：相手の最初の訳文', frame2Alt: 'フローティングウィンドウ：自分の発話の認識と翻訳が完了', frame3Alt: 'フローティングウィンドウ：相手からの次の返答', frame4Alt: 'フローティングウィンドウ：自分の次の発話も翻訳済み', islandAlt: 'フローティングウィンドウの双方向の会話', captionAlt: 'SteamVR 内の原文と翻訳字幕', wristAlt: '手首パネルに表示された双方向の翻訳履歴', resultAlt: 'SteamVR の画像翻訳結果パネル', voiceAlt: '設定画面の AI 読み上げサービスと音声の選択',
         featuresTitle: 'デスクトップから、目の前へ。', featuresIntro: '見やすい場所に翻訳を。目の前の人との時間を大切に。',
         feature1Title: 'リアルタイムで双方向翻訳', feature1Body: '自分の声を相手の言語に訳して、VRChat のチャットボックスへ。相手の声も自分の言語に訳すので、会話の流れについていけます。', feature1Note: '自分の声 → 相手の言語 · 相手の声 → 自分の言語',
@@ -550,24 +611,24 @@
         feature4Title: '手首パネル', feature4Body: '手首を上げるだけで、お互いの発言を振り返れます。原文と訳文を並べて表示。ヘッドセットを外す必要はありません。', feature4Note: 'このセッションの会話履歴を、手元に。',
         feature5Title: '囲んで翻訳', feature5Body: '両手のコントローラーで看板やメニュー、案内文を囲みます。行をまたぐ文はまとめて翻訳し、原文の各行の位置と傾きに合わせて訳文を表示します。', feature5Note: '写真や QR コードのモードにも切り替えられます。',
         feature6Title: 'AI 読み上げ', feature6Body: 'VOICEVOX やクラウド音声など、好きな AI 音声で訳文を読み上げ。MixLine の仮想マイクに流せば、ゲーム内の相手にも届きます。声を出したくないときは、文字入力でも話せます。', feature6Note: '伝え方に、もうひとつの選択肢を。',
-        alsoTitle: 'こんなところも、使いやすく。', also1Title: '無料翻訳の経路を自動切り替え', also1Body: '中国本土で Edge の接続先が使えない場合、Bing 公式サイト経由（cn.bing.com）に自動で切り替えます。', also2Title: 'ローカルモデルは任意', also2Body: 'ローカル音声認識も選べます。オンラインサービスなら、モデルを先にダウンロードする必要はありません。', also3Title: '5 言語のインターフェース', also3Body: '簡体字中国語・英語・日本語・ロシア語・韓国語。使い慣れた言語で始められます。', also4Title: '履歴はセッション内だけ', also4Body: 'VR の履歴とブックマークは一時的なものです。画像は保存を選んだときだけ、ローカルに書き込みます。',
+        alsoTitle: 'こんなところも、使いやすく。', also1Title: '無料翻訳の経路を自動切り替え', also1Body: '中国本土で Edge の接続先が使えない場合、Bing 公式サイト経由（cn.bing.com）に自動で切り替えます。', also2Title: 'ローカルモデルは任意', also2Body: 'ローカル音声認識も選べます。オンラインサービスなら、モデルを先にダウンロードする必要はありません。', also3Title: '5 言語のインターフェース', also3Body: '簡体字中国語・英語・日本語・ロシア語・韓国語。使い慣れた言語で始められます。', also4Title: '履歴と保存したピン', also4Body: 'VR 履歴とブックマークはセッション終了時に消えます。保存したピンは次回も使えます。',
         guideTitle: '準備ができたら、話しかけよう。', guideIntro: 'まずは翻訳を動かして、少しずつ自分に合う設定に。', tutorialLong: '動画で設定を見る（Bilibili）',
-        guide1Title: 'MioVRCT をダウンロード・インストール', guide1Body: 'Windows x64 用インストーラーをダウンロードし、案内に沿ってインストールして起動します。', guide2Title: '音声認識と翻訳のサービスを選ぶ', guide2Body: '設定でサービス、入力言語、翻訳先の言語を選びます。無料の選択肢なら API キーなしで使い始められます。', guide3Title: 'VRChat の OSC を有効にする', guide3Body: 'VRChat で Options → OSC → Enable を選択します。MioVRCT の設定「翻訳をチャットボックスへ送信」は最初からオンになっています。', guide4Title: '読み上げを使うなら MixLine を設定', guide4Body: '読み上げ音声を MixLine の仮想マイクに送り、ゲーム側でそのマイクを選びます。読み上げが不要なら省略できます。', guide5Title: 'SteamVR のヘッドセット機能を有効にする', guide5Body: '設定でヘッドセット機能をオンにします。「SteamVR と一緒に起動」も有効にすると、次回から一緒に起動できます。',
-        faqTitle: '困ったときは、ここから。', faq1Title: '無料翻訳（Bing）が使えないときは？', faq1Body: 'MioVRCT は Bing 公式サイト経由に自動で切り替えます。それでも失敗する場合は、プロキシや VPN の設定を確認するか、別の翻訳サービスを試してください。', faq2Title: 'SteamVR を先に起動すると固まる？', faq2Body: '一部の PC では SteamVR 側が応答しなくなることがあります。MioVRCT は翻訳を続け、「SteamVR が応答しません」と表示します。「SteamVR と一緒に起動」を有効にしてみてください。', faq2More: 'Steam・SteamVR・VRChat が管理者として実行、または互換モードに設定されていないか確認してください。SteamVR のアドオンをひとつずつ無効にし、RTSS や録画ツールなどのオーバーレイを挿入するソフトを終了して試してください。', faq3Title: 'チャットボックスに文字が出ない？', faq3Body: 'VRChat で Options → OSC → Enable を有効にしてください。Mio のメイン画面の「OSC」ボタンから、設定の手順を確認できます。', faq4Title: 'AI 音声をゲーム内の相手に聞かせるには？', faq4Body: 'MixLine で MioVRCT の読み上げ音声を仮想マイクに送り、VRChat の音声設定でそのマイクを選びます。', faq5Title: 'ローカルモデルのダウンロードは必須？', faq5Body: 'オンラインサービスでは不要です。ローカル音声認識やローカル音声を使いたいときに、設定からダウンロードしてください。', faq6Title: 'データはアップロードされる？', faq6Body: '独自クラウドはありません。オンライン音声認識・翻訳・AI 読み上げは、選択した事業者に必要な内容を送信し、その事業者の方針に従って処理されます。VR の履歴は現在のセッション内だけに保持されます。',
+        guide1Title: 'MioVRCT をダウンロード・インストール', guide1Body: 'Windows x64 用インストーラーをダウンロードし、案内に沿ってインストールして起動します。', guide2Title: '音声認識と翻訳のサービスを選ぶ', guide2Body: '設定でサービス、入力言語、翻訳先の言語を選びます。無料の選択肢なら API キーなしで使い始められます。', guide3Title: 'VRChat の OSC を有効にする', guide3Body: 'VRChat で Options → OSC → Enable を選択します。MioVRCT の設定「翻訳をチャットボックスへ送信」は最初からオンになっています。', guide4Title: '読み上げを使うなら MixLine を設定', guide4Body: '読み上げ音声を MixLine の仮想マイクに送り、ゲーム側でそのマイクを選びます。読み上げが不要なら省略できます。', guide5Title: 'SteamVR のヘッドセット機能を有効にする', guide5Body: '設定でヘッドセット機能をオンにします。「SteamVR と同時起動」も有効にすると、次回から一緒に起動できます。',
+        faqTitle: '困ったときは、ここから。', faq1Title: '無料翻訳（Bing）が使えないときは？', faq1Body: 'MioVRCT は Bing 公式サイト経由に自動で切り替えます。それでも失敗する場合は、プロキシや VPN の設定を確認するか、別の翻訳サービスを試してください。', faq2Title: 'SteamVR を先に起動すると固まる？', faq2Body: '一部の PC では SteamVR 側が応答しなくなることがあります。MioVRCT は翻訳を続け、「SteamVR が応答しません」と表示します。「SteamVR と同時起動」を有効にしてみてください。', faq2More: 'Steam・SteamVR・VRChat が管理者として実行、または互換モードに設定されていないか確認してください。SteamVR のアドオンをひとつずつ無効にし、RTSS や録画ツールなどのオーバーレイを挿入するソフトを終了して試してください。', faq3Title: 'チャットボックスに文字が出ない？', faq3Body: 'VRChat で Options → OSC → Enable を有効にしてください。Mio のメイン画面の「OSC」ボタンから、設定の手順を確認できます。', faq4Title: 'AI 音声をゲーム内の相手に聞かせるには？', faq4Body: 'MixLine で MioVRCT の読み上げ音声を仮想マイクに送り、VRChat の音声設定でそのマイクを選びます。', faq5Title: 'ローカルモデルのダウンロードは必須？', faq5Body: 'オンラインサービスでは不要です。ローカル音声認識やローカル音声を使いたいときに、設定からダウンロードしてください。', faq6Title: 'データはアップロードされる？', faq6Body: '独自クラウドはありません。オンライン音声認識・翻訳・AI 読み上げは、選択した事業者に必要な内容を送信し、その事業者の方針に従って処理されます。VR の履歴は現在のセッション内だけに保持されます。',
         releaseGuide: '翻訳の表示例とインストール手順を見る',
-        downloadTitle: '次のワールドで、話そう。', downloadIntro: 'MioVRCT v1.6.13 では、コントローラーで字幕を置けます。「マイクの話し方」をオンにすると、Qwen のクローン音声や Melo に声の強弱とテンポが反映されます。', downloadNote: 'ローカル音声モデルは同梱していません。必要なときに設定からダウンロードできます。', downloadButton: 'GitHub（中国本土では速度制限あり）', downloadChina: '中国本土向け（海外では速度制限あり）', downloadSmart: 'Windows 版を自動選択でダウンロード', downloadLoading: 'ダウンロードを準備中…', downloadPending: '次のバージョンで公開予定', downloadNotice: '自動選択では Country.is で接続地域を確認します。手動で選ぶと確認を省略できます。', downloadFailed: '中国本土向けの配信元に接続できないため、GitHub に切り替えました。', releaseNotes: 'GitHub のリリース', qq1: 'QQ グループ 1', qq2: 'QQ グループ 2', communityNote: 'ダウンロードが遅い場合は QQ グループのファイルをご利用ください。画像付きのガイドもあります。', dictTitle: 'ASR 公式辞書', dictBody: '公式の認識用辞書と更新ファイルです。手動で開くか、更新を実行したときだけアクセスします。', dictPage: '辞書ページを開く', dictManifest: '更新マニフェストを見る', dictFile: '辞書ファイルをダウンロード', dictNote: 'アプリの「辞書を更新」は、ここから公式辞書を取得します。', olderTitle: '過去のバージョン', olderNote: 'v1.3.8.5 以前は自動更新できません。上のインストーラーを手動でインストールしてください。', allReleases: 'すべてのリリース ↗',
-        privacyTitle: 'データの取り扱いについて', privacyBody: 'オンラインの音声認識・翻訳・読み上げには、選択したサービスに必要な内容を送信します。通常の履歴と VR ブックマークはセッション終了時に消えます。ピン留めした記録は Windows が暗号化してこの PC に保存します。画像は手動で保存した場合のみ残ります。', footerMaker: 'VRChat プレイヤー 酒寄 みお が制作。', footerLicense: '公式版は無料 · GPL オープンソース · MioVRCT のブランドは保護されています', footerPrivacy: 'オンラインでのデータ処理には、選択した事業者の方針が適用されます。',
+        downloadTitle: '次のワールドで、話そう。', downloadIntro: 'MioVRCT v1.6.14 では SteamVR への接続を改善しました。画像翻訳がタイムアウトしても次の撮影時に再接続し、音声一覧を更新しても選択を維持します。', downloadNote: 'ローカル音声モデルは同梱していません。必要なときに設定からダウンロードできます。', downloadButton: 'GitHub（中国本土では速度制限あり）', downloadChina: '中国本土向け（海外では速度制限あり）', downloadSmart: 'Windows 版を自動選択でダウンロード', downloadLoading: 'ダウンロードを準備中…', downloadPending: '次のバージョンで公開予定', downloadNotice: '自動選択では Country.is で接続地域を確認します。手動で選ぶと確認を省略できます。', downloadFailed: '中国本土向けの配信元に接続できないため、GitHub に切り替えました。', releaseNotes: 'GitHub のリリース', qq1: 'QQ グループ 1', qq2: 'QQ グループ 2', communityNote: 'ダウンロードが遅い場合は QQ グループのファイルをご利用ください。画像付きのガイドもあります。', dictTitle: 'ASR 公式辞書', dictBody: '公式の認識用辞書と更新ファイルです。手動で開くか、更新を実行したときだけアクセスします。', dictPage: '辞書ページを開く', dictManifest: '更新マニフェストを見る', dictFile: '辞書ファイルをダウンロード', dictNote: 'アプリの「辞書を更新」は、ここから公式辞書を取得します。', olderTitle: '過去のバージョン', olderNote: 'v1.3.8.5 以前は自動更新できません。上のインストーラーを手動でインストールしてください。', allReleases: 'すべてのリリース ↗',
+        privacyTitle: 'データの取り扱いについて', privacyBody: 'オンラインの認識・翻訳・読み上げでは、必要な内容が選択したサービスに送信されます。予備のサービスを使う場合はそちらにも送信されます。履歴と VR ブックマークはセッション終了時に消えます。保存したピンは Windows が端末内で暗号化します。画像の保存は手動です。', footerMaker: 'VRChat プレイヤー 酒寄 みお が制作。', footerLicense: '公式版は無料 · GPL · MioVRCT のブランドは保護されています', footerPrivacy: 'オンラインでのデータ処理には、選択した事業者の方針が適用されます。',
       },
       ru: {
         pageTitle: 'MioVRCT · Перевод речи в VRChat в реальном времени',
-        description: 'MioVRCT v1.6.13 бесплатно переводит речь в обе стороны в VRChat. Выберите положение субтитров в SteamVR и включите передачу интонации.',
+        description: 'MioVRCT v1.6.14 бесплатно переводит речь в обе стороны в VRChat. Выберите положение субтитров в SteamVR и включите передачу интонации.',
         skip: 'К содержимому', navLabel: 'Основная навигация', languageLabel: 'Язык сайта', menuLabel: 'Открыть или закрыть меню',
         navFeatures: 'Возможности', navGuide: 'Как начать', navFaq: 'Вопросы', navDownload: 'Скачать',
         themeSystem: 'Тема: системная (включить светлую)', themeLight: 'Тема: светлая (включить тёмную)', themeDark: 'Тема: тёмная (следовать системе)',
-        heroBadge: 'Для игроков VRChat · v1.6.13', heroLine: 'Разные языки. Общий разговор.',
-        heroDescription: 'Говорите на своём языке — собеседник прочитает перевод в чате. Его речь тоже переводится для вас в реальном времени.',
-        tutorial: 'Видеоурок', heroPrivacy: 'У проекта нет своего облака. Онлайн-сервисы выбираете вы.', freeGpl: 'Бесплатно · Открытый код GPL',
-        demoLabel: 'Пример разговора в главном и плавающем окнах', demoCaption: 'Интерфейс приложения · Пример разговора', demoPause: 'Приостановить показ', demoPlay: 'Продолжить показ', demoStatic: 'Анимация отключена: показан весь разговор', stageLabel: 'Скриншоты возможностей', headsetLabel: 'STEAMVR / ВИД В ШЛЕМЕ',
+        heroAccent: 'на своём языке.', heroDownload: 'Для Windows', desktop: 'Окно', floating: 'Оверлей', zoom: 'Увеличить снимок', close: 'Закрыть', heroBadge: 'Для игроков VRChat · v1.6.14', heroLine: 'В VRChat —',
+        heroDescription: 'MioVRCT переводит вашу речь для чата VRChat. Перевод ответов сразу виден на рабочем столе или в шлеме.',
+        tutorial: 'Видеоурок', heroPrivacy: 'У проекта нет своего облака. Онлайн-сервисы выбираете вы.', freeGpl: 'Бесплатно · GPL',
+        demoLabel: 'Просмотр интерфейса', demoCaption: 'Интерфейс приложения · Пример разговора', demoPause: 'Приостановить показ', demoPlay: 'Продолжить показ', demoStatic: 'Анимация отключена: показан весь разговор', stageLabel: 'Скриншоты возможностей', headsetLabel: 'STEAMVR / ВИД В ШЛЕМЕ',
         mainAlt: 'Перевод разговора в обе стороны в главном окне MioVRCT', frame1Alt: 'Плавающее окно: первая переведённая реплика', frame2Alt: 'Плавающее окно: моя реплика распознана и переведена', frame3Alt: 'Плавающее окно: следующий ответ собеседника', frame4Alt: 'Плавающее окно: моя следующая реплика тоже переведена', islandAlt: 'Плавающее окно с полным переводом разговора', captionAlt: 'Исходная речь и переведённые субтитры в SteamVR', wristAlt: 'История перевода в обе стороны на панели запястья', resultAlt: 'Панель с результатом перевода снимка в SteamVR', voiceAlt: 'Выбор голосов и сервисов озвучивания в настройках',
         featuresTitle: 'С рабочего стола — прямо в шлем.', featuresIntro: 'Перевод всегда под рукой. Больше внимания тем, кто рядом.',
         feature1Title: 'Перевод в обе стороны', feature1Body: 'Ваша речь появляется в чате VRChat на языке собеседника. Его голос переводится на ваш язык — так проще следить за разговором.', feature1Note: 'Ваш голос → его язык · Его голос → ваш язык',
@@ -576,24 +637,24 @@
         feature4Title: 'Панель на запястье', feature4Body: 'Поднимите запястье, чтобы перечитать реплики обоих участников. Оригиналы и переводы рядом — снимать шлем не нужно.', feature4Note: 'История текущего сеанса — одним взглядом.',
         feature5Title: 'Выделите и переведите', feature5Body: 'Выделите вывеску, меню или инструкцию двумя контроллерами. MioVRCT переводит предложение целиком, даже если оно занимает несколько строк, и учитывает положение и наклон каждой строки.', feature5Note: 'Можно переключиться на фото или сканирование QR-кодов.',
         feature6Title: 'Озвучивание перевода', feature6Body: 'Озвучивайте перевод через VOICEVOX, облачные голоса и другие голосовые сервисы. Передайте звук в виртуальный микрофон MixLine, чтобы вас услышали в игре. Не хочется говорить? Можно писать.', feature6Note: 'Ещё один способ быть услышанным.',
-        alsoTitle: 'Ещё несколько удобных деталей.', also1Title: 'Резервный маршрут Bing', also1Body: 'В материковом Китае при блокировке сервиса Edge приложение автоматически переходит на сайт Bing (cn.bing.com).', also2Title: 'Локальные модели — по желанию', also2Body: 'Можно выбрать локальное распознавание речи. Для онлайн-сервисов скачивать модель заранее не нужно.', also3Title: 'Интерфейс на пяти языках', also3Body: 'Упрощённый китайский, английский, японский, русский и корейский. Начните на знакомом языке.', also4Title: 'История только на время сеанса', also4Body: 'История VR и закладки хранятся временно. Изображения записываются на диск только по вашей команде.',
+        alsoTitle: 'Ещё несколько удобных деталей.', also1Title: 'Резервный маршрут Bing', also1Body: 'В материковом Китае при блокировке сервиса Edge приложение автоматически переходит на сайт Bing (cn.bing.com).', also2Title: 'Локальные модели — по желанию', also2Body: 'Можно выбрать локальное распознавание речи. Для онлайн-сервисов скачивать модель заранее не нужно.', also3Title: 'Интерфейс на пяти языках', also3Body: 'Упрощённый китайский, английский, японский, русский и корейский. Начните на знакомом языке.', also4Title: 'История и метки', also4Body: 'История VR и закладки очищаются в конце сеанса. Сохранённые метки останутся до следующего запуска.',
         guideTitle: 'Пара настроек — и можно общаться.', guideIntro: 'Сначала запустите перевод, а затем настройте всё под себя.', tutorialLong: 'Настройка по видео (Bilibili)',
-        guide1Title: 'Скачайте и установите MioVRCT', guide1Body: 'Скачайте установщик для Windows x64, следуйте подсказкам и откройте приложение.', guide2Title: 'Выберите сервисы речи и перевода', guide2Body: 'В настройках выберите сервисы, язык ввода и язык перевода. Бесплатные варианты работают без API-ключа.', guide3Title: 'Включите OSC в VRChat', guide3Body: 'В VRChat откройте Options → OSC → Enable. В настройках MioVRCT параметр «Отправлять в Chatbox» уже включён по умолчанию.', guide4Title: 'Для озвучивания подключите MixLine', guide4Body: 'Направьте озвучивание в виртуальный микрофон MixLine и выберите его в игре. Если озвучивание не нужно, пропустите этот шаг.', guide5Title: 'Включите функции SteamVR', guide5Body: 'Включите функции шлема в настройках и отметьте «Запускать вместе со SteamVR», чтобы в следующий раз они открылись одновременно.',
-        faqTitle: 'Нужна небольшая помощь?', faq1Title: 'Не работает бесплатный перевод Bing?', faq1Body: 'MioVRCT автоматически переключается на маршрут через сайт Bing. Если это не помогло, проверьте настройки прокси или VPN либо выберите другой сервис перевода.', faq2Title: 'Приложение зависает, если SteamVR уже запущен?', faq2Body: 'На некоторых ПК перестаёт отвечать сам SteamVR. MioVRCT продолжает переводить и показывает, что SteamVR не отвечает. Попробуйте включить «Запускать вместе со SteamVR».', faq2More: 'Убедитесь, что Steam, SteamVR и VRChat не запускаются от имени администратора или в режиме совместимости. Отключайте дополнения SteamVR по одному. Закройте программы, внедряющие оверлеи: RTSS, средства записи и подобные.', faq3Title: 'В чате не появляется текст?', faq3Body: 'Включите Options → OSC → Enable в VRChat. Кнопка «OSC» в главном окне Mio открывает пошаговую инструкцию.', faq4Title: 'Как дать другим услышать озвучивание в игре?', faq4Body: 'Направьте звук MioVRCT в виртуальный микрофон через MixLine. Затем выберите этот микрофон в звуковых настройках VRChat.', faq5Title: 'Обязательно скачивать локальные модели?', faq5Body: 'Для онлайн-сервисов — нет. Скачайте модели в настройках, когда захотите использовать локальное распознавание или локальные голоса.', faq6Title: 'Мои данные куда-то отправляются?', faq6Body: 'У проекта нет своего облака. Онлайн-распознавание, перевод и озвучивание отправляют нужные данные выбранным вами поставщикам по их правилам. История VR остаётся только в текущем сеансе.',
+        guide1Title: 'Скачайте и установите MioVRCT', guide1Body: 'Скачайте установщик для Windows x64, следуйте подсказкам и откройте приложение.', guide2Title: 'Выберите сервисы речи и перевода', guide2Body: 'В настройках выберите сервисы, язык ввода и язык перевода. Бесплатные варианты работают без API-ключа.', guide3Title: 'Включите OSC в VRChat', guide3Body: 'В VRChat откройте Options → OSC → Enable. В настройках MioVRCT параметр «Отправлять в Chatbox» уже включён по умолчанию.', guide4Title: 'Для озвучивания подключите MixLine', guide4Body: 'Направьте озвучивание в виртуальный микрофон MixLine и выберите его в игре. Если озвучивание не нужно, пропустите этот шаг.', guide5Title: 'Включите функции SteamVR', guide5Body: 'Включите функции шлема в настройках и отметьте «Автозапуск со SteamVR», чтобы в следующий раз они открылись одновременно.',
+        faqTitle: 'Нужна небольшая помощь?', faq1Title: 'Не работает бесплатный перевод Bing?', faq1Body: 'MioVRCT автоматически переключается на маршрут через сайт Bing. Если это не помогло, проверьте настройки прокси или VPN либо выберите другой сервис перевода.', faq2Title: 'Приложение зависает, если SteamVR уже запущен?', faq2Body: 'На некоторых ПК перестаёт отвечать сам SteamVR. MioVRCT продолжает переводить и показывает, что SteamVR не отвечает. Попробуйте включить «Автозапуск со SteamVR».', faq2More: 'Убедитесь, что Steam, SteamVR и VRChat не запускаются от имени администратора или в режиме совместимости. Отключайте дополнения SteamVR по одному. Закройте программы, внедряющие оверлеи: RTSS, средства записи и подобные.', faq3Title: 'В чате не появляется текст?', faq3Body: 'Включите Options → OSC → Enable в VRChat. Кнопка «OSC» в главном окне Mio открывает пошаговую инструкцию.', faq4Title: 'Как дать другим услышать озвучивание в игре?', faq4Body: 'Направьте звук MioVRCT в виртуальный микрофон через MixLine. Затем выберите этот микрофон в звуковых настройках VRChat.', faq5Title: 'Обязательно скачивать локальные модели?', faq5Body: 'Для онлайн-сервисов — нет. Скачайте модели в настройках, когда захотите использовать локальное распознавание или локальные голоса.', faq6Title: 'Мои данные куда-то отправляются?', faq6Body: 'У проекта нет своего облака. Онлайн-распознавание, перевод и озвучивание отправляют нужные данные выбранным вами поставщикам по их правилам. История VR остаётся только в текущем сеансе.',
         releaseGuide: 'Пример перевода и инструкция по установке',
-        downloadTitle: 'До встречи в следующем мире.', downloadIntro: 'В MioVRCT v1.6.13 можно указать контроллером место для субтитров. Включите «Интонация», чтобы клоны Qwen и Melo учитывали темп речи и акценты.', downloadNote: 'Локальные речевые модели не входят в установщик. При необходимости скачайте их в настройках.', downloadButton: 'GitHub (медленнее в Китае)', downloadChina: 'Китай (медленнее за рубежом)', downloadSmart: 'Скачать для Windows автоматически', downloadLoading: 'Подготовка загрузки…', downloadPending: 'Ожидает новой версии', downloadNotice: 'При автовыборе Country.is определяет регион сети. При ручном выборе проверки нет.', downloadFailed: 'Сервер в Китае недоступен. Загрузка с GitHub.', releaseNotes: 'Релизы на GitHub', qq1: 'Группа QQ 1', qq2: 'Группа QQ 2', communityNote: 'При низкой скорости загрузки установщик и инструкции с иллюстрациями доступны в группах QQ.', dictTitle: 'Официальный словарь ASR', dictBody: 'Официальные термины для распознавания и файлы обновлений. Доступ к ним происходит только при открытии или ручном обновлении.', dictPage: 'Открыть страницу словаря', dictManifest: 'Посмотреть манифест обновлений', dictFile: 'Скачать файл словаря', dictNote: 'Команда обновления словаря в приложении загружает его отсюда.', olderTitle: 'Предыдущие версии', olderNote: 'Версии v1.3.8.5 и старше не обновляются сами. Установите пакет выше вручную.', allReleases: 'Все релизы ↗',
-        privacyTitle: 'О ваших данных', privacyBody: 'Онлайн-сервисы получают данные, нужные для распознавания, перевода и озвучки. Обычная история и закладки VR исчезают после сеанса. Windows шифрует заметки, которые вы сохраняете на этом компьютере. Снимки сохраняются только по вашей команде.', footerMaker: 'Создано игроком VRChat 酒寄 みお.', footerLicense: 'Официальные версии бесплатны · Открытый код GPL · Бренд MioVRCT защищён', footerPrivacy: 'Обработка данных онлайн регулируется правилами выбранных вами поставщиков.',
+        downloadTitle: 'До встречи в следующем мире.', downloadIntro: 'В MioVRCT v1.6.14 улучшено подключение к SteamVR. После тайм-аута перевод возобновляет подключение при следующем снимке. Выбор голоса сохраняется при обновлении списка.', downloadNote: 'Локальные речевые модели не входят в установщик. При необходимости скачайте их в настройках.', downloadButton: 'GitHub (медленнее в Китае)', downloadChina: 'Китай (медленнее за рубежом)', downloadSmart: 'Скачать для Windows автоматически', downloadLoading: 'Подготовка загрузки…', downloadPending: 'Ожидает новой версии', downloadNotice: 'При автовыборе Country.is определяет регион сети. При ручном выборе проверки нет.', downloadFailed: 'Сервер в Китае недоступен. Загрузка с GitHub.', releaseNotes: 'Релизы на GitHub', qq1: 'Группа QQ 1', qq2: 'Группа QQ 2', communityNote: 'При низкой скорости загрузки установщик и инструкции с иллюстрациями доступны в группах QQ.', dictTitle: 'Официальный словарь ASR', dictBody: 'Официальные термины для распознавания и файлы обновлений. Доступ к ним происходит только при открытии или ручном обновлении.', dictPage: 'Открыть страницу словаря', dictManifest: 'Посмотреть манифест обновлений', dictFile: 'Скачать файл словаря', dictNote: 'Команда обновления словаря в приложении загружает его отсюда.', olderTitle: 'Предыдущие версии', olderNote: 'Версии v1.3.8.5 и старше не обновляются сами. Установите пакет выше вручную.', allReleases: 'Все релизы ↗',
+        privacyTitle: 'О ваших данных', privacyBody: 'Для распознавания, перевода и озвучивания онлайн нужные данные передаются выбранным сервисам, в том числе резервным при их использовании. История и закладки VR очищаются в конце сеанса. Windows шифрует сохранённые метки на устройстве. Снимки сохраняются вручную.', footerMaker: 'Создано игроком VRChat 酒寄 みお.', footerLicense: 'Официальные версии бесплатны · GPL · Бренд MioVRCT защищён', footerPrivacy: 'Обработка данных онлайн регулируется правилами выбранных вами поставщиков.',
       },
       ko: {
         pageTitle: 'MioVRCT · VRChat 실시간 음성 번역',
-        description: 'MioVRCT v1.6.13는 VRChat 양방향 음성 번역을 무료로 제공합니다. SteamVR에서 자막을 배치하고 내 말투를 반영해 번역문을 읽을 수 있습니다.',
+        description: 'MioVRCT v1.6.14는 VRChat 양방향 음성 번역을 무료로 제공합니다. SteamVR에서 자막을 배치하고 내 말투를 반영해 번역문을 읽을 수 있습니다.',
         skip: '본문으로 이동', navLabel: '주 메뉴', languageLabel: '사이트 언어', menuLabel: '메뉴 열기 또는 닫기',
         navFeatures: '기능', navGuide: '사용 방법', navFaq: '자주 묻는 질문', navDownload: '다운로드',
         themeSystem: '테마: 시스템 설정 (라이트로 전환)', themeLight: '테마: 라이트 (다크로 전환)', themeDark: '테마: 다크 (시스템 설정으로 전환)',
-        heroBadge: 'VRChat을 위해 · v1.6.13', heroLine: '언어가 달라도, 대화는 함께.',
-        heroDescription: '내 말은 상대방 언어로 번역해 채팅창에 보내고, 상대방의 목소리도 내 언어로 실시간 번역해 보여 줍니다.',
-        tutorial: '영상 가이드', heroPrivacy: '프로젝트 자체 클라우드는 없어요. 온라인 서비스는 직접 선택합니다.', freeGpl: '무료 · GPL 오픈 소스',
-        demoLabel: '메인 창과 플로팅 창의 대화 데모', demoCaption: '실제 앱 화면 · 예시 대화', demoPause: '데모 일시 정지', demoPlay: '데모 재생', demoStatic: '동작 줄이기: 완성된 대화를 표시합니다', stageLabel: '기능 스크린샷', headsetLabel: 'STEAMVR / 헤드셋 화면',
+        heroAccent: '내 언어로 대화해요.', heroDownload: 'Windows용 다운로드', desktop: '데스크톱', floating: '플로팅 창', zoom: '화면 확대', close: '닫기', heroBadge: 'VRChat을 위해 · v1.6.14', heroLine: 'VRChat에서도',
+        heroDescription: 'MioVRCT가 내 말을 번역해 VRChat 채팅창에 보냅니다. 상대의 말은 데스크톱이나 헤드셋에서 실시간 자막으로 읽을 수 있어요.',
+        tutorial: '영상 가이드', heroPrivacy: '프로젝트 자체 클라우드는 없어요. 온라인 서비스는 직접 선택합니다.', freeGpl: '무료 · GPL',
+        demoLabel: '화면 미리 보기', demoCaption: '실제 앱 화면 · 예시 대화', demoPause: '데모 일시 정지', demoPlay: '데모 재생', demoStatic: '동작 줄이기: 완성된 대화를 표시합니다', stageLabel: '기능 스크린샷', headsetLabel: 'STEAMVR / 헤드셋 화면',
         mainAlt: 'MioVRCT 메인 창의 양방향 번역 대화', frame1Alt: '플로팅 창: 상대방의 첫 번역문 도착', frame2Alt: '플로팅 창: 내 말의 인식과 번역 완료', frame3Alt: '플로팅 창: 상대방의 다음 답변 도착', frame4Alt: '플로팅 창: 내 다음 말도 번역 완료', islandAlt: '플로팅 창에 표시된 전체 양방향 대화', captionAlt: 'SteamVR 헤드셋의 원문 및 번역 자막', wristAlt: '손목 패널에 표시된 양방향 번역 기록', resultAlt: 'SteamVR 화면 번역 결과 패널', voiceAlt: '설정의 AI 음성 서비스 및 목소리 선택 화면',
         featuresTitle: '데스크톱에서, 눈앞까지.', featuresIntro: '번역은 보기 편한 곳에 두고, 눈앞의 사람에게 집중하세요.',
         feature1Title: '실시간 양방향 번역', feature1Body: '내 목소리를 상대방 언어로 번역해 VRChat 채팅창에 표시합니다. 상대방의 말도 내 언어로 번역하니, 대화의 흐름을 따라갈 수 있어요.', feature1Note: '내 목소리 → 상대방 언어 · 상대방 목소리 → 내 언어',
@@ -602,19 +663,19 @@
         feature4Title: '손목 패널', feature4Body: '손목을 들어 서로 나눈 말을 다시 확인하세요. 원문과 번역문이 함께 표시돼 헤드셋을 벗을 필요가 없어요.', feature4Note: '이번 세션의 양방향 대화 기록을 한눈에.',
         feature5Title: '영역 지정 번역', feature5Body: '양손의 컨트롤러로 표지판이나 메뉴, 안내문을 감싸세요. 여러 줄에 걸친 문장을 함께 번역하고 원문의 각 줄 위치와 기울기에 맞춰 번역문을 표시합니다.', feature5Note: '사진 촬영이나 QR 코드 모드로 전환할 수도 있어요.',
         feature6Title: 'AI 음성 읽기', feature6Body: 'VOICEVOX, 클라우드 음성 등 원하는 AI 목소리로 번역문을 읽어 줍니다. MixLine 가상 마이크로 보내면 게임 속 상대방도 들을 수 있어요. 말하기 어려울 때는 글로 대화해도 좋아요.', feature6Note: '내 말을 전하는 또 다른 방법.',
-        alsoTitle: '이런 부분도 챙겼어요.', also1Title: '무료 번역 경로 자동 전환', also1Body: '중국 본토에서 Edge 접속이 차단되면 Bing 공식 사이트 경로(cn.bing.com)로 자동 전환합니다.', also2Title: '로컬 모델은 필요할 때만', also2Body: '로컬 음성 인식도 선택할 수 있어요. 온라인 서비스를 쓴다면 모델을 미리 받을 필요가 없습니다.', also3Title: '5개 언어로 쓰는 앱', also3Body: '중국어 간체, 영어, 일본어, 러시아어, 한국어. 익숙한 언어로 시작하세요.', also4Title: '기록은 현재 세션에만', also4Body: 'VR 기록과 북마크는 임시로 보관해요. 이미지는 직접 저장을 선택할 때만 로컬에 기록합니다.',
+        alsoTitle: '이런 부분도 챙겼어요.', also1Title: '무료 번역 경로 자동 전환', also1Body: '중국 본토에서 Edge 접속이 차단되면 Bing 공식 사이트 경로(cn.bing.com)로 자동 전환합니다.', also2Title: '로컬 모델은 필요할 때만', also2Body: '로컬 음성 인식도 선택할 수 있어요. 온라인 서비스를 쓴다면 모델을 미리 받을 필요가 없습니다.', also3Title: '5개 언어로 쓰는 앱', also3Body: '중국어 간체, 영어, 일본어, 러시아어, 한국어. 익숙한 언어로 시작하세요.', also4Title: '기록 및 저장한 핀', also4Body: 'VR 기록과 북마크는 세션이 끝나면 지워집니다. 직접 저장한 핀은 다음에도 쓸 수 있어요.',
         guideTitle: '몇 단계만 거치면, 대화 시작.', guideIntro: '먼저 번역을 켜 보고, 쓰면서 나에게 맞게 조절해 보세요.', tutorialLong: '영상으로 설정하기 (Bilibili)',
         guide1Title: 'MioVRCT 다운로드 및 설치', guide1Body: 'Windows x64 설치 파일을 내려받아 안내에 따라 설치한 뒤 앱을 여세요.', guide2Title: '음성 인식과 번역 서비스 선택', guide2Body: '설정에서 서비스와 입력 언어, 번역할 언어를 선택하세요. 무료 옵션은 API 키 없이도 사용할 수 있어요.', guide3Title: 'VRChat OSC 활성화', guide3Body: 'VRChat에서 Options → OSC → Enable을 켜세요. MioVRCT 설정의 ‘Chatbox로 전송’은 처음부터 켜져 있어요.', guide4Title: '음성 읽기를 쓴다면 MixLine 연결', guide4Body: '읽어 주는 소리를 MixLine 가상 마이크로 보내고, 게임에서 그 마이크를 선택하세요. 음성 읽기가 필요 없다면 건너뛰어도 돼요.', guide5Title: 'SteamVR 헤드셋 기능 켜기', guide5Body: '설정에서 헤드셋 기능을 켜세요. ‘SteamVR과 함께 시작’도 켜 두면 다음부터 함께 실행됩니다.',
         faqTitle: '조금 막히는 부분이 있나요?', faq1Title: '무료 번역(Bing)이 안 되나요?', faq1Body: 'MioVRCT는 이제 Bing 공식 사이트 경로로 자동 전환합니다. 그래도 실패한다면 프록시나 VPN 설정을 확인하거나 다른 번역 서비스를 선택해 보세요.', faq2Title: 'SteamVR을 먼저 켜면 앱이 멈추나요?', faq2Body: '일부 PC에서는 SteamVR 쪽에서 응답이 멈추는 문제가 생깁니다. MioVRCT는 번역을 계속하면서 ‘SteamVR이 응답하지 않습니다’를 표시해요. ‘SteamVR과 함께 시작’을 켜 보세요.', faq2More: 'Steam, SteamVR, VRChat이 관리자 권한이나 호환성 모드로 실행되도록 설정되어 있지 않은지 확인하세요. SteamVR 애드온을 하나씩 끄고, RTSS나 녹화 도구처럼 오버레이를 삽입하는 프로그램을 종료한 뒤 다시 시도하세요.', faq3Title: '채팅창에 글자가 안 나오나요?', faq3Body: 'VRChat에서 Options → OSC → Enable을 켜세요. Mio 메인 창의 ‘OSC’ 버튼을 누르면 단계별 안내를 볼 수 있어요.', faq4Title: '게임 속 상대방에게 AI 음성을 들려주려면?', faq4Body: 'MixLine으로 MioVRCT의 음성을 가상 마이크에 보낸 다음, VRChat 오디오 설정에서 그 마이크를 선택하세요.', faq5Title: '로컬 모델을 꼭 받아야 하나요?', faq5Body: '온라인 서비스에는 필요하지 않아요. 로컬 음성 인식이나 로컬 목소리를 쓰고 싶을 때 설정에서 내려받으면 됩니다.', faq6Title: '내 데이터가 업로드되나요?', faq6Body: '프로젝트 자체 클라우드는 없습니다. 온라인 음성 인식, 번역, AI 음성 읽기는 선택한 제공업체로 필요한 내용을 보내며 해당 업체의 정책에 따라 처리됩니다. VR 기록은 현재 세션에만 남아요.',
         releaseGuide: '번역 예시와 설치 안내 보기',
-        downloadTitle: '다음 월드에서, 함께 이야기해요.', downloadIntro: 'MioVRCT v1.6.13에서는 컨트롤러로 자막 위치를 지정할 수 있습니다. 마이크 말투를 켜면 Qwen 복제 음성과 Melo가 말의 강약과 속도를 반영합니다.', downloadNote: '로컬 음성 모델은 설치 파일에 포함되지 않습니다. 필요할 때 설정에서 내려받으세요.', downloadButton: 'GitHub 다운로드 (중국 본토 속도 제한)', downloadChina: '중국 본토 다운로드 (해외 속도 제한)', downloadSmart: 'Windows용 자동 다운로드', downloadLoading: '다운로드 준비 중…', downloadPending: '새 버전 준비 중', downloadNotice: '자동 다운로드는 Country.is로 네트워크 지역을 확인합니다. 직접 선택하면 확인을 건너뜁니다.', downloadFailed: '중국 본토 서버를 사용할 수 없어 GitHub로 전환했습니다.', releaseNotes: 'GitHub 릴리스', qq1: 'QQ 그룹 1', qq2: 'QQ 그룹 2', communityNote: '다운로드가 느리면 QQ 그룹 파일에서 설치 파일과 그림이 포함된 가이드를 받을 수 있어요.', dictTitle: 'ASR 공식 사전', dictBody: '공식 인식 사전과 업데이트 파일입니다. 직접 열거나 업데이트할 때만 접근합니다.', dictPage: '사전 페이지 열기', dictManifest: '업데이트 목록 보기', dictFile: '사전 파일 다운로드', dictNote: '앱의 ‘사전 업데이트’는 여기에서 공식 사전을 가져옵니다.', olderTitle: '이전 버전', olderNote: 'v1.3.8.5 이하 버전은 자동 업데이트가 되지 않아요. 위의 설치 파일로 직접 설치하세요.', allReleases: '모든 릴리스 ↗',
-        privacyTitle: '내 데이터는 어떻게 처리되나요?', privacyBody: '온라인 음성 인식과 번역, 읽기에 필요한 내용은 선택한 서비스에 전송됩니다. 일반 기록과 VR 북마크는 세션이 끝나면 지워집니다. 직접 고정한 기록은 Windows가 이 PC에 암호화해 저장합니다. 이미지는 직접 저장할 때만 남습니다.', footerMaker: 'VRChat 플레이어 酒寄 みお 제작.', footerLicense: '공식 버전 무료 · GPL 오픈 소스 · MioVRCT 브랜드 보호', footerPrivacy: '온라인 데이터 처리에는 선택한 제공업체의 정책이 적용됩니다.',
+        downloadTitle: '다음 월드에서, 함께 이야기해요.', downloadIntro: 'MioVRCT v1.6.14는 SteamVR 연결을 개선했습니다. 화면 번역 시간 초과 후 다음 촬영 시 다시 연결하고, 음성 목록을 새로 고쳐도 선택한 음성을 유지합니다.', downloadNote: '로컬 음성 모델은 설치 파일에 포함되지 않습니다. 필요할 때 설정에서 내려받으세요.', downloadButton: 'GitHub 다운로드 (중국 본토 속도 제한)', downloadChina: '중국 본토 다운로드 (해외 속도 제한)', downloadSmart: 'Windows용 자동 다운로드', downloadLoading: '다운로드 준비 중…', downloadPending: '새 버전 준비 중', downloadNotice: '자동 다운로드는 Country.is로 네트워크 지역을 확인합니다. 직접 선택하면 확인을 건너뜁니다.', downloadFailed: '중국 본토 서버를 사용할 수 없어 GitHub로 전환했습니다.', releaseNotes: 'GitHub 릴리스', qq1: 'QQ 그룹 1', qq2: 'QQ 그룹 2', communityNote: '다운로드가 느리면 QQ 그룹 파일에서 설치 파일과 그림이 포함된 가이드를 받을 수 있어요.', dictTitle: 'ASR 공식 사전', dictBody: '공식 인식 사전과 업데이트 파일입니다. 직접 열거나 업데이트할 때만 접근합니다.', dictPage: '사전 페이지 열기', dictManifest: '업데이트 목록 보기', dictFile: '사전 파일 다운로드', dictNote: '앱의 ‘사전 업데이트’는 여기에서 공식 사전을 가져옵니다.', olderTitle: '이전 버전', olderNote: 'v1.3.8.5 이하 버전은 자동 업데이트가 되지 않아요. 위의 설치 파일로 직접 설치하세요.', allReleases: '모든 릴리스 ↗',
+        privacyTitle: '내 데이터는 어떻게 처리되나요?', privacyBody: '온라인 인식, 번역, 음성 읽기에 필요한 내용은 선택한 서비스로 전송되며 예비 서비스를 사용하면 해당 서비스에도 전송됩니다. 기록과 VR 북마크는 세션이 끝나면 삭제됩니다. 저장한 핀은 Windows가 기기에 암호화해 보관합니다. 이미지는 직접 저장해야 합니다.', footerMaker: 'VRChat 플레이어 酒寄 みお 제작.', footerLicense: '공식 버전 무료 · GPL · MioVRCT 브랜드 보호', footerPrivacy: '온라인 데이터 처리에는 선택한 제공업체의 정책이 적용됩니다.',
       },
     };
 
     // All supplied locales/themes have identical geometry. Values from screens/manifest.json, at half size.
     const SCREEN_SIZES = {
-      main: [1354, 933], 'island-1': [654, 583], 'island-2': [654, 583],
+      main: [898, 456], 'island-1': [654, 583], 'island-2': [654, 583],
       'island-3': [654, 583], 'island-4': [654, 583], 'island-5': [654, 583],
       'vr-caption': [1200, 245], 'vr-wrist': [1280, 1120], 'vr-result': [1000, 820], 'settings-voice': [1354, 933],
     };
@@ -630,6 +691,7 @@
     let activeStep = 0;
     const frames = [...document.querySelectorAll('.hero-frame')];
     let demoFrame = reducedMotion.matches ? 4 : 0;
+    let previewMode = "desktop";
     let demoVisible = false;
     let demoPaused = false;
     let demoTimer;
@@ -643,7 +705,7 @@
         const [width, height] = SCREEN_SIZES[scene];
         img.width = width; img.height = height;
         img.style.maxWidth = `min(100%, ${width}px)`;
-        const source = `${base}${scene}.webp`;
+        const source = `${base}${scene}.webp?v=1.6.14`;
         if (img.getAttribute('src') !== source) img.src = source;
       });
     }
@@ -655,7 +717,7 @@
     }
     function applyTheme() {
       document.documentElement.dataset.theme = activeTheme();
-      document.querySelector('meta[name="theme-color"]').content = activeTheme() === 'dark' ? '#161616' : '#f4f4f2';
+      document.querySelector('meta[name="theme-color"]').content = activeTheme() === 'dark' ? '#111116' : '#f8f8fc';
       updateThemeControl(); updateImages();
     }
     function applyLanguage(language, persist = true) {
@@ -702,16 +764,37 @@
     }
     function updateDemoControl() {
       const button = document.getElementById('demo-toggle');
-      button.hidden = reducedMotion.matches;
+      document.querySelector('.demo-controls').hidden = previewMode !== 'float' || reducedMotion.matches;
       button.setAttribute('aria-label', dictionary()[demoPaused ? 'demoPlay' : 'demoPause']);
       button.querySelector('use').setAttribute('href', demoPaused ? '#i-play' : '#i-pause');
-      document.getElementById('hero-demo').title = reducedMotion.matches ? dictionary().demoStatic : '';
+      document.getElementById('hero-demo').title = previewMode === "float" && reducedMotion.matches ? dictionary().demoStatic : '';
     }
     function scheduleDemo() {
       clearTimeout(demoTimer);
-      if (reducedMotion.matches || document.hidden || !demoVisible || demoPaused) return;
+      if (reducedMotion.matches || document.hidden || !demoVisible || demoPaused || previewMode !== "float" || preview.open) return;
       demoTimer = setTimeout(() => { showDemoFrame((demoFrame + 1) % frames.length); scheduleDemo(); }, demoFrame === 4 ? 2600 : 1600);
     }
+    const preview = document.getElementById('preview');
+    for (const button of document.querySelectorAll('[data-mode]')) {
+      button.addEventListener('click', () => {
+        previewMode = button.dataset.mode;
+        document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+        document.querySelectorAll('[data-view]').forEach(el => { el.hidden = el.dataset.view !== previewMode; });
+        updateDemoControl();
+        scheduleDemo();
+      });
+    }
+    document.querySelectorAll('.enlarge').forEach(button => button.addEventListener('click', () => {
+      const source = button.parentElement.querySelector('.tour-slide.is-active img, img[data-view]:not([hidden]), [data-view]:not([hidden]) .hero-frame.is-active');
+      const image = preview.querySelector('img');
+      image.src = source.src;
+      image.alt = source.alt;
+      preview.showModal();
+      scheduleDemo();
+    }));
+    document.getElementById('close-preview').addEventListener('click', () => preview.close());
+    preview.addEventListener('click', event => { if (event.target === preview) preview.close(); });
+    preview.addEventListener('close', scheduleDemo);
     const hasObservers = 'IntersectionObserver' in window;
     if (hasObservers) new IntersectionObserver(entries => { demoVisible = entries[0].isIntersecting; scheduleDemo(); }, { threshold: .15 }).observe(document.getElementById('hero-demo'));
     else { demoVisible = true; scheduleDemo(); }
@@ -731,13 +814,30 @@
       stageTicks.forEach((tick, i) => tick.classList.toggle('is-active', i === index));
       document.getElementById('stage-count').textContent = `${String(index + 1).padStart(2, '0')} / 06`;
       document.getElementById('stage-title').textContent = dictionary()[`feature${index + 1}Title`];
+      steps.forEach((step, i) => {
+        const toggle = step.querySelector('.step-toggle');
+        toggle.setAttribute('aria-expanded', String(i === index));
+        toggle.setAttribute('aria-disabled', String(i === index));
+        step.querySelector('.step-text').hidden = i !== index;
+      });
     }
-    if (hasObservers) {
-      const stepObserver = new IntersectionObserver(entries => {
-        entries.filter(entry => entry.isIntersecting).forEach(entry => setActiveStep(Number(entry.target.dataset.step)));
-      }, { rootMargin: '-35% 0px -40% 0px', threshold: 0 });
-      steps.forEach(step => stepObserver.observe(step));
-    }
+    steps.forEach((step, i) => {
+      const button = step.querySelector('.step-toggle');
+      button.addEventListener('click', () => {
+        setActiveStep(i);
+        if (matchMedia('(max-width: 999px)').matches && document.querySelector('.tour-stage').getBoundingClientRect().top < 65) {
+          document.querySelector('.tour-stage').scrollIntoView({block: 'start'});
+        }
+      });
+      button.addEventListener('keydown', event => {
+        if (!['ArrowUp','ArrowDown','Home','End'].includes(event.key)) return;
+        event.preventDefault();
+        const next = event.key === 'Home' ? 0 : event.key === 'End' ? steps.length - 1
+          : (i + (event.key === 'ArrowUp' ? -1 : 1) + steps.length) % steps.length;
+        steps[next].querySelector('.step-toggle').focus();
+      });
+    });
+    setActiveStep(0);
 
     if (hasObservers) {
       document.documentElement.classList.add('motion-ready');

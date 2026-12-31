@@ -2,530 +2,530 @@
   "zh-CN": {
     "dark": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 104836
+        "width": 1796,
+        "height": 912,
+        "bytes": 93296
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 32204
+        "bytes": 24212
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 43318
+        "bytes": 33638
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 54416
+        "bytes": 39334
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 64276
+        "bytes": 43524
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 64276
+        "bytes": 48750
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 110676
+        "bytes": 178482
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 34524
+        "bytes": 39350
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 45388
+        "bytes": 76130
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 10194
+        "bytes": 47656
       }
     },
     "light": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 95982
+        "width": 1796,
+        "height": 912,
+        "bytes": 97122
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 31622
+        "bytes": 26244
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 42820
+        "bytes": 35666
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 53788
+        "bytes": 41820
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 63276
+        "bytes": 46012
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 63276
+        "bytes": 52106
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 102470
+        "bytes": 181330
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 34524
+        "bytes": 38158
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 45388
+        "bytes": 72242
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 10194
+        "bytes": 45424
       }
     }
   },
   "en": {
     "dark": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 97372
+        "width": 1796,
+        "height": 912,
+        "bytes": 86468
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 31644
+        "bytes": 22964
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 42322
+        "bytes": 31192
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 54602
+        "bytes": 36558
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59554
+        "bytes": 41456
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59554
+        "bytes": 45496
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 113930
+        "bytes": 203698
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 33478
+        "bytes": 34902
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 47006
+        "bytes": 75946
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 11298
+        "bytes": 51932
       }
     },
     "light": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 89856
+        "width": 1796,
+        "height": 912,
+        "bytes": 90130
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 31186
+        "bytes": 24848
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 41860
+        "bytes": 32940
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 53644
+        "bytes": 38754
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59358
+        "bytes": 43664
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59358
+        "bytes": 48012
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 105296
+        "bytes": 205792
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 33478
+        "bytes": 33918
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 47006
+        "bytes": 72834
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 11298
+        "bytes": 49758
       }
     }
   },
   "ja": {
     "dark": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 100602
+        "width": 1796,
+        "height": 912,
+        "bytes": 89112
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 31998
+        "bytes": 23178
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 43790
+        "bytes": 31154
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 56124
+        "bytes": 36416
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 64354
+        "bytes": 41790
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 64354
+        "bytes": 46096
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 128864
+        "bytes": 203480
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 33522
+        "bytes": 34744
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 46754
+        "bytes": 75556
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 11240
+        "bytes": 55522
       }
     },
     "light": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 92134
+        "width": 1796,
+        "height": 912,
+        "bytes": 92758
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 31956
+        "bytes": 25110
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 43210
+        "bytes": 33054
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 55170
+        "bytes": 38796
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 63298
+        "bytes": 44092
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 63298
+        "bytes": 48770
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 106414
+        "bytes": 205858
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 33522
+        "bytes": 33388
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 46754
+        "bytes": 71976
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 11240
+        "bytes": 52568
       }
     }
   },
   "ru": {
     "dark": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 108562
+        "width": 1796,
+        "height": 912,
+        "bytes": 95578
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 34216
+        "bytes": 24244
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 44356
+        "bytes": 32558
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 56734
+        "bytes": 39060
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59972
+        "bytes": 44236
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59972
+        "bytes": 50922
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 123014
+        "bytes": 216014
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 30362
+        "bytes": 35126
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 49940
+        "bytes": 81692
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 14006
+        "bytes": 54500
       }
     },
     "light": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 98886
+        "width": 1796,
+        "height": 912,
+        "bytes": 99682
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 33934
+        "bytes": 26130
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 43710
+        "bytes": 34318
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 55794
+        "bytes": 41306
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 58890
+        "bytes": 46486
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 58890
+        "bytes": 53696
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 116548
+        "bytes": 218762
       },
       "vr-caption": {
         "width": 1200,
         "height": 245,
-        "bytes": 30362
+        "bytes": 33734
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 49940
+        "bytes": 78534
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 14006
+        "bytes": 52174
       }
     }
   },
   "ko": {
     "dark": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 91484
+        "width": 1796,
+        "height": 912,
+        "bytes": 80220
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 28940
+        "bytes": 20486
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 39748
+        "bytes": 28400
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 50304
+        "bytes": 33850
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59094
+        "bytes": 38332
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 59094
+        "bytes": 43620
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 92412
+        "bytes": 171834
       },
       "vr-caption": {
         "width": 1200,
-        "height": 246,
-        "bytes": 30066
+        "height": 245,
+        "bytes": 30766
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 39062
+        "bytes": 60586
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 10676
+        "bytes": 39710
       }
     },
     "light": {
       "main": {
-        "width": 2708,
-        "height": 1866,
-        "bytes": 83680
+        "width": 1796,
+        "height": 912,
+        "bytes": 83350
       },
       "island-1": {
         "width": 1308,
         "height": 1166,
-        "bytes": 28502
+        "bytes": 22162
       },
       "island-2": {
         "width": 1308,
         "height": 1166,
-        "bytes": 39244
+        "bytes": 29902
       },
       "island-3": {
         "width": 1308,
         "height": 1166,
-        "bytes": 49976
+        "bytes": 35834
       },
       "island-4": {
         "width": 1308,
         "height": 1166,
-        "bytes": 58242
+        "bytes": 40394
       },
       "island-5": {
         "width": 1308,
         "height": 1166,
-        "bytes": 58242
+        "bytes": 46118
       },
       "settings-voice": {
         "width": 2708,
         "height": 1866,
-        "bytes": 85712
+        "bytes": 172890
       },
       "vr-caption": {
         "width": 1200,
-        "height": 246,
-        "bytes": 30066
+        "height": 245,
+        "bytes": 29864
       },
       "vr-wrist": {
         "width": 1280,
         "height": 1120,
-        "bytes": 39062
+        "bytes": 58150
       },
       "vr-result": {
         "width": 1000,
         "height": 820,
-        "bytes": 10676
+        "bytes": 37618
       }
     }
   }
